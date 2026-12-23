@@ -1,0 +1,3 @@
+# Server IA su LINUX, SECONDO passo: MediaPipe da solo, con --no-deps (le sue dipendenze sono gia' nel primo passo,
+# con OpenCV headless al posto di quello grafico). La installa installa_server.sh.
+mediapipe==0.10.33

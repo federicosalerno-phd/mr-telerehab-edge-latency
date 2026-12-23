@@ -1,0 +1,38 @@
+2026-11-11 15:51:14,297 [INFO] pc_paziente: Inoltro al visore 169.254.58.146: MANO -> porta 5053, GIUDIZIO -> porta 5054 (ricevute sulla porta 5055)
+2026-11-11 15:51:14,299 [INFO] pc_paziente: Collegato a ws://10.66.2.2:8765/paziente dalla porta TCP 40000 del PC: invio fino a 30 immagini/s (sorgente: webcam)
+2026-11-11 15:51:14,305 [INFO] pc_paziente: PING sulla connessione dell'orologio ws://10.66.2.2:8766/orologio, dalla porta TCP 61784 del PC
+2026-11-11 15:51:19,510 [INFO] pc_paziente: frame 150 | invio 30.0 img/s | MANO 147 (t11-t1 mediana 74.2 ms) | GIUDIZI 88 | ricevute 234
+2026-11-11 15:51:24,499 [INFO] pc_paziente: frame 300 | invio 30.0 img/s | MANO 297 (t11-t1 mediana 73.6 ms) | GIUDIZI 238 | ricevute 535
+2026-11-11 15:51:29,498 [INFO] pc_paziente: frame 450 | invio 30.0 img/s | MANO 447 (t11-t1 mediana 74.5 ms) | GIUDIZI 388 | ricevute 835
+2026-11-11 15:51:34,497 [INFO] pc_paziente: frame 600 | invio 30.0 img/s | MANO 597 (t11-t1 mediana 73.9 ms) | GIUDIZI 538 | ricevute 1135
+2026-11-11 15:51:39,496 [INFO] pc_paziente: frame 750 | invio 30.0 img/s | MANO 747 (t11-t1 mediana 74.6 ms) | GIUDIZI 688 | ricevute 1435
+2026-11-11 15:51:44,495 [INFO] pc_paziente: frame 900 | invio 30.0 img/s | MANO 897 (t11-t1 mediana 73.3 ms) | GIUDIZI 838 | ricevute 1735
+2026-11-11 15:51:49,493 [INFO] pc_paziente: frame 1050 | invio 30.0 img/s | MANO 1047 (t11-t1 mediana 74.2 ms) | GIUDIZI 988 | ricevute 2035
+2026-11-11 15:51:54,493 [INFO] pc_paziente: frame 1200 | invio 30.0 img/s | MANO 1198 (t11-t1 mediana 74.3 ms) | GIUDIZI 1138 | ricevute 2334
+2026-11-11 15:51:59,491 [INFO] pc_paziente: frame 1350 | invio 30.0 img/s | MANO 1347 (t11-t1 mediana 74.9 ms) | GIUDIZI 1288 | ricevute 2635
+2026-11-11 15:52:04,489 [INFO] pc_paziente: frame 1500 | invio 30.0 img/s | MANO 1497 (t11-t1 mediana 74.4 ms) | GIUDIZI 1438 | ricevute 2935
+2026-11-11 15:52:09,488 [INFO] pc_paziente: frame 1650 | invio 30.0 img/s | MANO 1647 (t11-t1 mediana 72.5 ms) | GIUDIZI 1588 | ricevute 3235
+2026-11-11 15:52:14,487 [INFO] pc_paziente: frame 1800 | invio 30.0 img/s | MANO 1797 (t11-t1 mediana 74.3 ms) | GIUDIZI 1738 | ricevute 3535
+2026-11-11 15:52:19,485 [INFO] pc_paziente: frame 1950 | invio 30.0 img/s | MANO 1947 (t11-t1 mediana 74.4 ms) | GIUDIZI 1888 | ricevute 3834
+2026-11-11 15:52:24,486 [INFO] pc_paziente: frame 2100 | invio 30.0 img/s | MANO 2098 (t11-t1 mediana 74.8 ms) | GIUDIZI 2038 | ricevute 4135
+2026-11-11 15:52:29,484 [INFO] pc_paziente: frame 2250 | invio 30.0 img/s | MANO 2247 (t11-t1 mediana 74.6 ms) | GIUDIZI 2188 | ricevute 4435
+2026-11-11 15:52:34,484 [INFO] pc_paziente: frame 2400 | invio 30.0 img/s | MANO 2398 (t11-t1 mediana 74.9 ms) | GIUDIZI 2338 | ricevute 4733
+2026-11-11 15:52:39,483 [INFO] pc_paziente: frame 2550 | invio 30.0 img/s | MANO 2547 (t11-t1 mediana 73.4 ms) | GIUDIZI 2488 | ricevute 5033
+2026-11-11 15:52:44,294 [INFO] pc_paziente: Fine della prova: passati 90 s
+2026-11-11 15:52:45,375 [INFO] pc_paziente: Prova finita per: durata, dopo 91.1 s
+2026-11-11 15:52:45,375 [INFO] pc_paziente: Frame inviati 2694 a 30.0 img/s (buttati in coda 0) | MANO 2694 (mano trovata nel 100%) | GIUDIZI 2635 | ricevute del visore 2694 + 2635
+2026-11-11 15:52:45,375 [INFO] pc_paziente:                                         mediana      p95   (ms)
+2026-11-11 15:52:45,375 [INFO] pc_paziente: compressione JPEG (PC)                     1.38     2.30
+2026-11-11 15:52:45,375 [INFO] pc_paziente: mano: totale (t11 - t1)                   74.27    83.51
+2026-11-11 15:52:45,377 [INFO] pc_paziente: mano: server (t5 - t4)                    11.84    12.76
+2026-11-11 15:52:45,377 [INFO] pc_paziente: mano: rete PC-server andata+ritorno       62.30    71.43
+2026-11-11 15:52:45,377 [INFO] pc_paziente: giudizio: totale (t12 - t1)               79.37    88.02
+2026-11-11 15:52:45,377 [INFO] pc_paziente: giudizio: server (t6 - t4)                15.82    16.88
+2026-11-11 15:52:45,377 [INFO] pc_paziente: inoltro al visore (dentro il PC)           0.04     0.09
+2026-11-11 15:52:45,377 [INFO] pc_paziente: visore: rete andata+ritorno (mano)         2.55     7.21
+2026-11-11 15:52:45,377 [INFO] pc_paziente: stima t1 -> mano nel visore               75.91    86.00
+2026-11-11 15:52:45,377 [INFO] pc_paziente: stima t1 -> mano applicata nel visore     83.91    98.59
+2026-11-11 15:52:45,377 [INFO] pc_paziente: ping: RTT                                  1.78     2.22
+2026-11-11 15:52:45,377 [INFO] pc_paziente: scarto orologi server - PC                0.263 ms  (dal 10% di PING più veloci)
+2026-11-11 15:52:45,377 [INFO] pc_paziente: PING: 92 sulla connessione separata (--porta-orologio 8766), ricadute sulla principale 0
+2026-11-11 15:52:45,377 [INFO] pc_paziente: Misure salvate in C:\PLP\PC PAZIENTE\misure\vid-onnx_p06-r25j5_02_paziente_20261111_155114

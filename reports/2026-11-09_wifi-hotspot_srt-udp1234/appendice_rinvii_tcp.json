@@ -1,0 +1,29 @@
+[
+  {
+    "prova": "wifits_tcp_01",
+    "inizio": "2026-11-09T15:04:53",
+    "secondi": 94,
+    "ricevuti": 179659,
+    "trasmessi": 274625,
+    "ritrasmessi": 154,
+    "percento": 0.056076
+  },
+  {
+    "prova": "wifits_tcp_02",
+    "inizio": "2026-11-09T15:13:11",
+    "secondi": 94,
+    "ricevuti": 178461,
+    "trasmessi": 272270,
+    "ritrasmessi": 137,
+    "percento": 0.050318
+  },
+  {
+    "prova": "hotspot5g_tcp_01",
+    "inizio": "2026-11-09T15:29:42",
+    "secondi": 94,
+    "ricevuti": 101190,
+    "trasmessi": 101280,
+    "ritrasmessi": 209,
+    "percento": 0.206359
+  }
+]

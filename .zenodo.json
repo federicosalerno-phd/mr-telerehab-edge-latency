@@ -1,0 +1,53 @@
+{
+  "upload_type": "dataset",
+  "title": "Network and inference latency in mixed-reality tele-rehabilitation with edge artificial intelligence: data and measurement software",
+  "creators": [
+    {
+      "name": "Salerno, Federico",
+      "affiliation": "Politecnico di Torino",
+      "orcid": "0000-0001-5282-9513"
+    },
+    {
+      "name": "Parato, Carlo",
+      "affiliation": "Politecnico di Torino",
+      "orcid": "0009-0004-3799-5969"
+    },
+    {
+      "name": "Ulrich, Luca",
+      "affiliation": "Politecnico di Torino",
+      "orcid": "0000-0001-8407-0660"
+    },
+    {
+      "name": "Marullo, Giorgia",
+      "affiliation": "Politecnico di Torino",
+      "orcid": "0000-0002-2359-4409"
+    },
+    {
+      "name": "Moos, Sandro",
+      "affiliation": "Politecnico di Torino",
+      "orcid": "0000-0001-5097-7344"
+    },
+    {
+      "name": "Vezzetti, Enrico",
+      "affiliation": "Politecnico di Torino",
+      "orcid": "0000-0001-8910-7020"
+    }
+  ],
+  "description": "<p>Per-frame latency measurements of a mixed-reality tele-rehabilitation chain with artificial intelligence on an edge server, and the software that ran the measurements, for the article <em>Network and inference latency in mixed-reality tele-rehabilitation with edge artificial intelligence</em> (Computers, MDPI, in preparation).</p><p>A patient PC streamed 30 frames/s of camera video to an edge server running MediaPipe hand tracking and a long short-term memory gesture classifier; a HoloLens 2 headset showed the tracked hand. Each frame was timestamped along the chain over a lab cable, through a Linux gateway that emulated delay, jitter, loss and rate limits with netem, and over campus Wi-Fi and a cellular hotspot, with the video carried over TCP or SRT. Seven campaign days, 23 October to 11 November 2026, 145 runs with patient-side data.</p><p>Contents: data/ (per-run CSV and JSON files with a SHA-256 manifest), docs/ (measurement method, campaigns, data dictionary, pseudonymisation), reports/ (lab reports, in Italian), software/ (measurement code), examples/ (Python loader of the runs). The raw gateway packet captures are not included because they contain video of the operator's hand; their SHA-256 hashes are.</p>",
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "language": "eng",
+  "keywords": [
+    "tele-rehabilitation",
+    "mixed reality",
+    "HoloLens 2",
+    "latency",
+    "edge inference",
+    "hand tracking",
+    "gesture classification",
+    "video transport",
+    "Secure Reliable Transport",
+    "sixth-generation networks"
+  ],
+  "notes": "Code in software/ and examples/ is released under the MIT licence; data, reports and documentation under CC BY 4.0. Measurement software and campaigns by Carlo Parato. Co-funded by the European Union under Grant Agreement 101191936 (SUSTAIN-6G)."
+}

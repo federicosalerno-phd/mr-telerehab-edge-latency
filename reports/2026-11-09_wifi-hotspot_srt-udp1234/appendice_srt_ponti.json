@@ -1,0 +1,86 @@
+[
+  {
+    "prova": "hotspot5g_senzats_srt_01",
+    "rtt_ms": 49.8,
+    "sonde_ms": [
+      46.02,
+      52.38,
+      49.8
+    ],
+    "buffer_andata_ms": 125,
+    "buffer_ritorno_ms": 20,
+    "porta_srt": 1234,
+    "video_mandati": 74397.0,
+    "video_mancanti": 131.0,
+    "video_rimandati": 261.0,
+    "video_rinvii_per_mancante": 1.9924,
+    "ritorno_mandati": 5436.0,
+    "ritorno_mancanti": 1.0,
+    "ritorno_rimandati": 1.0,
+    "ritorno_rinvii_per_mancante": 1.0,
+    "manca": []
+  },
+  {
+    "prova": "hotspot5g_srt_01",
+    "rtt_ms": 66.65,
+    "sonde_ms": [
+      66.65,
+      581.42,
+      56.62
+    ],
+    "buffer_andata_ms": 167,
+    "buffer_ritorno_ms": 20,
+    "porta_srt": 1234,
+    "video_mandati": 81023.0,
+    "video_mancanti": 82.0,
+    "video_rimandati": 119.0,
+    "video_rinvii_per_mancante": 1.4512,
+    "ritorno_mandati": 5343.0,
+    "ritorno_mancanti": 0.0,
+    "ritorno_rimandati": 0.0,
+    "ritorno_rinvii_per_mancante": null,
+    "manca": []
+  },
+  {
+    "prova": "wifits_srt_01",
+    "rtt_ms": 69.17,
+    "sonde_ms": [
+      103.63,
+      69.17,
+      66.55
+    ],
+    "buffer_andata_ms": 173,
+    "buffer_ritorno_ms": 20,
+    "porta_srt": 1234,
+    "video_mandati": 80506.0,
+    "video_mancanti": 14162.0,
+    "video_rimandati": 66015.0,
+    "video_rinvii_per_mancante": 4.6614,
+    "ritorno_mandati": 5202.0,
+    "ritorno_mancanti": 0.0,
+    "ritorno_rimandati": 0.0,
+    "ritorno_rinvii_per_mancante": null,
+    "manca": []
+  },
+  {
+    "prova": "wifits_srt_02",
+    "rtt_ms": 68.55,
+    "sonde_ms": [
+      70.29,
+      67.55,
+      68.55
+    ],
+    "buffer_andata_ms": 171,
+    "buffer_ritorno_ms": 20,
+    "porta_srt": 1234,
+    "video_mandati": 83702.0,
+    "video_mancanti": 468.0,
+    "video_rimandati": 1069.0,
+    "video_rinvii_per_mancante": 2.2842,
+    "ritorno_mandati": 5343.0,
+    "ritorno_mancanti": 0.0,
+    "ritorno_rimandati": 0.0,
+    "ritorno_rinvii_per_mancante": null,
+    "manca": []
+  }
+]

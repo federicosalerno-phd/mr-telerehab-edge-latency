@@ -1,0 +1,66 @@
+{
+  "2026-10-23_lab_no-gateway": {
+    "patient_runs": 9,
+    "bridge_client_runs": 0,
+    "server_and_bridge_dirs": 9,
+    "gateway_captures_described": 0,
+    "excluded": [
+      "prima_sincro_01_paziente_20261023_162246",
+      "webcam_01_paziente_20261023_165754"
+    ]
+  },
+  "2026-10-26_gateway-verification": {
+    "patient_runs": 0,
+    "bridge_client_runs": 0,
+    "server_and_bridge_dirs": 0,
+    "gateway_captures_described": 2,
+    "excluded": []
+  },
+  "2026-11-05_gateway_netem": {
+    "patient_runs": 32,
+    "bridge_client_runs": 10,
+    "server_and_bridge_dirs": 42,
+    "gateway_captures_described": 32,
+    "excluded": [
+      "imm-tf_normale_01_paziente_20261105_144434"
+    ]
+  },
+  "2026-11-06_wifi-hotspot_tailscale": {
+    "patient_runs": 8,
+    "bridge_client_runs": 4,
+    "server_and_bridge_dirs": 12,
+    "gateway_captures_described": 0,
+    "excluded": []
+  },
+  "2026-11-09_wifi-hotspot_srt-udp1234": {
+    "patient_runs": 6,
+    "bridge_client_runs": 4,
+    "server_and_bridge_dirs": 9,
+    "gateway_captures_described": 0,
+    "excluded": [
+      "wifits_srt_01_paziente_20261109_151832"
+    ]
+  },
+  "2026-11-10_no-gateway_tailscale-srt-buffer": {
+    "patient_runs": 18,
+    "bridge_client_runs": 13,
+    "server_and_bridge_dirs": 31,
+    "gateway_captures_described": 0,
+    "excluded": [
+      "hotspot5g_srt_B125_01_paziente_20261110_174751",
+      "hotspot5g_srt_B125_01_ponte_zbook_20261110_174751",
+      "provagenerale_paziente_20261110_170628",
+      "provagenerale_ponte_zbook_20261110_170627"
+    ]
+  },
+  "2026-11-11_gateway_72-runs": {
+    "patient_runs": 72,
+    "bridge_client_runs": 36,
+    "server_and_bridge_dirs": 108,
+    "gateway_captures_described": 72,
+    "excluded": [
+      "srt_p12-r25p2_01_ponte_zbook_20261111_170818",
+      "vid-onnx_normale_01_paziente_20261111_143407"
+    ]
+  }
+}

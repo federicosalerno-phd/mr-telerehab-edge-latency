@@ -1,0 +1,252 @@
+{
+  "ruolo": "pc_paziente",
+  "config": {
+    "server": "ws://192.0.2.117:8765/paziente",
+    "sorgente": "webcam",
+    "camera": 0,
+    "backend": "auto",
+    "larghezza": 640,
+    "altezza": 480,
+    "fps": 30.0,
+    "qualita": 70,
+    "secondi": 60.0,
+    "visore": null,
+    "porta_mano": 5053,
+    "porta_giudizio": 5054,
+    "porta_locale": 5055,
+    "nome_prova": "webcam_02",
+    "cartella_misure": "C:\\PLP\\PC PAZIENTE\\misure",
+    "attesa_connessione_s": 60.0
+  },
+  "ambiente": {
+    "computer": "ZBOOK-PC",
+    "sistema": "Windows-11-10.0.26200-SP0",
+    "processore": "Intel64 Family 6 Model 186 Stepping 2, GenuineIntel",
+    "python": "3.12.10",
+    "pacchetti": {
+      "numpy": "2.4.4",
+      "opencv-python": "4.13.0.92",
+      "mediapipe": null,
+      "tensorflow": null,
+      "tf-keras": null,
+      "websockets": "16.0"
+    }
+  },
+  "orologio": {
+    "metodo": "GetSystemTimePreciseAsFileTime",
+    "passo_sistema_ns": 2005500,
+    "python": "3.12.10",
+    "sistema": "Windows-11-10.0.26200-SP0"
+  },
+  "sorgente": {
+    "tipo": "webcam",
+    "indice": 0,
+    "backend_richiesto": "auto",
+    "backend": "MSMF",
+    "formato_webcam": "\u0016",
+    "larghezza_webcam": 640,
+    "altezza_webcam": 480,
+    "fps_dichiarati_webcam": 30.0,
+    "larghezza": 640,
+    "altezza": 480,
+    "fps_massimi": 30.0,
+    "saltate_perche_troppo_veloce": 0
+  },
+  "righe_registrate": {
+    "paziente_frame.csv": 1732,
+    "paziente_messaggi.csv": 3405,
+    "paziente_ricevute.csv": 0,
+    "paziente_ping.csv": 62
+  },
+  "riepilogo": {
+    "frame_inviati": 1732,
+    "frame_scartati_coda": 0,
+    "fps_invio": 29.0,
+    "mani_ricevute": 1732,
+    "mani_presenti_percento": 100.0,
+    "giudizi_ricevuti": 1673,
+    "frame_senza_mano_di_ritorno": 0,
+    "messaggi_non_validi": 0,
+    "inoltri": null,
+    "ricevute": {
+      "mano": 0,
+      "giudizio": 0,
+      "non_abbinate": 0,
+      "non_valide": 0,
+      "anomale": 0
+    },
+    "scarto_orologi_ping_veloci_us": 1285.0,
+    "tempi_us": {
+      "intervallo_invio_us": {
+        "n": 1731,
+        "mediana": 32256.7,
+        "p95": 49853.75,
+        "massimo": 83033.6,
+        "media": 34477.792
+      },
+      "compressione_us": {
+        "n": 1732,
+        "mediana": 2005.3,
+        "p95": 2620.3,
+        "massimo": 6126.1,
+        "media": 2029.079
+      },
+      "attesa_invio_us": {
+        "n": 1732,
+        "mediana": 388.15,
+        "p95": 564.345,
+        "massimo": 1368.9,
+        "media": 399.553
+      },
+      "mano_totale_us": {
+        "n": 1732,
+        "mediana": 24951.5,
+        "p95": 25877.575,
+        "massimo": 29794.5,
+        "media": 25005.49
+      },
+      "mano_server_us": {
+        "n": 1732,
+        "mediana": 22983.7,
+        "p95": 23664.61,
+        "massimo": 24771.4,
+        "media": 23003.242
+      },
+      "mano_rete_us": {
+        "n": 1732,
+        "mediana": 1942.1,
+        "p95": 2591.215,
+        "massimo": 6616.7,
+        "media": 2002.249
+      },
+      "giudizio_totale_us": {
+        "n": 1673,
+        "mediana": 42599.7,
+        "p95": 43901.96,
+        "massimo": 46318.2,
+        "media": 42633.817
+      },
+      "giudizio_server_us": {
+        "n": 1673,
+        "mediana": 40650.1,
+        "p95": 41742.96,
+        "massimo": 43885.5,
+        "media": 40682.826
+      },
+      "giudizio_rete_us": {
+        "n": 1673,
+        "mediana": 1919.1,
+        "p95": 2501.06,
+        "massimo": 5453.9,
+        "media": 1950.991
+      },
+      "inoltro_us": {
+        "n": 0,
+        "mediana": null,
+        "p95": null,
+        "massimo": null,
+        "media": null
+      },
+      "visore_rete_mano_us": {
+        "n": 0,
+        "mediana": null,
+        "p95": null,
+        "massimo": null,
+        "media": null
+      },
+      "visore_dentro_mano_us": {
+        "n": 0,
+        "mediana": null,
+        "p95": null,
+        "massimo": null,
+        "media": null
+      },
+      "visore_mostrato_mano_us": {
+        "n": 0,
+        "mediana": null,
+        "p95": null,
+        "massimo": null,
+        "media": null
+      },
+      "stima_t1_al_visore_mano_us": {
+        "n": 0,
+        "mediana": null,
+        "p95": null,
+        "massimo": null,
+        "media": null
+      },
+      "stima_t1_mostrato_mano_us": {
+        "n": 0,
+        "mediana": null,
+        "p95": null,
+        "massimo": null,
+        "media": null
+      },
+      "visore_rete_giudizio_us": {
+        "n": 0,
+        "mediana": null,
+        "p95": null,
+        "massimo": null,
+        "media": null
+      },
+      "visore_dentro_giudizio_us": {
+        "n": 0,
+        "mediana": null,
+        "p95": null,
+        "massimo": null,
+        "media": null
+      },
+      "visore_mostrato_giudizio_us": {
+        "n": 0,
+        "mediana": null,
+        "p95": null,
+        "massimo": null,
+        "media": null
+      },
+      "stima_t1_al_visore_giudizio_us": {
+        "n": 0,
+        "mediana": null,
+        "p95": null,
+        "massimo": null,
+        "media": null
+      },
+      "stima_t1_mostrato_giudizio_us": {
+        "n": 0,
+        "mediana": null,
+        "p95": null,
+        "massimo": null,
+        "media": null
+      },
+      "ping_rtt_us": {
+        "n": 62,
+        "mediana": 1387.15,
+        "p95": 1995.99,
+        "massimo": 2643.4,
+        "media": 1493.969
+      },
+      "ping_scarto_us": {
+        "n": 62,
+        "mediana": 1183.2,
+        "p95": 1341.805,
+        "massimo": 1504.05,
+        "media": 1189.951
+      }
+    },
+    "motivo_fine": "durata",
+    "durata_s": 61.29,
+    "sorgente": {
+      "tipo": "webcam",
+      "indice": 0,
+      "backend_richiesto": "auto",
+      "backend": "MSMF",
+      "formato_webcam": "\u0016",
+      "larghezza_webcam": 640,
+      "altezza_webcam": 480,
+      "fps_dichiarati_webcam": 30.0,
+      "larghezza": 640,
+      "altezza": 480,
+      "fps_massimi": 30.0,
+      "saltate_perche_troppo_veloce": 61
+    }
+  }
+}

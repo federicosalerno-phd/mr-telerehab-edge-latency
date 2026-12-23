@@ -1,0 +1,73 @@
+﻿numero,blocco,profilo,tipo,ripetizione,nome,rete,rtt_min_ms,rtt_max_ms,soglia_frame,descrizione
+1,1,01,TCP,01,vid-onnx_normale_01,togli,0,10,2650,nessun disturbo (riferimento)
+2,1,01,SRT,01,srt_normale_01,togli,0,10,2650,nessun disturbo (riferimento)
+3,2,02,TCP,01,vid-onnx_p02-r5_01,5ms,9,20,2650,ritardo 5 ms
+4,2,02,SRT,01,srt_p02-r5_01,5ms,9,20,2650,ritardo 5 ms
+5,2,02,TCP,02,vid-onnx_p02-r5_02,5ms,9,20,2650,ritardo 5 ms
+6,2,02,SRT,02,srt_p02-r5_02,5ms,9,20,2650,ritardo 5 ms
+7,3,03,TCP,01,vid-onnx_p03-r10_01,10ms,19,30,2650,ritardo 10 ms
+8,3,03,SRT,01,srt_p03-r10_01,10ms,19,30,2650,ritardo 10 ms
+9,3,03,TCP,02,vid-onnx_p03-r10_02,10ms,19,30,2650,ritardo 10 ms
+10,3,03,SRT,02,srt_p03-r10_02,10ms,19,30,2650,ritardo 10 ms
+11,4,04,TCP,01,vid-onnx_p04-r25_01,25ms,49,62,2650,ritardo 25 ms
+12,4,04,SRT,01,srt_p04-r25_01,25ms,49,62,2650,ritardo 25 ms
+13,4,04,TCP,02,vid-onnx_p04-r25_02,25ms,49,62,2650,ritardo 25 ms
+14,4,04,SRT,02,srt_p04-r25_02,25ms,49,62,2650,ritardo 25 ms
+15,5,05,TCP,01,vid-onnx_p05-r50_01,50ms,99,115,2650,ritardo 50 ms
+16,5,05,SRT,01,srt_p05-r50_01,50ms,99,115,2650,ritardo 50 ms
+17,5,05,TCP,02,vid-onnx_p05-r50_02,50ms,99,115,2650,ritardo 50 ms
+18,5,05,SRT,02,srt_p05-r50_02,50ms,99,115,2650,ritardo 50 ms
+19,6,06,TCP,01,vid-onnx_p06-r25j5_01,25ms 5ms,39,75,2650,ritardo 25 ms +/- 5 ms (jitter)
+20,6,06,SRT,01,srt_p06-r25j5_01,25ms 5ms,39,75,2650,ritardo 25 ms +/- 5 ms (jitter)
+21,6,06,TCP,02,vid-onnx_p06-r25j5_02,25ms 5ms,39,75,2650,ritardo 25 ms +/- 5 ms (jitter)
+22,6,06,SRT,02,srt_p06-r25j5_02,25ms 5ms,39,75,2650,ritardo 25 ms +/- 5 ms (jitter)
+23,7,07,TCP,01,vid-onnx_p07-r25j10_01,25ms 10ms,29,90,2650,ritardo 25 ms +/- 10 ms (jitter)
+24,7,07,SRT,01,srt_p07-r25j10_01,25ms 10ms,29,90,2650,ritardo 25 ms +/- 10 ms (jitter)
+25,7,07,TCP,02,vid-onnx_p07-r25j10_02,25ms 10ms,29,90,2650,ritardo 25 ms +/- 10 ms (jitter)
+26,7,07,SRT,02,srt_p07-r25j10_02,25ms 10ms,29,90,2650,ritardo 25 ms +/- 10 ms (jitter)
+27,8,08,TCP,01,vid-onnx_p08-r25j20_01,25ms 20ms,9,130,2650,ritardo 25 ms +/- 20 ms (jitter)
+28,8,08,SRT,01,srt_p08-r25j20_01,25ms 20ms,9,130,2650,ritardo 25 ms +/- 20 ms (jitter)
+29,8,08,TCP,02,vid-onnx_p08-r25j20_02,25ms 20ms,9,130,2650,ritardo 25 ms +/- 20 ms (jitter)
+30,8,08,SRT,02,srt_p08-r25j20_02,25ms 20ms,9,130,2650,ritardo 25 ms +/- 20 ms (jitter)
+31,9,18,TCP,01,vid-onnx_p18-r25j10p1_01,25ms 10ms 1%,29,90,0,ritardo 25 ms +/- 10 ms e perdita 1 %
+32,9,18,SRT,01,srt_p18-r25j10p1_01,25ms 10ms 1%,29,90,2650,ritardo 25 ms +/- 10 ms e perdita 1 %
+33,9,18,TCP,02,vid-onnx_p18-r25j10p1_02,25ms 10ms 1%,29,90,0,ritardo 25 ms +/- 10 ms e perdita 1 %
+34,9,18,SRT,02,srt_p18-r25j10p1_02,25ms 10ms 1%,29,90,2650,ritardo 25 ms +/- 10 ms e perdita 1 %
+35,10,09,TCP,01,vid-onnx_p09-r25p01_01,25ms 0ms 0.1%,49,70,0,"ritardo 25 ms e perdita 0,1 %"
+36,10,09,SRT,01,srt_p09-r25p01_01,25ms 0ms 0.1%,49,70,2650,"ritardo 25 ms e perdita 0,1 %"
+37,10,09,TCP,02,vid-onnx_p09-r25p01_02,25ms 0ms 0.1%,49,70,0,"ritardo 25 ms e perdita 0,1 %"
+38,10,09,SRT,02,srt_p09-r25p01_02,25ms 0ms 0.1%,49,70,2650,"ritardo 25 ms e perdita 0,1 %"
+39,11,10,TCP,01,vid-onnx_p10-r25p05_01,25ms 0ms 0.5%,49,70,0,"ritardo 25 ms e perdita 0,5 %"
+40,11,10,SRT,01,srt_p10-r25p05_01,25ms 0ms 0.5%,49,70,2650,"ritardo 25 ms e perdita 0,5 %"
+41,11,10,TCP,02,vid-onnx_p10-r25p05_02,25ms 0ms 0.5%,49,70,0,"ritardo 25 ms e perdita 0,5 %"
+42,11,10,SRT,02,srt_p10-r25p05_02,25ms 0ms 0.5%,49,70,2650,"ritardo 25 ms e perdita 0,5 %"
+43,12,11,TCP,01,vid-onnx_p11-r25p1_01,25ms 0ms 1%,49,70,0,ritardo 25 ms e perdita 1 %
+44,12,11,SRT,01,srt_p11-r25p1_01,25ms 0ms 1%,49,70,2650,ritardo 25 ms e perdita 1 %
+45,12,11,TCP,02,vid-onnx_p11-r25p1_02,25ms 0ms 1%,49,70,0,ritardo 25 ms e perdita 1 %
+46,12,11,SRT,02,srt_p11-r25p1_02,25ms 0ms 1%,49,70,2650,ritardo 25 ms e perdita 1 %
+47,13,12,TCP,01,vid-onnx_p12-r25p2_01,25ms 0ms 2%,49,70,0,ritardo 25 ms e perdita 2 %
+48,13,12,SRT,01,srt_p12-r25p2_01,25ms 0ms 2%,49,70,2650,ritardo 25 ms e perdita 2 %
+49,13,12,TCP,02,vid-onnx_p12-r25p2_02,25ms 0ms 2%,49,70,0,ritardo 25 ms e perdita 2 %
+50,13,12,SRT,02,srt_p12-r25p2_02,25ms 0ms 2%,49,70,2650,ritardo 25 ms e perdita 2 %
+51,14,13,TCP,01,vid-onnx_p13-r25ge1_01,"25ms 0ms ge:1%,30%,70%,0.1%",49,70,0,"ritardo 25 ms e perdite a raffica (media 2,35 %)"
+52,14,13,SRT,01,srt_p13-r25ge1_01,"25ms 0ms ge:1%,30%,70%,0.1%",49,70,2650,"ritardo 25 ms e perdite a raffica (media 2,35 %)"
+53,14,13,TCP,02,vid-onnx_p13-r25ge1_02,"25ms 0ms ge:1%,30%,70%,0.1%",49,70,0,"ritardo 25 ms e perdite a raffica (media 2,35 %)"
+54,14,13,SRT,02,srt_p13-r25ge1_02,"25ms 0ms ge:1%,30%,70%,0.1%",49,70,2650,"ritardo 25 ms e perdite a raffica (media 2,35 %)"
+55,15,14,TCP,01,vid-onnx_p14-r25ge2_01,"25ms 0ms ge:2%,20%,70%,0.1%",49,70,0,"ritardo 25 ms e perdite a raffica (media 6,45 %)"
+56,15,14,SRT,01,srt_p14-r25ge2_01,"25ms 0ms ge:2%,20%,70%,0.1%",49,70,2650,"ritardo 25 ms e perdite a raffica (media 6,45 %)"
+57,15,14,TCP,02,vid-onnx_p14-r25ge2_02,"25ms 0ms ge:2%,20%,70%,0.1%",49,70,0,"ritardo 25 ms e perdite a raffica (media 6,45 %)"
+58,15,14,SRT,02,srt_p14-r25ge2_02,"25ms 0ms ge:2%,20%,70%,0.1%",49,70,2650,"ritardo 25 ms e perdite a raffica (media 6,45 %)"
+59,16,15,TCP,01,vid-onnx_p15-r25b20_01,25ms 0ms 0% 20mbit,49,65,0,ritardo 25 ms e banda 20 Mbit/s
+60,16,15,SRT,01,srt_p15-r25b20_01,25ms 0ms 0% 20mbit,49,65,2650,ritardo 25 ms e banda 20 Mbit/s
+61,16,15,TCP,02,vid-onnx_p15-r25b20_02,25ms 0ms 0% 20mbit,49,65,0,ritardo 25 ms e banda 20 Mbit/s
+62,16,15,SRT,02,srt_p15-r25b20_02,25ms 0ms 0% 20mbit,49,65,2650,ritardo 25 ms e banda 20 Mbit/s
+63,17,16,TCP,01,vid-onnx_p16-r25b10_01,25ms 0ms 0% 10mbit,49,80,0,ritardo 25 ms e banda 10 Mbit/s
+64,17,16,SRT,01,srt_p16-r25b10_01,25ms 0ms 0% 10mbit,49,80,2650,ritardo 25 ms e banda 10 Mbit/s
+65,17,16,TCP,02,vid-onnx_p16-r25b10_02,25ms 0ms 0% 10mbit,49,80,0,ritardo 25 ms e banda 10 Mbit/s
+66,17,16,SRT,02,srt_p16-r25b10_02,25ms 0ms 0% 10mbit,49,80,2650,ritardo 25 ms e banda 10 Mbit/s
+67,18,17,TCP,01,vid-onnx_p17-r25b8_01,25ms 0ms 0% 8mbit,49,,0,ritardo 25 ms e banda 8 Mbit/s
+68,18,17,SRT,01,srt_p17-r25b8_01,25ms 0ms 0% 8mbit,49,,2650,ritardo 25 ms e banda 8 Mbit/s
+69,18,17,TCP,02,vid-onnx_p17-r25b8_02,25ms 0ms 0% 8mbit,49,,0,ritardo 25 ms e banda 8 Mbit/s
+70,18,17,SRT,02,srt_p17-r25b8_02,25ms 0ms 0% 8mbit,49,,2650,ritardo 25 ms e banda 8 Mbit/s
+71,19,01,TCP,02,vid-onnx_normale_02,togli,0,10,2650,"nessun disturbo, seconda volta (controllo di fine giornata)"
+72,19,01,SRT,02,srt_normale_02,togli,0,10,2650,"nessun disturbo, seconda volta (controllo di fine giornata)"

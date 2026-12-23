@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv*/
+.pytest_cache/
+.mypy_cache/
+
+# Written by the loader: CSV cache (examples/telerehab_data.py)
+.cache/
+
+# Tool and OS files
+desktop.ini
+Thumbs.db
+.DS_Store
+
+# Not published (see README, "What is not included")
+*.pcap
+*.pcapng
+*.h5
+*.onnx
+*.task
+*.npz
+*.avi
+*.mp4
+*.dll
+*.so
+*.pdf
+software/**/misure/
+software/**/catture/

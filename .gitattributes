@@ -1,0 +1,8 @@
+# Store every file byte-for-byte: shell scripts must keep LF (they run on the Linux
+# gateway), PowerShell scripts and Windows-generated logs keep CRLF.
+* -text
+
+# Keep GitHub language statistics on the code.
+data/** linguist-generated=true
+reports/** linguist-documentation=true
+docs/** linguist-documentation=true

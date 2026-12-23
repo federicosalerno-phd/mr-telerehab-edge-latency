@@ -1,0 +1,63 @@
+{
+  "ruolo": "ponte_zbook",
+  "config": {
+    "lato": "zbook",
+    "server": "10.66.2.2",
+    "ascolta": "0.0.0.0",
+    "porta_srt": 1234,
+    "porta_locale": 8865,
+    "app": [
+      "127.0.0.1",
+      8765
+    ],
+    "latenza_ms": null,
+    "multiplo_rtt": 2.5,
+    "latenza_minima_ms": 20,
+    "latenza_ritorno_ms": 20,
+    "ritorno_come_andata": false,
+    "senza_tsbpd": false,
+    "sonde": 3,
+    "nome_prova": "srt_p17-r25b8_01",
+    "cartella_misure": "C:\\PLP\\PONTE SRT\\misure",
+    "intervallo_s": 1.0,
+    "pacchetto_byte": 1316
+  },
+  "libsrt": "1.4.2",
+  "timer_1ms": true,
+  "rtt_sonde_ms": [
+    57.49,
+    53.27,
+    53.53
+  ],
+  "rtt_ms": 53.53,
+  "latenza_scelta_ms": 134,
+  "latenze_concordate": {
+    "andata_ms": 134,
+    "ritorno_ms": 20
+  },
+  "inizio": "2026-11-11T17:56:34",
+  "motivo_fine": "l'altro ponte ha chiuso SRT",
+  "max_messaggio_da_srt": 602,
+  "totali": {
+    "pacchetti_inviati": 867577.0,
+    "pacchetti_ricevuti": 5111.0,
+    "persi_visti_da_chi_invia": 804325.0,
+    "persi_visti_da_chi_riceve": 0.0,
+    "ritrasmessi": 804318.0,
+    "nak_inviati": 0.0,
+    "nak_ricevuti": 3022.0,
+    "buttati_in_invio_troppo_tardi": 0.0,
+    "buttati_in_ricezione_troppo_tardi": 0.0,
+    "rtt_ms": 114.871,
+    "latenza_ricezione_ms": 20.0,
+    "latenza_invio_ms": 134.0,
+    "fec_recuperati": 0.0,
+    "fec_non_recuperabili": 0.0,
+    "fec_pacchetti_extra": 0.0,
+    "buffer_ricezione_ms": 7.0,
+    "buffer_invio_ms": 1671.0,
+    "byte_da_tcp": 82165119,
+    "byte_da_srt": 1670711
+  },
+  "durata_s": 101.17
+}

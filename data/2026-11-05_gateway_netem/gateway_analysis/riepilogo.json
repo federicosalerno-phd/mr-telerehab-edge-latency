@@ -1,0 +1,1274 @@
+{
+  "creato": "05/11/2026 18:41",
+  "comando": [
+    "report_netem.py",
+    "--data",
+    "20261105",
+    "--paziente",
+    "../temp/zbook_20261105_misure",
+    "--uscita",
+    "../temp/report_20261105/report_netem",
+    "--note",
+    "05/11: videocamera USB SV-USB8MP02G-SFV 640x480 30 img/s; visore DIRETTA (FLUIDA in vid-onnx-fluida); server SERVER IA GPU (imm-tf/vid-tf con rete6g, le altre con .venv_gpu); SRT con buffer 2,5 x RTT"
+  ],
+  "config": {
+    "catture": "C:\\Users\\user\\Desktop\\PLP-XR\\GATEWAY\\catture",
+    "paziente": "..\\temp\\zbook_20261105_misure",
+    "data": "20261105",
+    "porta": 8765,
+    "cartella_misure": "..\\temp\\report_20261105\\report_netem",
+    "includi_tutte": false,
+    "porta_orologio": 8766
+  },
+  "ambiente": {
+    "sistema": "Windows-11-10.0.26300-SP0",
+    "python": "3.12.7"
+  },
+  "prove": [
+    {
+      "prova": "imm-tf_normale_01",
+      "scenario": "imm-tf_normale",
+      "catture": "C:\\Users\\user\\Desktop\\PLP-XR\\GATEWAY\\catture\\imm-tf_normale_01_gateway_20261105_150008",
+      "paziente": "..\\temp\\zbook_20261105_misure\\imm-tf_normale_01_paziente_20261105_150022",
+      "risultati": "..\\temp\\report_20261105\\report_netem\\giornata_20261105_183936\\imm-tf_normale_01_gateway_20261105_183939",
+      "esclusione": "",
+      "contorno": {
+        "motivo_fine_pc": "durata",
+        "frame_inviati": 2691,
+        "fps_invio": 30.01,
+        "ricevute_mano": 2691,
+        "ricevute_giudizio": 2632,
+        "persi_kernel": {
+          "lato_paziente": 0,
+          "lato_server": 0
+        },
+        "code_prima": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc fq_codel 0: dev ens1 root limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64",
+          "qdisc fq_codel 0: dev eno1 root limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "code_dopo": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc fq_codel 0: dev ens1 root limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64",
+          "qdisc fq_codel 0: dev eno1 root limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "problemi": [],
+        "file_mancanti": []
+      },
+      "avvisi_analisi": []
+    },
+    {
+      "prova": "imm-tf_normale_02",
+      "scenario": "imm-tf_normale",
+      "catture": "C:\\Users\\user\\Desktop\\PLP-XR\\GATEWAY\\catture\\imm-tf_normale_02_gateway_20261105_150445",
+      "paziente": "..\\temp\\zbook_20261105_misure\\imm-tf_normale_02_paziente_20261105_150503",
+      "risultati": "..\\temp\\report_20261105\\report_netem\\giornata_20261105_183936\\imm-tf_normale_02_gateway_20261105_183943",
+      "esclusione": "",
+      "contorno": {
+        "motivo_fine_pc": "durata",
+        "frame_inviati": 2690,
+        "fps_invio": 30.01,
+        "ricevute_mano": 2690,
+        "ricevute_giudizio": 2631,
+        "persi_kernel": {
+          "lato_paziente": 0,
+          "lato_server": 0
+        },
+        "code_prima": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc fq_codel 0: dev ens1 root limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64",
+          "qdisc fq_codel 0: dev eno1 root limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "code_dopo": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc fq_codel 0: dev ens1 root limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64",
+          "qdisc fq_codel 0: dev eno1 root limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "problemi": [],
+        "file_mancanti": []
+      },
+      "avvisi_analisi": []
+    },
+    {
+      "prova": "vid-tf_normale_01",
+      "scenario": "vid-tf_normale",
+      "catture": "C:\\Users\\user\\Desktop\\PLP-XR\\GATEWAY\\catture\\vid-tf_normale_01_gateway_20261105_150943",
+      "paziente": "..\\temp\\zbook_20261105_misure\\vid-tf_normale_01_paziente_20261105_150959",
+      "risultati": "..\\temp\\report_20261105\\report_netem\\giornata_20261105_183936\\vid-tf_normale_01_gateway_20261105_183948",
+      "esclusione": "",
+      "contorno": {
+        "motivo_fine_pc": "durata",
+        "frame_inviati": 2690,
+        "fps_invio": 30.01,
+        "ricevute_mano": 2690,
+        "ricevute_giudizio": 2630,
+        "persi_kernel": {
+          "lato_paziente": 0,
+          "lato_server": 0
+        },
+        "code_prima": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc fq_codel 0: dev ens1 root limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64",
+          "qdisc fq_codel 0: dev eno1 root limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "code_dopo": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc fq_codel 0: dev ens1 root limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64",
+          "qdisc fq_codel 0: dev eno1 root limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "problemi": [],
+        "file_mancanti": []
+      },
+      "avvisi_analisi": []
+    },
+    {
+      "prova": "vid-tf_normale_02",
+      "scenario": "vid-tf_normale",
+      "catture": "C:\\Users\\user\\Desktop\\PLP-XR\\GATEWAY\\catture\\vid-tf_normale_02_gateway_20261105_151946",
+      "paziente": "..\\temp\\zbook_20261105_misure\\vid-tf_normale_02_paziente_20261105_152001",
+      "risultati": "..\\temp\\report_20261105\\report_netem\\giornata_20261105_183936\\vid-tf_normale_02_gateway_20261105_183952",
+      "esclusione": "",
+      "contorno": {
+        "motivo_fine_pc": "durata",
+        "frame_inviati": 2692,
+        "fps_invio": 30.01,
+        "ricevute_mano": 2692,
+        "ricevute_giudizio": 2632,
+        "persi_kernel": {
+          "lato_paziente": 0,
+          "lato_server": 0
+        },
+        "code_prima": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc fq_codel 0: dev ens1 root limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64",
+          "qdisc fq_codel 0: dev eno1 root limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "code_dopo": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc fq_codel 0: dev ens1 root limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64",
+          "qdisc fq_codel 0: dev eno1 root limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "problemi": [],
+        "file_mancanti": []
+      },
+      "avvisi_analisi": []
+    },
+    {
+      "prova": "imm-onnx_normale_01",
+      "scenario": "imm-onnx_normale",
+      "catture": "C:\\Users\\user\\Desktop\\PLP-XR\\GATEWAY\\catture\\imm-onnx_normale_01_gateway_20261105_152340",
+      "paziente": "..\\temp\\zbook_20261105_misure\\imm-onnx_normale_01_paziente_20261105_152356",
+      "risultati": "..\\temp\\report_20261105\\report_netem\\giornata_20261105_183936\\imm-onnx_normale_01_gateway_20261105_183956",
+      "esclusione": "",
+      "contorno": {
+        "motivo_fine_pc": "durata",
+        "frame_inviati": 2691,
+        "fps_invio": 30.01,
+        "ricevute_mano": 2691,
+        "ricevute_giudizio": 2632,
+        "persi_kernel": {
+          "lato_paziente": 0,
+          "lato_server": 0
+        },
+        "code_prima": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc fq_codel 0: dev ens1 root limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64",
+          "qdisc fq_codel 0: dev eno1 root limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "code_dopo": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc fq_codel 0: dev ens1 root limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64",
+          "qdisc fq_codel 0: dev eno1 root limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "problemi": [],
+        "file_mancanti": []
+      },
+      "avvisi_analisi": []
+    },
+    {
+      "prova": "imm-onnx_normale_02",
+      "scenario": "imm-onnx_normale",
+      "catture": "C:\\Users\\user\\Desktop\\PLP-XR\\GATEWAY\\catture\\imm-onnx_normale_02_gateway_20261105_152624",
+      "paziente": "..\\temp\\zbook_20261105_misure\\imm-onnx_normale_02_paziente_20261105_152639",
+      "risultati": "..\\temp\\report_20261105\\report_netem\\giornata_20261105_183936\\imm-onnx_normale_02_gateway_20261105_184000",
+      "esclusione": "",
+      "contorno": {
+        "motivo_fine_pc": "durata",
+        "frame_inviati": 2690,
+        "fps_invio": 30.01,
+        "ricevute_mano": 2690,
+        "ricevute_giudizio": 2631,
+        "persi_kernel": {
+          "lato_paziente": 0,
+          "lato_server": 0
+        },
+        "code_prima": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc fq_codel 0: dev ens1 root limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64",
+          "qdisc fq_codel 0: dev eno1 root limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "code_dopo": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc fq_codel 0: dev ens1 root limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64",
+          "qdisc fq_codel 0: dev eno1 root limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "problemi": [],
+        "file_mancanti": []
+      },
+      "avvisi_analisi": []
+    },
+    {
+      "prova": "vid-onnx_normale_01",
+      "scenario": "vid-onnx_normale",
+      "catture": "C:\\Users\\user\\Desktop\\PLP-XR\\GATEWAY\\catture\\vid-onnx_normale_01_gateway_20261105_153133",
+      "paziente": "..\\temp\\zbook_20261105_misure\\vid-onnx_normale_01_paziente_20261105_153148",
+      "risultati": "..\\temp\\report_20261105\\report_netem\\giornata_20261105_183936\\vid-onnx_normale_01_gateway_20261105_184004",
+      "esclusione": "",
+      "contorno": {
+        "motivo_fine_pc": "durata",
+        "frame_inviati": 2690,
+        "fps_invio": 30.0,
+        "ricevute_mano": 2690,
+        "ricevute_giudizio": 2631,
+        "persi_kernel": {
+          "lato_paziente": 0,
+          "lato_server": 0
+        },
+        "code_prima": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc fq_codel 0: dev ens1 root limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64",
+          "qdisc fq_codel 0: dev eno1 root limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "code_dopo": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc fq_codel 0: dev ens1 root limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64",
+          "qdisc fq_codel 0: dev eno1 root limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "problemi": [],
+        "file_mancanti": []
+      },
+      "avvisi_analisi": []
+    },
+    {
+      "prova": "vid-onnx_normale_02",
+      "scenario": "vid-onnx_normale",
+      "catture": "C:\\Users\\user\\Desktop\\PLP-XR\\GATEWAY\\catture\\vid-onnx_normale_02_gateway_20261105_153416",
+      "paziente": "..\\temp\\zbook_20261105_misure\\vid-onnx_normale_02_paziente_20261105_153430",
+      "risultati": "..\\temp\\report_20261105\\report_netem\\giornata_20261105_183936\\vid-onnx_normale_02_gateway_20261105_184008",
+      "esclusione": "",
+      "contorno": {
+        "motivo_fine_pc": "durata",
+        "frame_inviati": 2690,
+        "fps_invio": 30.01,
+        "ricevute_mano": 2690,
+        "ricevute_giudizio": 2631,
+        "persi_kernel": {
+          "lato_paziente": 0,
+          "lato_server": 0
+        },
+        "code_prima": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc fq_codel 0: dev ens1 root limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64",
+          "qdisc fq_codel 0: dev eno1 root limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "code_dopo": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc fq_codel 0: dev ens1 root limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64",
+          "qdisc fq_codel 0: dev eno1 root limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "problemi": [],
+        "file_mancanti": []
+      },
+      "avvisi_analisi": []
+    },
+    {
+      "prova": "vid-onnx-fluida_normale_01",
+      "scenario": "vid-onnx-fluida_normale",
+      "catture": "C:\\Users\\user\\Desktop\\PLP-XR\\GATEWAY\\catture\\vid-onnx-fluida_normale_01_gateway_20261105_154825",
+      "paziente": "..\\temp\\zbook_20261105_misure\\vid-onnx-fluida_normale_01_paziente_20261105_154839",
+      "risultati": "..\\temp\\report_20261105\\report_netem\\giornata_20261105_183936\\vid-onnx-fluida_normale_01_gateway_20261105_184012",
+      "esclusione": "",
+      "contorno": {
+        "motivo_fine_pc": "durata",
+        "frame_inviati": 2692,
+        "fps_invio": 30.01,
+        "ricevute_mano": 2692,
+        "ricevute_giudizio": 2633,
+        "persi_kernel": {
+          "lato_paziente": 0,
+          "lato_server": 0
+        },
+        "code_prima": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc fq_codel 0: dev ens1 root limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64",
+          "qdisc fq_codel 0: dev eno1 root limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "code_dopo": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc fq_codel 0: dev ens1 root limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64",
+          "qdisc fq_codel 0: dev eno1 root limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "problemi": [],
+        "file_mancanti": []
+      },
+      "avvisi_analisi": []
+    },
+    {
+      "prova": "vid-onnx-fluida_normale_02",
+      "scenario": "vid-onnx-fluida_normale",
+      "catture": "C:\\Users\\user\\Desktop\\PLP-XR\\GATEWAY\\catture\\vid-onnx-fluida_normale_02_gateway_20261105_155110",
+      "paziente": "..\\temp\\zbook_20261105_misure\\vid-onnx-fluida_normale_02_paziente_20261105_155122",
+      "risultati": "..\\temp\\report_20261105\\report_netem\\giornata_20261105_183936\\vid-onnx-fluida_normale_02_gateway_20261105_184016",
+      "esclusione": "",
+      "contorno": {
+        "motivo_fine_pc": "durata",
+        "frame_inviati": 2691,
+        "fps_invio": 30.01,
+        "ricevute_mano": 2691,
+        "ricevute_giudizio": 2632,
+        "persi_kernel": {
+          "lato_paziente": 0,
+          "lato_server": 0
+        },
+        "code_prima": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc fq_codel 0: dev ens1 root limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64",
+          "qdisc fq_codel 0: dev eno1 root limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "code_dopo": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc fq_codel 0: dev ens1 root limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64",
+          "qdisc fq_codel 0: dev eno1 root limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "problemi": [],
+        "file_mancanti": []
+      },
+      "avvisi_analisi": []
+    },
+    {
+      "prova": "srt_normale_01",
+      "scenario": "srt_normale",
+      "catture": "C:\\Users\\user\\Desktop\\PLP-XR\\GATEWAY\\catture\\srt_normale_01_gateway_20261105_155822",
+      "paziente": "..\\temp\\zbook_20261105_misure\\srt_normale_01_paziente_20261105_155835",
+      "risultati": "..\\temp\\report_20261105\\report_netem\\giornata_20261105_183936\\srt_normale_01_gateway_20261105_184018",
+      "esclusione": "cattura incompleta: 0 FRAME abbinati su 2694 inviati dal PC (cattura partita tardi o fermata presto?)",
+      "contorno": {
+        "motivo_fine_pc": "durata",
+        "frame_inviati": 2694,
+        "fps_invio": 30.01,
+        "ricevute_mano": 2694,
+        "ricevute_giudizio": 2635,
+        "persi_kernel": {
+          "lato_paziente": 0,
+          "lato_server": 0
+        },
+        "code_prima": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc fq_codel 0: dev ens1 root limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64",
+          "qdisc fq_codel 0: dev eno1 root limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "code_dopo": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc fq_codel 0: dev ens1 root limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64",
+          "qdisc fq_codel 0: dev eno1 root limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "problemi": [],
+        "file_mancanti": []
+      },
+      "avvisi_analisi": []
+    },
+    {
+      "prova": "srt_normale_02",
+      "scenario": "srt_normale",
+      "catture": "C:\\Users\\user\\Desktop\\PLP-XR\\GATEWAY\\catture\\srt_normale_02_gateway_20261105_161036",
+      "paziente": "..\\temp\\zbook_20261105_misure\\srt_normale_02_paziente_20261105_161047",
+      "risultati": "..\\temp\\report_20261105\\report_netem\\giornata_20261105_183936\\srt_normale_02_gateway_20261105_184019",
+      "esclusione": "cattura incompleta: 0 FRAME abbinati su 2693 inviati dal PC (cattura partita tardi o fermata presto?)",
+      "contorno": {
+        "motivo_fine_pc": "durata",
+        "frame_inviati": 2693,
+        "fps_invio": 30.01,
+        "ricevute_mano": 2693,
+        "ricevute_giudizio": 2634,
+        "persi_kernel": {
+          "lato_paziente": 0,
+          "lato_server": 0
+        },
+        "code_prima": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc fq_codel 0: dev ens1 root limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64",
+          "qdisc fq_codel 0: dev eno1 root limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "code_dopo": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc fq_codel 0: dev ens1 root limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64",
+          "qdisc fq_codel 0: dev eno1 root limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "problemi": [],
+        "file_mancanti": []
+      },
+      "avvisi_analisi": []
+    },
+    {
+      "prova": "vid-onnx_ritardo10_01",
+      "scenario": "vid-onnx_ritardo10",
+      "catture": "C:\\Users\\user\\Desktop\\PLP-XR\\GATEWAY\\catture\\vid-onnx_ritardo10_01_gateway_20261105_161450",
+      "paziente": "..\\temp\\zbook_20261105_misure\\vid-onnx_ritardo10_01_paziente_20261105_161507",
+      "risultati": "..\\temp\\report_20261105\\report_netem\\giornata_20261105_183936\\vid-onnx_ritardo10_01_gateway_20261105_184023",
+      "esclusione": "",
+      "contorno": {
+        "motivo_fine_pc": "durata",
+        "frame_inviati": 2692,
+        "fps_invio": 30.01,
+        "ricevute_mano": 2692,
+        "ricevute_giudizio": 2633,
+        "persi_kernel": {
+          "lato_paziente": 0,
+          "lato_server": 0
+        },
+        "code_prima": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 100000 delay 10ms rate 10Gbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 100000 delay 10ms rate 10Gbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "code_dopo": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 100000 delay 10ms rate 10Gbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 100000 delay 10ms rate 10Gbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "problemi": [],
+        "file_mancanti": []
+      },
+      "avvisi_analisi": []
+    },
+    {
+      "prova": "vid-onnx_ritardo10_02",
+      "scenario": "vid-onnx_ritardo10",
+      "catture": "C:\\Users\\user\\Desktop\\PLP-XR\\GATEWAY\\catture\\vid-onnx_ritardo10_02_gateway_20261105_161743",
+      "paziente": "..\\temp\\zbook_20261105_misure\\vid-onnx_ritardo10_02_paziente_20261105_161754",
+      "risultati": "..\\temp\\report_20261105\\report_netem\\giornata_20261105_183936\\vid-onnx_ritardo10_02_gateway_20261105_184027",
+      "esclusione": "",
+      "contorno": {
+        "motivo_fine_pc": "durata",
+        "frame_inviati": 2694,
+        "fps_invio": 30.01,
+        "ricevute_mano": 2694,
+        "ricevute_giudizio": 2635,
+        "persi_kernel": {
+          "lato_paziente": 0,
+          "lato_server": 0
+        },
+        "code_prima": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 100000 delay 10ms rate 10Gbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 100000 delay 10ms rate 10Gbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "code_dopo": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 100000 delay 10ms rate 10Gbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 100000 delay 10ms rate 10Gbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "problemi": [],
+        "file_mancanti": []
+      },
+      "avvisi_analisi": []
+    },
+    {
+      "prova": "vid-onnx_ritardo50j5_01",
+      "scenario": "vid-onnx_ritardo50j5",
+      "catture": "C:\\Users\\user\\Desktop\\PLP-XR\\GATEWAY\\catture\\vid-onnx_ritardo50j5_01_gateway_20261105_162305",
+      "paziente": "..\\temp\\zbook_20261105_misure\\vid-onnx_ritardo50j5_01_paziente_20261105_162323",
+      "risultati": "..\\temp\\report_20261105\\report_netem\\giornata_20261105_183936\\vid-onnx_ritardo50j5_01_gateway_20261105_184031",
+      "esclusione": "",
+      "contorno": {
+        "motivo_fine_pc": "durata",
+        "frame_inviati": 2695,
+        "fps_invio": 29.98,
+        "ricevute_mano": 2695,
+        "ricevute_giudizio": 2636,
+        "persi_kernel": {
+          "lato_paziente": 0,
+          "lato_server": 0
+        },
+        "code_prima": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 100000 delay 50ms 5ms rate 10Gbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 100000 delay 50ms 5ms rate 10Gbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "code_dopo": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 100000 delay 50ms 5ms rate 10Gbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 100000 delay 50ms 5ms rate 10Gbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "problemi": [],
+        "file_mancanti": []
+      },
+      "avvisi_analisi": []
+    },
+    {
+      "prova": "vid-onnx_ritardo50j5_02",
+      "scenario": "vid-onnx_ritardo50j5",
+      "catture": "C:\\Users\\user\\Desktop\\PLP-XR\\GATEWAY\\catture\\vid-onnx_ritardo50j5_02_gateway_20261105_162618",
+      "paziente": "..\\temp\\zbook_20261105_misure\\vid-onnx_ritardo50j5_02_paziente_20261105_162630",
+      "risultati": "..\\temp\\report_20261105\\report_netem\\giornata_20261105_183936\\vid-onnx_ritardo50j5_02_gateway_20261105_184036",
+      "esclusione": "",
+      "contorno": {
+        "motivo_fine_pc": "durata",
+        "frame_inviati": 2694,
+        "fps_invio": 29.97,
+        "ricevute_mano": 2694,
+        "ricevute_giudizio": 2635,
+        "persi_kernel": {
+          "lato_paziente": 0,
+          "lato_server": 0
+        },
+        "code_prima": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 100000 delay 50ms 5ms rate 10Gbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 100000 delay 50ms 5ms rate 10Gbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "code_dopo": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 100000 delay 50ms 5ms rate 10Gbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 100000 delay 50ms 5ms rate 10Gbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "problemi": [],
+        "file_mancanti": []
+      },
+      "avvisi_analisi": []
+    },
+    {
+      "prova": "srt_ritardo50j5_01",
+      "scenario": "srt_ritardo50j5",
+      "catture": "C:\\Users\\user\\Desktop\\PLP-XR\\GATEWAY\\catture\\srt_ritardo50j5_01_gateway_20261105_163042",
+      "paziente": "..\\temp\\zbook_20261105_misure\\srt_ritardo50j5_01_paziente_20261105_163056",
+      "risultati": "..\\temp\\report_20261105\\report_netem\\giornata_20261105_183936\\srt_ritardo50j5_01_gateway_20261105_184037",
+      "esclusione": "cattura incompleta: 0 FRAME abbinati su 2701 inviati dal PC (cattura partita tardi o fermata presto?)",
+      "contorno": {
+        "motivo_fine_pc": "durata",
+        "frame_inviati": 2701,
+        "fps_invio": 30.0,
+        "ricevute_mano": 2701,
+        "ricevute_giudizio": 2642,
+        "persi_kernel": {
+          "lato_paziente": 0,
+          "lato_server": 0
+        },
+        "code_prima": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 100000 delay 50ms 5ms rate 10Gbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 100000 delay 50ms 5ms rate 10Gbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "code_dopo": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 100000 delay 50ms 5ms rate 10Gbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 100000 delay 50ms 5ms rate 10Gbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "problemi": [],
+        "file_mancanti": []
+      },
+      "avvisi_analisi": []
+    },
+    {
+      "prova": "srt_ritardo50j5_02",
+      "scenario": "srt_ritardo50j5",
+      "catture": "C:\\Users\\user\\Desktop\\PLP-XR\\GATEWAY\\catture\\srt_ritardo50j5_02_gateway_20261105_163912",
+      "paziente": "..\\temp\\zbook_20261105_misure\\srt_ritardo50j5_02_paziente_20261105_163926",
+      "risultati": "..\\temp\\report_20261105\\report_netem\\giornata_20261105_183936\\srt_ritardo50j5_02_gateway_20261105_184039",
+      "esclusione": "cattura incompleta: 0 FRAME abbinati su 2701 inviati dal PC (cattura partita tardi o fermata presto?)",
+      "contorno": {
+        "motivo_fine_pc": "durata",
+        "frame_inviati": 2701,
+        "fps_invio": 30.01,
+        "ricevute_mano": 2701,
+        "ricevute_giudizio": 2642,
+        "persi_kernel": {
+          "lato_paziente": 0,
+          "lato_server": 0
+        },
+        "code_prima": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 100000 delay 50ms 5ms rate 10Gbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 100000 delay 50ms 5ms rate 10Gbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "code_dopo": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 100000 delay 50ms 5ms rate 10Gbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 100000 delay 50ms 5ms rate 10Gbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "problemi": [],
+        "file_mancanti": []
+      },
+      "avvisi_analisi": []
+    },
+    {
+      "prova": "vid-onnx_perdita1_01",
+      "scenario": "vid-onnx_perdita1",
+      "catture": "C:\\Users\\user\\Desktop\\PLP-XR\\GATEWAY\\catture\\vid-onnx_perdita1_01_gateway_20261105_164410",
+      "paziente": "..\\temp\\zbook_20261105_misure\\vid-onnx_perdita1_01_paziente_20261105_164425",
+      "risultati": "..\\temp\\report_20261105\\report_netem\\giornata_20261105_183936\\vid-onnx_perdita1_01_gateway_20261105_184040",
+      "esclusione": "",
+      "contorno": {
+        "motivo_fine_pc": "durata",
+        "frame_inviati": 685,
+        "fps_invio": 7.62,
+        "ricevute_mano": 683,
+        "ricevute_giudizio": 624,
+        "persi_kernel": {
+          "lato_paziente": 0,
+          "lato_server": 0
+        },
+        "code_prima": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 100000 delay 50ms 5ms loss 1% rate 10Gbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 100000 delay 50ms 5ms loss 1% rate 10Gbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "code_dopo": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 100000 delay 50ms 5ms loss 1% rate 10Gbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 100000 delay 50ms 5ms loss 1% rate 10Gbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "problemi": [],
+        "file_mancanti": []
+      },
+      "avvisi_analisi": []
+    },
+    {
+      "prova": "vid-onnx_perdita1_02",
+      "scenario": "vid-onnx_perdita1",
+      "catture": "C:\\Users\\user\\Desktop\\PLP-XR\\GATEWAY\\catture\\vid-onnx_perdita1_02_gateway_20261105_164722",
+      "paziente": "..\\temp\\zbook_20261105_misure\\vid-onnx_perdita1_02_paziente_20261105_164738",
+      "risultati": "..\\temp\\report_20261105\\report_netem\\giornata_20261105_183936\\vid-onnx_perdita1_02_gateway_20261105_184041",
+      "esclusione": "",
+      "contorno": {
+        "motivo_fine_pc": "durata",
+        "frame_inviati": 638,
+        "fps_invio": 7.08,
+        "ricevute_mano": 638,
+        "ricevute_giudizio": 579,
+        "persi_kernel": {
+          "lato_paziente": 0,
+          "lato_server": 0
+        },
+        "code_prima": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 100000 delay 50ms 5ms loss 1% rate 10Gbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 100000 delay 50ms 5ms loss 1% rate 10Gbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "code_dopo": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 100000 delay 50ms 5ms loss 1% rate 10Gbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 100000 delay 50ms 5ms loss 1% rate 10Gbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "problemi": [],
+        "file_mancanti": []
+      },
+      "avvisi_analisi": []
+    },
+    {
+      "prova": "srt_perdita1_01",
+      "scenario": "srt_perdita1",
+      "catture": "C:\\Users\\user\\Desktop\\PLP-XR\\GATEWAY\\catture\\srt_perdita1_01_gateway_20261105_165338",
+      "paziente": "..\\temp\\zbook_20261105_misure\\srt_perdita1_01_paziente_20261105_165350",
+      "risultati": "..\\temp\\report_20261105\\report_netem\\giornata_20261105_183936\\srt_perdita1_01_gateway_20261105_184043",
+      "esclusione": "cattura incompleta: 0 FRAME abbinati su 2700 inviati dal PC (cattura partita tardi o fermata presto?)",
+      "contorno": {
+        "motivo_fine_pc": "durata",
+        "frame_inviati": 2700,
+        "fps_invio": 30.0,
+        "ricevute_mano": 2700,
+        "ricevute_giudizio": 2641,
+        "persi_kernel": {
+          "lato_paziente": 0,
+          "lato_server": 0
+        },
+        "code_prima": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 100000 delay 50ms 5ms loss 1% rate 10Gbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 100000 delay 50ms 5ms loss 1% rate 10Gbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "code_dopo": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 100000 delay 50ms 5ms loss 1% rate 10Gbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 100000 delay 50ms 5ms loss 1% rate 10Gbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "problemi": [],
+        "file_mancanti": []
+      },
+      "avvisi_analisi": []
+    },
+    {
+      "prova": "srt_perdita1_02",
+      "scenario": "srt_perdita1",
+      "catture": "C:\\Users\\user\\Desktop\\PLP-XR\\GATEWAY\\catture\\srt_perdita1_02_gateway_20261105_165820",
+      "paziente": "..\\temp\\zbook_20261105_misure\\srt_perdita1_02_paziente_20261105_165833",
+      "risultati": "..\\temp\\report_20261105\\report_netem\\giornata_20261105_183936\\srt_perdita1_02_gateway_20261105_184044",
+      "esclusione": "cattura incompleta: 0 FRAME abbinati su 2701 inviati dal PC (cattura partita tardi o fermata presto?)",
+      "contorno": {
+        "motivo_fine_pc": "durata",
+        "frame_inviati": 2701,
+        "fps_invio": 30.0,
+        "ricevute_mano": 2701,
+        "ricevute_giudizio": 2642,
+        "persi_kernel": {
+          "lato_paziente": 0,
+          "lato_server": 0
+        },
+        "code_prima": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 100000 delay 50ms 5ms loss 1% rate 10Gbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 100000 delay 50ms 5ms loss 1% rate 10Gbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "code_dopo": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 100000 delay 50ms 5ms loss 1% rate 10Gbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 100000 delay 50ms 5ms loss 1% rate 10Gbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "problemi": [],
+        "file_mancanti": []
+      },
+      "avvisi_analisi": []
+    },
+    {
+      "prova": "vid-onnx_solo-perdita1_01",
+      "scenario": "vid-onnx_solo-perdita1",
+      "catture": "C:\\Users\\user\\Desktop\\PLP-XR\\GATEWAY\\catture\\vid-onnx_solo-perdita1_01_gateway_20261105_170246",
+      "paziente": "..\\temp\\zbook_20261105_misure\\vid-onnx_solo-perdita1_01_paziente_20261105_170302",
+      "risultati": "..\\temp\\report_20261105\\report_netem\\giornata_20261105_183936\\vid-onnx_solo-perdita1_01_gateway_20261105_184048",
+      "esclusione": "",
+      "contorno": {
+        "motivo_fine_pc": "durata",
+        "frame_inviati": 2681,
+        "fps_invio": 29.91,
+        "ricevute_mano": 2681,
+        "ricevute_giudizio": 2622,
+        "persi_kernel": {
+          "lato_paziente": 0,
+          "lato_server": 0
+        },
+        "code_prima": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 100000 loss 1% rate 10Gbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 100000 loss 1% rate 10Gbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "code_dopo": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 100000 loss 1% rate 10Gbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 100000 loss 1% rate 10Gbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "problemi": [],
+        "file_mancanti": []
+      },
+      "avvisi_analisi": []
+    },
+    {
+      "prova": "vid-onnx_solo-perdita1_02",
+      "scenario": "vid-onnx_solo-perdita1",
+      "catture": "C:\\Users\\user\\Desktop\\PLP-XR\\GATEWAY\\catture\\vid-onnx_solo-perdita1_02_gateway_20261105_170554",
+      "paziente": "..\\temp\\zbook_20261105_misure\\vid-onnx_solo-perdita1_02_paziente_20261105_170607",
+      "risultati": "..\\temp\\report_20261105\\report_netem\\giornata_20261105_183936\\vid-onnx_solo-perdita1_02_gateway_20261105_184052",
+      "esclusione": "",
+      "contorno": {
+        "motivo_fine_pc": "durata",
+        "frame_inviati": 2687,
+        "fps_invio": 29.97,
+        "ricevute_mano": 2687,
+        "ricevute_giudizio": 2628,
+        "persi_kernel": {
+          "lato_paziente": 0,
+          "lato_server": 0
+        },
+        "code_prima": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 100000 loss 1% rate 10Gbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 100000 loss 1% rate 10Gbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "code_dopo": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 100000 loss 1% rate 10Gbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 100000 loss 1% rate 10Gbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "problemi": [],
+        "file_mancanti": []
+      },
+      "avvisi_analisi": []
+    },
+    {
+      "prova": "srt_solo-perdita1_01",
+      "scenario": "srt_solo-perdita1",
+      "catture": "C:\\Users\\user\\Desktop\\PLP-XR\\GATEWAY\\catture\\srt_solo-perdita1_01_gateway_20261105_171934",
+      "paziente": "..\\temp\\zbook_20261105_misure\\srt_solo-perdita1_01_paziente_20261105_171945",
+      "risultati": "..\\temp\\report_20261105\\report_netem\\giornata_20261105_183936\\srt_solo-perdita1_01_gateway_20261105_184053",
+      "esclusione": "cattura incompleta: 0 FRAME abbinati su 2692 inviati dal PC (cattura partita tardi o fermata presto?)",
+      "contorno": {
+        "motivo_fine_pc": "durata",
+        "frame_inviati": 2692,
+        "fps_invio": 29.98,
+        "ricevute_mano": 2692,
+        "ricevute_giudizio": 2633,
+        "persi_kernel": {
+          "lato_paziente": 0,
+          "lato_server": 0
+        },
+        "code_prima": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 100000 loss 1% rate 10Gbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 100000 loss 1% rate 10Gbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "code_dopo": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 100000 loss 1% rate 10Gbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 100000 loss 1% rate 10Gbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "problemi": [],
+        "file_mancanti": []
+      },
+      "avvisi_analisi": []
+    },
+    {
+      "prova": "vid-onnx_perdita01_01",
+      "scenario": "vid-onnx_perdita01",
+      "catture": "C:\\Users\\user\\Desktop\\PLP-XR\\GATEWAY\\catture\\vid-onnx_perdita01_01_gateway_20261105_172414",
+      "paziente": "..\\temp\\zbook_20261105_misure\\vid-onnx_perdita01_01_paziente_20261105_172429",
+      "risultati": "..\\temp\\report_20261105\\report_netem\\giornata_20261105_183936\\vid-onnx_perdita01_01_gateway_20261105_184056",
+      "esclusione": "",
+      "contorno": {
+        "motivo_fine_pc": "durata",
+        "frame_inviati": 2061,
+        "fps_invio": 22.94,
+        "ricevute_mano": 2061,
+        "ricevute_giudizio": 2002,
+        "persi_kernel": {
+          "lato_paziente": 0,
+          "lato_server": 0
+        },
+        "code_prima": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 100000 delay 50ms 5ms loss 0.1% rate 10Gbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 100000 delay 50ms 5ms loss 0.1% rate 10Gbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "code_dopo": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 100000 delay 50ms 5ms loss 0.1% rate 10Gbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 100000 delay 50ms 5ms loss 0.1% rate 10Gbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "problemi": [],
+        "file_mancanti": []
+      },
+      "avvisi_analisi": []
+    },
+    {
+      "prova": "srt_perdita01_01",
+      "scenario": "srt_perdita01",
+      "catture": "C:\\Users\\user\\Desktop\\PLP-XR\\GATEWAY\\catture\\srt_perdita01_01_gateway_20261105_172711",
+      "paziente": "..\\temp\\zbook_20261105_misure\\srt_perdita01_01_paziente_20261105_172729",
+      "risultati": "..\\temp\\report_20261105\\report_netem\\giornata_20261105_183936\\srt_perdita01_01_gateway_20261105_184058",
+      "esclusione": "cattura incompleta: 0 FRAME abbinati su 2696 inviati dal PC (cattura partita tardi o fermata presto?)",
+      "contorno": {
+        "motivo_fine_pc": "durata",
+        "frame_inviati": 2696,
+        "fps_invio": 29.95,
+        "ricevute_mano": 2696,
+        "ricevute_giudizio": 2637,
+        "persi_kernel": {
+          "lato_paziente": 0,
+          "lato_server": 0
+        },
+        "code_prima": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 100000 delay 50ms 5ms loss 0.1% rate 10Gbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 100000 delay 50ms 5ms loss 0.1% rate 10Gbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "code_dopo": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 100000 delay 50ms 5ms loss 0.1% rate 10Gbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 100000 delay 50ms 5ms loss 0.1% rate 10Gbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "problemi": [],
+        "file_mancanti": []
+      },
+      "avvisi_analisi": []
+    },
+    {
+      "prova": "vid-onnx_perdita001_01",
+      "scenario": "vid-onnx_perdita001",
+      "catture": "C:\\Users\\user\\Desktop\\PLP-XR\\GATEWAY\\catture\\vid-onnx_perdita001_01_gateway_20261105_173131",
+      "paziente": "..\\temp\\zbook_20261105_misure\\vid-onnx_perdita001_01_paziente_20261105_173147",
+      "risultati": "..\\temp\\report_20261105\\report_netem\\giornata_20261105_183936\\vid-onnx_perdita001_01_gateway_20261105_184102",
+      "esclusione": "",
+      "contorno": {
+        "motivo_fine_pc": "durata",
+        "frame_inviati": 2683,
+        "fps_invio": 29.85,
+        "ricevute_mano": 2683,
+        "ricevute_giudizio": 2624,
+        "persi_kernel": {
+          "lato_paziente": 0,
+          "lato_server": 0
+        },
+        "code_prima": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 100000 delay 50ms 5ms loss 0.01% rate 10Gbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 100000 delay 50ms 5ms loss 0.01% rate 10Gbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "code_dopo": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 100000 delay 50ms 5ms loss 0.01% rate 10Gbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 100000 delay 50ms 5ms loss 0.01% rate 10Gbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "problemi": [],
+        "file_mancanti": []
+      },
+      "avvisi_analisi": []
+    },
+    {
+      "prova": "srt_perdita001_01",
+      "scenario": "srt_perdita001",
+      "catture": "C:\\Users\\user\\Desktop\\PLP-XR\\GATEWAY\\catture\\srt_perdita001_01_gateway_20261105_173535",
+      "paziente": "..\\temp\\zbook_20261105_misure\\srt_perdita001_01_paziente_20261105_173543",
+      "risultati": "..\\temp\\report_20261105\\report_netem\\giornata_20261105_183936\\srt_perdita001_01_gateway_20261105_184103",
+      "esclusione": "cattura incompleta: 0 FRAME abbinati su 2694 inviati dal PC (cattura partita tardi o fermata presto?)",
+      "contorno": {
+        "motivo_fine_pc": "durata",
+        "frame_inviati": 2694,
+        "fps_invio": 29.93,
+        "ricevute_mano": 2694,
+        "ricevute_giudizio": 2635,
+        "persi_kernel": {
+          "lato_paziente": 0,
+          "lato_server": 0
+        },
+        "code_prima": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 100000 delay 50ms 5ms loss 0.01% rate 10Gbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 100000 delay 50ms 5ms loss 0.01% rate 10Gbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "code_dopo": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 100000 delay 50ms 5ms loss 0.01% rate 10Gbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 100000 delay 50ms 5ms loss 0.01% rate 10Gbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "problemi": [],
+        "file_mancanti": []
+      },
+      "avvisi_analisi": []
+    },
+    {
+      "prova": "vid-onnx_ritardo10-perdita1_01",
+      "scenario": "vid-onnx_ritardo10-perdita1",
+      "catture": "C:\\Users\\user\\Desktop\\PLP-XR\\GATEWAY\\catture\\vid-onnx_ritardo10-perdita1_01_gateway_20261105_173927",
+      "paziente": "..\\temp\\zbook_20261105_misure\\vid-onnx_ritardo10-perdita1_01_paziente_20261105_173942",
+      "risultati": "..\\temp\\report_20261105\\report_netem\\giornata_20261105_183936\\vid-onnx_ritardo10-perdita1_01_gateway_20261105_184107",
+      "esclusione": "",
+      "contorno": {
+        "motivo_fine_pc": "durata",
+        "frame_inviati": 2648,
+        "fps_invio": 29.51,
+        "ricevute_mano": 2648,
+        "ricevute_giudizio": 2589,
+        "persi_kernel": {
+          "lato_paziente": 0,
+          "lato_server": 0
+        },
+        "code_prima": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 100000 delay 10ms loss 1% rate 10Gbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 100000 delay 10ms loss 1% rate 10Gbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "code_dopo": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 100000 delay 10ms loss 1% rate 10Gbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 100000 delay 10ms loss 1% rate 10Gbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "problemi": [],
+        "file_mancanti": []
+      },
+      "avvisi_analisi": []
+    },
+    {
+      "prova": "srt_ritardo10-perdita1_01",
+      "scenario": "srt_ritardo10-perdita1",
+      "catture": "C:\\Users\\user\\Desktop\\PLP-XR\\GATEWAY\\catture\\srt_ritardo10-perdita1_01_gateway_20261105_175303",
+      "paziente": "..\\temp\\zbook_20261105_misure\\srt_ritardo10-perdita1_01_paziente_20261105_175311",
+      "risultati": "..\\temp\\report_20261105\\report_netem\\giornata_20261105_183936\\srt_ritardo10-perdita1_01_gateway_20261105_184109",
+      "esclusione": "cattura incompleta: 0 FRAME abbinati su 2694 inviati dal PC (cattura partita tardi o fermata presto?)",
+      "contorno": {
+        "motivo_fine_pc": "durata",
+        "frame_inviati": 2694,
+        "fps_invio": 29.94,
+        "ricevute_mano": 2694,
+        "ricevute_giudizio": 2635,
+        "persi_kernel": {
+          "lato_paziente": 0,
+          "lato_server": 0
+        },
+        "code_prima": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 100000 delay 10ms loss 1% rate 10Gbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 100000 delay 10ms loss 1% rate 10Gbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "code_dopo": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 100000 delay 10ms loss 1% rate 10Gbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 100000 delay 10ms loss 1% rate 10Gbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "problemi": [],
+        "file_mancanti": []
+      },
+      "avvisi_analisi": []
+    },
+    {
+      "prova": "vid-onnx_perdita1-leggero_01",
+      "scenario": "vid-onnx_perdita1-leggero",
+      "catture": "C:\\Users\\user\\Desktop\\PLP-XR\\GATEWAY\\catture\\vid-onnx_perdita1-leggero_01_gateway_20261105_175631",
+      "paziente": "..\\temp\\zbook_20261105_misure\\vid-onnx_perdita1-leggero_01_paziente_20261105_175644",
+      "risultati": "..\\temp\\report_20261105\\report_netem\\giornata_20261105_183936\\vid-onnx_perdita1-leggero_01_gateway_20261105_184110",
+      "esclusione": "",
+      "contorno": {
+        "motivo_fine_pc": "durata",
+        "frame_inviati": 1769,
+        "fps_invio": 19.67,
+        "ricevute_mano": 1769,
+        "ricevute_giudizio": 1710,
+        "persi_kernel": {
+          "lato_paziente": 0,
+          "lato_server": 0
+        },
+        "code_prima": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 100000 delay 50ms 5ms loss 1% rate 10Gbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 100000 delay 50ms 5ms loss 1% rate 10Gbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "code_dopo": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 100000 delay 50ms 5ms loss 1% rate 10Gbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 100000 delay 50ms 5ms loss 1% rate 10Gbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "problemi": [],
+        "file_mancanti": []
+      },
+      "avvisi_analisi": []
+    }
+  ],
+  "cartelle_pc_senza_catture": [],
+  "avvisi": [
+    "srt_normale_01: esclusa (cattura incompleta: 0 FRAME abbinati su 2694 inviati dal PC (cattura partita tardi o fermata presto?))",
+    "srt_normale_02: esclusa (cattura incompleta: 0 FRAME abbinati su 2693 inviati dal PC (cattura partita tardi o fermata presto?))",
+    "srt_ritardo50j5_01: esclusa (cattura incompleta: 0 FRAME abbinati su 2701 inviati dal PC (cattura partita tardi o fermata presto?))",
+    "srt_ritardo50j5_02: esclusa (cattura incompleta: 0 FRAME abbinati su 2701 inviati dal PC (cattura partita tardi o fermata presto?))",
+    "srt_perdita1_01: esclusa (cattura incompleta: 0 FRAME abbinati su 2700 inviati dal PC (cattura partita tardi o fermata presto?))",
+    "srt_perdita1_02: esclusa (cattura incompleta: 0 FRAME abbinati su 2701 inviati dal PC (cattura partita tardi o fermata presto?))",
+    "srt_solo-perdita1_01: esclusa (cattura incompleta: 0 FRAME abbinati su 2692 inviati dal PC (cattura partita tardi o fermata presto?))",
+    "srt_perdita01_01: esclusa (cattura incompleta: 0 FRAME abbinati su 2696 inviati dal PC (cattura partita tardi o fermata presto?))",
+    "srt_perdita001_01: esclusa (cattura incompleta: 0 FRAME abbinati su 2694 inviati dal PC (cattura partita tardi o fermata presto?))",
+    "srt_ritardo10-perdita1_01: esclusa (cattura incompleta: 0 FRAME abbinati su 2694 inviati dal PC (cattura partita tardi o fermata presto?))"
+  ]
+}

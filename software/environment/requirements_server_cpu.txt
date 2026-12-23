@@ -1,0 +1,29 @@
+# Server IA su un PC Windows: stesse versioni del server delle misure (SERVER IA GPU\.venv_gpu,
+# 04/11/2026), ma ONNX Runtime per CPU al posto di onnxruntime-gpu e senza onnx (h5py resta: serve al controllo numerico d'avvio della LSTM).
+# Si usa SOLO con:  server_ia.py --modalita-mano video --motore-lstm onnx-cpu   (niente TensorFlow).
+# Python 3.12 (come sul server delle misure) o 3.13. Installazione: installa_server.ps1 (pacchetti\windows-comune + windows-py312 o windows-py313, senza Internet).
+absl-py==2.4.0
+cffi==2.1.1
+contourpy==1.4.0
+cycler==0.12.1
+flatbuffers==25.12.19
+fonttools==4.68.0
+h5py==3.14.0
+kiwisolver==1.5.1
+matplotlib==3.10.8
+mediapipe==0.10.33
+ml_dtypes==0.5.4
+numpy==2.4.4
+onnxruntime==1.31.1
+opencv-contrib-python==4.13.0.92
+opencv-python==4.13.0.92
+packaging==26.3
+pillow==13.0.0
+protobuf==7.34.1
+pycparser==3.12
+pyparsing==3.3.3
+python-dateutil==4.0.0
+sounddevice==0.5.5
+typing_extensions==4.16.0
+tzdata==2026.6
+websockets==16.0

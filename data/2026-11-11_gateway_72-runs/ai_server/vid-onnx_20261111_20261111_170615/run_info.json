@@ -1,0 +1,183 @@
+{
+  "ruolo": "server_ia",
+  "paziente": "('10.66.1.1', 40000)",
+  "tcp_nodelay": true,
+  "orologio_separato": "ws://0.0.0.0:8766/orologio",
+  "config": {
+    "host": "0.0.0.0",
+    "porta": 8765,
+    "porta_orologio": 8766,
+    "modello_lstm": "C:\\Users\\user\\Desktop\\PLP-XR\\SERVER IA GPU\\modelli\\model_real_4p_best.h5",
+    "motore_lstm": "onnx-cpu",
+    "modello_lstm_onnx": "C:\\Users\\user\\Desktop\\PLP-XR\\SERVER IA GPU\\modelli\\lstm_gesti.onnx",
+    "thread_lstm": 1,
+    "modello_mano": "C:\\Users\\user\\Desktop\\PLP-XR\\SERVER IA GPU\\modelli\\hand_landmarker.task",
+    "modalita_mano": "video",
+    "posizione_camera": "frontale",
+    "inverti_normale_palmo": false,
+    "soglia_confidenza": 0.6,
+    "conferme_giudizio": 1,
+    "passo_finestra": 1,
+    "passo_lstm": 1,
+    "esercizi": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "durata_esercizio_s": 30.0,
+    "cartella_misure": "C:\\Users\\user\\Desktop\\PLP-XR\\SERVER IA GPU\\misure",
+    "nome_prova": "vid-onnx_20261111",
+    "una_sessione": false
+  },
+  "motore_lstm": {
+    "motore_chiesto": "onnx-cpu",
+    "motore_effettivo": "onnx-cpu",
+    "file": "C:\\Users\\user\\Desktop\\PLP-XR\\SERVER IA GPU\\modelli\\lstm_gesti.onnx",
+    "onnxruntime": "1.31.1",
+    "provider": [
+      "CPUExecutionProvider"
+    ],
+    "nodi_per_provider": {
+      "CPUExecutionProvider": [
+        "Transpose_0",
+        "lstm_5",
+        "Squeeze_2",
+        "lstm_6",
+        "Squeeze_4",
+        "lstm_7",
+        "Squeeze_6",
+        "lstm_8",
+        "Squeeze_8",
+        "lstm_9",
+        "Squeeze_10",
+        "fused /MatMulAddFusion",
+        "fused /MatMulAddFusion_token_0",
+        "fused /MatMulAddFusion_token_1",
+        "/MatMulAddFusion_token_2",
+        "Softmax_22"
+      ]
+    },
+    "lstm_sulla_gpu": false,
+    "dispositivo_lstm": "cpu",
+    "thread_cpu": 1,
+    "differenza_avvio": 4.911470774526805e-08
+  },
+  "ambiente": {
+    "computer": "server-pc",
+    "sistema": "Windows-11-10.0.26300-SP0",
+    "processore": "Intel64 Family 6 Model 85 Stepping 4, GenuineIntel",
+    "python": "3.12.7",
+    "pacchetti": {
+      "numpy": "2.4.4",
+      "opencv-python": "4.13.0.92",
+      "mediapipe": "0.10.33",
+      "tensorflow": null,
+      "tf-keras": null,
+      "websockets": "16.0"
+    }
+  },
+  "orologio": {
+    "metodo": "GetSystemTimePreciseAsFileTime",
+    "passo_sistema_ns": 1540000,
+    "python": "3.12.7",
+    "sistema": "Windows-11-10.0.26300-SP0"
+  },
+  "ordine_ossa": [
+    "palmo",
+    "pollice_metacarpo",
+    "pollice_prossimale",
+    "pollice_distale",
+    "indice_metacarpo",
+    "indice_prossimale",
+    "indice_intermedia",
+    "indice_distale",
+    "medio_metacarpo",
+    "medio_prossimale",
+    "medio_intermedia",
+    "medio_distale",
+    "anulare_metacarpo",
+    "anulare_prossimale",
+    "anulare_intermedia",
+    "anulare_distale",
+    "mignolo_metacarpo",
+    "mignolo_prossimale",
+    "mignolo_intermedia",
+    "mignolo_distale"
+  ],
+  "righe_registrate": {
+    "server_frame.csv": 844,
+    "server_giudizi.csv": 785
+  },
+  "riepilogo": {
+    "frame_ricevuti": 844,
+    "frame_elaborati": 844,
+    "frame_scartati_coda": 0,
+    "frame_non_validi": 0,
+    "messaggi_non_validi": 0,
+    "giudizi_inviati": 785,
+    "lstm_saltate": 0,
+    "passo_finestra": 1,
+    "passo_lstm": 1,
+    "conferme_effettive": 1,
+    "finestra_aggiornamenti": 844,
+    "lstm_fuori_turno": 0,
+    "mani_trovate_percento": 100.0,
+    "fps_ingresso": 9.37,
+    "ritmo_finestra_hz": 9.37,
+    "deriva_orologio_ms": -0.272,
+    "durate_us": {
+      "attesa_us": {
+        "n": 844,
+        "mediana": 75.65,
+        "p95": 212.675,
+        "massimo": 15997.4,
+        "media": 455.873
+      },
+      "decodifica_us": {
+        "n": 844,
+        "mediana": 1145.85,
+        "p95": 1365.54,
+        "massimo": 1890.1,
+        "media": 1172.99
+      },
+      "mediapipe_us": {
+        "n": 844,
+        "mediana": 9729.3,
+        "p95": 10425.62,
+        "massimo": 22234.4,
+        "media": 9853.809
+      },
+      "scena_us": {
+        "n": 844,
+        "mediana": 624.3,
+        "p95": 780.91,
+        "massimo": 1051.0,
+        "media": 650.199
+      },
+      "server_mano_us": {
+        "n": 844,
+        "mediana": 12074.05,
+        "p95": 13564.945,
+        "massimo": 31353.1,
+        "media": 12544.599
+      },
+      "lstm_us": {
+        "n": 785,
+        "mediana": 3372.1,
+        "p95": 3960.1,
+        "massimo": 5985.7,
+        "media": 3448.638
+      },
+      "server_giudizio_us": {
+        "n": 785,
+        "mediana": 16181.4,
+        "p95": 18946.96,
+        "massimo": 36373.8,
+        "media": 16696.108
+      }
+    }
+  }
+}

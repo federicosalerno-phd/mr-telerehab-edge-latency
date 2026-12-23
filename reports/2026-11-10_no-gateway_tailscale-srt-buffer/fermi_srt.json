@@ -1,0 +1,542 @@
+[
+  {
+    "nome": "wifits_srt_03",
+    "cartella": "wifits_srt_03_paziente_20261110_170828",
+    "frame_inviati": 2700,
+    "frame_al_server": 2700,
+    "mano_al_pc": 2700,
+    "totale_mediana_ms": 281.4,
+    "totale_p95_ms": 420.6,
+    "totale_max_ms": 2065.6,
+    "andata_fermi": {
+      "numero": 1,
+      "mano_coinvolte": 91,
+      "massimo_ms": 1787.3
+    },
+    "andata_brevi": {
+      "numero": 3,
+      "mano_coinvolte": 94,
+      "massimo_ms": 1787.3
+    },
+    "ritorno_fermi": {
+      "numero": 3,
+      "mano_coinvolte": 833,
+      "massimo_ms": 141.9
+    },
+    "ritorno_brevi": {
+      "numero": 8,
+      "mano_coinvolte": 841,
+      "massimo_ms": 141.9
+    }
+  },
+  {
+    "nome": "wifits_tcp_03",
+    "cartella": "wifits_tcp_03_paziente_20261110_171842",
+    "frame_inviati": 2696,
+    "frame_al_server": 2696,
+    "mano_al_pc": 2696,
+    "totale_mediana_ms": 83.0,
+    "totale_p95_ms": 121.8,
+    "totale_max_ms": 297.8,
+    "andata_fermi": {
+      "numero": 16,
+      "mano_coinvolte": 38,
+      "massimo_ms": 177.0
+    },
+    "andata_brevi": {
+      "numero": 55,
+      "mano_coinvolte": 101,
+      "massimo_ms": 177.0
+    },
+    "ritorno_fermi": {
+      "numero": 15,
+      "mano_coinvolte": 42,
+      "massimo_ms": 117.9
+    },
+    "ritorno_brevi": {
+      "numero": 55,
+      "mano_coinvolte": 96,
+      "massimo_ms": 117.9
+    }
+  },
+  {
+    "nome": "wifits_srt_04",
+    "cartella": "wifits_srt_04_paziente_20261110_172219",
+    "frame_inviati": 2701,
+    "frame_al_server": 2701,
+    "mano_al_pc": 2701,
+    "totale_mediana_ms": 274.5,
+    "totale_p95_ms": 282.1,
+    "totale_max_ms": 349.5,
+    "andata_fermi": {
+      "numero": 0,
+      "mano_coinvolte": 0,
+      "massimo_ms": 0.0
+    },
+    "andata_brevi": {
+      "numero": 1,
+      "mano_coinvolte": 2,
+      "massimo_ms": 48.9
+    },
+    "ritorno_fermi": {
+      "numero": 2,
+      "mano_coinvolte": 2,
+      "massimo_ms": 75.3
+    },
+    "ritorno_brevi": {
+      "numero": 10,
+      "mano_coinvolte": 12,
+      "massimo_ms": 75.3
+    }
+  },
+  {
+    "nome": "hotspot5g_tcp_02",
+    "cartella": "hotspot5g_tcp_02_paziente_20261110_174447",
+    "frame_inviati": 2694,
+    "frame_al_server": 2694,
+    "mano_al_pc": 2694,
+    "totale_mediana_ms": 70.0,
+    "totale_p95_ms": 84.3,
+    "totale_max_ms": 165.8,
+    "andata_fermi": {
+      "numero": 3,
+      "mano_coinvolte": 7,
+      "massimo_ms": 93.2
+    },
+    "andata_brevi": {
+      "numero": 24,
+      "mano_coinvolte": 33,
+      "massimo_ms": 93.2
+    },
+    "ritorno_fermi": {
+      "numero": 0,
+      "mano_coinvolte": 0,
+      "massimo_ms": 0.0
+    },
+    "ritorno_brevi": {
+      "numero": 3,
+      "mano_coinvolte": 4,
+      "massimo_ms": 43.1
+    }
+  },
+  {
+    "nome": "hotspot5g_srt_B125_01",
+    "cartella": "hotspot5g_srt_B125_01_paziente_20261110_175051",
+    "frame_inviati": 2701,
+    "frame_al_server": 2701,
+    "mano_al_pc": 2701,
+    "totale_mediana_ms": 214.5,
+    "totale_p95_ms": 230.8,
+    "totale_max_ms": 274.9,
+    "andata_fermi": {
+      "numero": 1,
+      "mano_coinvolte": 1,
+      "massimo_ms": 54.6
+    },
+    "andata_brevi": {
+      "numero": 1,
+      "mano_coinvolte": 2,
+      "massimo_ms": 54.6
+    },
+    "ritorno_fermi": {
+      "numero": 0,
+      "mano_coinvolte": 0,
+      "massimo_ms": 0.0
+    },
+    "ritorno_brevi": {
+      "numero": 0,
+      "mano_coinvolte": 0,
+      "massimo_ms": 0.0
+    }
+  },
+  {
+    "nome": "hotspot5g_senzats_tcp_01",
+    "cartella": "hotspot5g_senzats_tcp_01_paziente_20261110_175817",
+    "frame_inviati": 2695,
+    "frame_al_server": 2695,
+    "mano_al_pc": 2695,
+    "totale_mediana_ms": 72.7,
+    "totale_p95_ms": 88.3,
+    "totale_max_ms": 150.5,
+    "andata_fermi": {
+      "numero": 4,
+      "mano_coinvolte": 4,
+      "massimo_ms": 77.1
+    },
+    "andata_brevi": {
+      "numero": 38,
+      "mano_coinvolte": 51,
+      "massimo_ms": 77.1
+    },
+    "ritorno_fermi": {
+      "numero": 1,
+      "mano_coinvolte": 1,
+      "massimo_ms": 63.0
+    },
+    "ritorno_brevi": {
+      "numero": 2,
+      "mano_coinvolte": 2,
+      "massimo_ms": 63.0
+    }
+  },
+  {
+    "nome": "hotspot5g_senzats_srt_B75_01",
+    "cartella": "hotspot5g_senzats_srt_B75_01_paziente_20261110_180127",
+    "frame_inviati": 2701,
+    "frame_al_server": 2701,
+    "mano_al_pc": 2701,
+    "totale_mediana_ms": 163.9,
+    "totale_p95_ms": 187.6,
+    "totale_max_ms": 305.8,
+    "andata_fermi": {
+      "numero": 10,
+      "mano_coinvolte": 10,
+      "massimo_ms": 68.9
+    },
+    "andata_brevi": {
+      "numero": 30,
+      "mano_coinvolte": 41,
+      "massimo_ms": 68.9
+    },
+    "ritorno_fermi": {
+      "numero": 30,
+      "mano_coinvolte": 71,
+      "massimo_ms": 114.5
+    },
+    "ritorno_brevi": {
+      "numero": 42,
+      "mano_coinvolte": 113,
+      "massimo_ms": 114.5
+    }
+  },
+  {
+    "nome": "hotspot5g_senzats_srt_B100_01",
+    "cartella": "hotspot5g_senzats_srt_B100_01_paziente_20261110_180822",
+    "frame_inviati": 2701,
+    "frame_al_server": 2701,
+    "mano_al_pc": 2701,
+    "totale_mediana_ms": 194.3,
+    "totale_p95_ms": 203.9,
+    "totale_max_ms": 254.1,
+    "andata_fermi": {
+      "numero": 0,
+      "mano_coinvolte": 0,
+      "massimo_ms": 0.0
+    },
+    "andata_brevi": {
+      "numero": 1,
+      "mano_coinvolte": 1,
+      "massimo_ms": 36.8
+    },
+    "ritorno_fermi": {
+      "numero": 1,
+      "mano_coinvolte": 1,
+      "massimo_ms": 54.2
+    },
+    "ritorno_brevi": {
+      "numero": 2,
+      "mano_coinvolte": 3,
+      "massimo_ms": 54.2
+    }
+  },
+  {
+    "nome": "hotspot5g_senzats_srt_B125_01",
+    "cartella": "hotspot5g_senzats_srt_B125_01_paziente_20261110_181110",
+    "frame_inviati": 2700,
+    "frame_al_server": 2700,
+    "mano_al_pc": 2700,
+    "totale_mediana_ms": 215.1,
+    "totale_p95_ms": 229.8,
+    "totale_max_ms": 261.6,
+    "andata_fermi": {
+      "numero": 0,
+      "mano_coinvolte": 0,
+      "massimo_ms": 0.0
+    },
+    "andata_brevi": {
+      "numero": 1,
+      "mano_coinvolte": 1,
+      "massimo_ms": 41.3
+    },
+    "ritorno_fermi": {
+      "numero": 0,
+      "mano_coinvolte": 0,
+      "massimo_ms": 0.0
+    },
+    "ritorno_brevi": {
+      "numero": 0,
+      "mano_coinvolte": 0,
+      "massimo_ms": 0.0
+    }
+  },
+  {
+    "nome": "hotspot5g_senzats_srt_B125_01",
+    "cartella": "hotspot5g_senzats_srt_B125_01_paziente_20261110_181710",
+    "frame_inviati": 2701,
+    "frame_al_server": 2701,
+    "mano_al_pc": 2701,
+    "totale_mediana_ms": 214.7,
+    "totale_p95_ms": 225.1,
+    "totale_max_ms": 251.0,
+    "andata_fermi": {
+      "numero": 0,
+      "mano_coinvolte": 0,
+      "massimo_ms": 0.0
+    },
+    "andata_brevi": {
+      "numero": 1,
+      "mano_coinvolte": 1,
+      "massimo_ms": 29.0
+    },
+    "ritorno_fermi": {
+      "numero": 0,
+      "mano_coinvolte": 0,
+      "massimo_ms": 0.0
+    },
+    "ritorno_brevi": {
+      "numero": 3,
+      "mano_coinvolte": 3,
+      "massimo_ms": 37.7
+    }
+  },
+  {
+    "nome": "hotspot5g_tcp_03",
+    "cartella": "hotspot5g_tcp_03_paziente_20261110_182153",
+    "frame_inviati": 2697,
+    "frame_al_server": 2697,
+    "mano_al_pc": 2697,
+    "totale_mediana_ms": 79.6,
+    "totale_p95_ms": 95.5,
+    "totale_max_ms": 145.7,
+    "andata_fermi": {
+      "numero": 4,
+      "mano_coinvolte": 4,
+      "massimo_ms": 64.7
+    },
+    "andata_brevi": {
+      "numero": 31,
+      "mano_coinvolte": 52,
+      "massimo_ms": 64.7
+    },
+    "ritorno_fermi": {
+      "numero": 1,
+      "mano_coinvolte": 1,
+      "massimo_ms": 51.9
+    },
+    "ritorno_brevi": {
+      "numero": 1,
+      "mano_coinvolte": 1,
+      "massimo_ms": 51.9
+    }
+  },
+  {
+    "nome": "hotspot5g_srt_B125_02",
+    "cartella": "hotspot5g_srt_B125_02_paziente_20261110_182515",
+    "frame_inviati": 2700,
+    "frame_al_server": 2700,
+    "mano_al_pc": 2700,
+    "totale_mediana_ms": 219.0,
+    "totale_p95_ms": 230.6,
+    "totale_max_ms": 273.1,
+    "andata_fermi": {
+      "numero": 0,
+      "mano_coinvolte": 0,
+      "massimo_ms": 0.0
+    },
+    "andata_brevi": {
+      "numero": 1,
+      "mano_coinvolte": 1,
+      "massimo_ms": 49.8
+    },
+    "ritorno_fermi": {
+      "numero": 0,
+      "mano_coinvolte": 0,
+      "massimo_ms": 0.0
+    },
+    "ritorno_brevi": {
+      "numero": 0,
+      "mano_coinvolte": 0,
+      "massimo_ms": 0.0
+    }
+  },
+  {
+    "nome": "hotspot5g_senzats_tcp_02",
+    "cartella": "hotspot5g_senzats_tcp_02_paziente_20261110_182844",
+    "frame_inviati": 2688,
+    "frame_al_server": 2688,
+    "mano_al_pc": 2688,
+    "totale_mediana_ms": 71.2,
+    "totale_p95_ms": 85.6,
+    "totale_max_ms": 185.0,
+    "andata_fermi": {
+      "numero": 3,
+      "mano_coinvolte": 5,
+      "massimo_ms": 112.9
+    },
+    "andata_brevi": {
+      "numero": 31,
+      "mano_coinvolte": 44,
+      "massimo_ms": 112.9
+    },
+    "ritorno_fermi": {
+      "numero": 0,
+      "mano_coinvolte": 0,
+      "massimo_ms": 0.0
+    },
+    "ritorno_brevi": {
+      "numero": 6,
+      "mano_coinvolte": 7,
+      "massimo_ms": 42.3
+    }
+  },
+  {
+    "nome": "hotspot5g_senzats_srt_B75_02",
+    "cartella": "hotspot5g_senzats_srt_B75_02_paziente_20261110_183116",
+    "frame_inviati": 2697,
+    "frame_al_server": 2697,
+    "mano_al_pc": 2697,
+    "totale_mediana_ms": 170.7,
+    "totale_p95_ms": 182.7,
+    "totale_max_ms": 344.0,
+    "andata_fermi": {
+      "numero": 5,
+      "mano_coinvolte": 5,
+      "massimo_ms": 66.6
+    },
+    "andata_brevi": {
+      "numero": 23,
+      "mano_coinvolte": 31,
+      "massimo_ms": 66.6
+    },
+    "ritorno_fermi": {
+      "numero": 15,
+      "mano_coinvolte": 38,
+      "massimo_ms": 118.2
+    },
+    "ritorno_brevi": {
+      "numero": 18,
+      "mano_coinvolte": 58,
+      "massimo_ms": 118.2
+    }
+  },
+  {
+    "nome": "hotspot5g_senzats_srt_B100_02",
+    "cartella": "hotspot5g_senzats_srt_B100_02_paziente_20261110_183356",
+    "frame_inviati": 2700,
+    "frame_al_server": 2700,
+    "mano_al_pc": 2700,
+    "totale_mediana_ms": 193.6,
+    "totale_p95_ms": 203.4,
+    "totale_max_ms": 229.2,
+    "andata_fermi": {
+      "numero": 0,
+      "mano_coinvolte": 0,
+      "massimo_ms": 0.0
+    },
+    "andata_brevi": {
+      "numero": 1,
+      "mano_coinvolte": 1,
+      "massimo_ms": 34.3
+    },
+    "ritorno_fermi": {
+      "numero": 0,
+      "mano_coinvolte": 0,
+      "massimo_ms": 0.0
+    },
+    "ritorno_brevi": {
+      "numero": 7,
+      "mano_coinvolte": 8,
+      "massimo_ms": 38.2
+    }
+  },
+  {
+    "nome": "hotspot5g_senzats_srt_B125_02",
+    "cartella": "hotspot5g_senzats_srt_B125_02_paziente_20261110_183736",
+    "frame_inviati": 2697,
+    "frame_al_server": 2697,
+    "mano_al_pc": 2697,
+    "totale_mediana_ms": 218.1,
+    "totale_p95_ms": 231.7,
+    "totale_max_ms": 276.4,
+    "andata_fermi": {
+      "numero": 1,
+      "mano_coinvolte": 1,
+      "massimo_ms": 54.9
+    },
+    "andata_brevi": {
+      "numero": 2,
+      "mano_coinvolte": 3,
+      "massimo_ms": 54.9
+    },
+    "ritorno_fermi": {
+      "numero": 0,
+      "mano_coinvolte": 0,
+      "massimo_ms": 0.0
+    },
+    "ritorno_brevi": {
+      "numero": 5,
+      "mano_coinvolte": 6,
+      "massimo_ms": 36.4
+    }
+  },
+  {
+    "nome": "hotspot5g_senzats_srt_B75R75_01",
+    "cartella": "hotspot5g_senzats_srt_B75R75_01_paziente_20261110_184113",
+    "frame_inviati": 2696,
+    "frame_al_server": 2696,
+    "mano_al_pc": 2696,
+    "totale_mediana_ms": 219.7,
+    "totale_p95_ms": 228.0,
+    "totale_max_ms": 264.0,
+    "andata_fermi": {
+      "numero": 0,
+      "mano_coinvolte": 0,
+      "massimo_ms": 0.0
+    },
+    "andata_brevi": {
+      "numero": 4,
+      "mano_coinvolte": 4,
+      "massimo_ms": 45.4
+    },
+    "ritorno_fermi": {
+      "numero": 0,
+      "mano_coinvolte": 0,
+      "massimo_ms": 0.0
+    },
+    "ritorno_brevi": {
+      "numero": 5,
+      "mano_coinvolte": 5,
+      "massimo_ms": 45.3
+    }
+  },
+  {
+    "nome": "hotspot5g_senzats_srt_B75R75_02",
+    "cartella": "hotspot5g_senzats_srt_B75R75_02_paziente_20261110_184426",
+    "frame_inviati": 2699,
+    "frame_al_server": 2699,
+    "mano_al_pc": 2699,
+    "totale_mediana_ms": 216.2,
+    "totale_p95_ms": 225.4,
+    "totale_max_ms": 255.5,
+    "andata_fermi": {
+      "numero": 0,
+      "mano_coinvolte": 0,
+      "massimo_ms": 0.0
+    },
+    "andata_brevi": {
+      "numero": 2,
+      "mano_coinvolte": 2,
+      "massimo_ms": 31.9
+    },
+    "ritorno_fermi": {
+      "numero": 0,
+      "mano_coinvolte": 0,
+      "massimo_ms": 0.0
+    },
+    "ritorno_brevi": {
+      "numero": 2,
+      "mano_coinvolte": 2,
+      "massimo_ms": 34.4
+    }
+  }
+]

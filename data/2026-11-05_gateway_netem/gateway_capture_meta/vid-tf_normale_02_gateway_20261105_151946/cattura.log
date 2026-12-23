@@ -1,0 +1,11 @@
+15:19:46 Serve la password di sudo per tcpdump (la scrivi tu, non viene salvata).
+15:19:48 Catture avviate in /home/gwuser/catture/vid-tf_normale_02_gateway_20261105_151946 (filtro "tcp port 8765 or tcp port 8766 or udp port 8767"; si fermano da sole dopo 130 s)
+15:19:48 Ora avvia il programma del PC paziente. A prova finita premi Ctrl+C qui.
+15:21:58 Durata massima raggiunta (130 s): le catture si sono fermate.
+15:21:58 
+15:21:58 Fermo le catture...
+15:21:58 Lato paziente: 81640 packets captured 0 packets dropped by kernel 
+15:21:58 Lato server:   81640 packets captured 0 packets dropped by kernel 
+15:21:58 Catture salvate in: /home/gwuser/catture/vid-tf_normale_02_gateway_20261105_151946
+15:21:58 Per copiarle sul server, in PowerShell sul server:
+15:21:58   scp -r gwuser@<indirizzo del gateway>:/home/gwuser/catture/vid-tf_normale_02_gateway_20261105_151946 .

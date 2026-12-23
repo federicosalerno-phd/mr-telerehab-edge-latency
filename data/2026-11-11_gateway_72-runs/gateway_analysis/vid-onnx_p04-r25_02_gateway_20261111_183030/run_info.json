@@ -1,0 +1,371 @@
+{
+  "ruolo": "gateway",
+  "config": {
+    "lato_paziente": "..\\temp\\report_20261111\\catture_valide\\vid-onnx_p04-r25_02_gateway_20261111_153445\\lato_paziente_eno1.pcap",
+    "lato_server": "..\\temp\\report_20261111\\catture_valide\\vid-onnx_p04-r25_02_gateway_20261111_153445\\lato_server_ens1.pcap",
+    "cartella_paziente": "..\\temp\\pcpaziente_20261111_misure\\estratto\\vid-onnx_p04-r25_02_paziente_20261111_153449",
+    "porta": 8765,
+    "nome_prova": "vid-onnx_p04-r25_02",
+    "cartella_misure": "..\\temp\\report_20261111\\report\\giornata_20261111_182953",
+    "porta_orologio": 8766
+  },
+  "ambiente": {
+    "computer": "server-pc",
+    "sistema": "Windows-11-10.0.26300-SP0",
+    "python": "3.12.7"
+  },
+  "catture": {
+    "lato_paziente": {
+      "file": "..\\temp\\report_20261111\\catture_valide\\vid-onnx_p04-r25_02_gateway_20261111_153445\\lato_paziente_eno1.pcap",
+      "byte": 99725880,
+      "sha256": "00f2d073c9449f42aca6214a80e75a977069829453ff0bd2c19f361d40d722e8",
+      "formato": "pcap",
+      "precisione_orari": "1 ns",
+      "collegamenti": [
+        1
+      ],
+      "interfacce": [],
+      "file_troncato": false,
+      "pacchetti_senza_orario": 0,
+      "pacchetti": 81421,
+      "primo_pacchetto_ns": 1794407689062163237,
+      "ultimo_pacchetto_ns": 1794407780246311276,
+      "segmenti_tcp": 81421,
+      "segmenti_tagliati": 0,
+      "pacchetti_scartati": {},
+      "versi_tcp": 4,
+      "versi_a_u": [],
+      "pacchetti_ripetuti": 0,
+      "lettura": {
+        "flussi": 4,
+        "strette_di_mano": 4,
+        "risincronizzazioni": 0,
+        "byte_saltati": 0,
+        "controllo": 2,
+        "non_pl": 0,
+        "compressi": 0,
+        "illeggibili": 0,
+        "incompleti": 0
+      },
+      "messaggi": 8206,
+      "messaggi_per_porta": {
+        "8765": {
+          "frame": 2694,
+          "giudizio": 2635,
+          "mano": 2694
+        },
+        "8766": {
+          "ping": 92,
+          "pong": 91
+        }
+      }
+    },
+    "lato_server": {
+      "file": "..\\temp\\report_20261111\\catture_valide\\vid-onnx_p04-r25_02_gateway_20261111_153445\\lato_server_ens1.pcap",
+      "byte": 99764300,
+      "sha256": "ee2c0cc479d9961832caeea02d1407de27712ad1bb88ce15144515a68f3decd8",
+      "formato": "pcap",
+      "precisione_orari": "1 ns",
+      "collegamenti": [
+        1
+      ],
+      "interfacce": [],
+      "file_troncato": false,
+      "pacchetti_senza_orario": 0,
+      "pacchetti": 81421,
+      "primo_pacchetto_ns": 1794407689087283591,
+      "ultimo_pacchetto_ns": 1794407780271338319,
+      "segmenti_tcp": 81421,
+      "segmenti_tagliati": 0,
+      "pacchetti_scartati": {},
+      "versi_tcp": 4,
+      "versi_a_u": [],
+      "pacchetti_ripetuti": 0,
+      "lettura": {
+        "flussi": 4,
+        "strette_di_mano": 4,
+        "risincronizzazioni": 0,
+        "byte_saltati": 0,
+        "controllo": 2,
+        "non_pl": 0,
+        "compressi": 0,
+        "illeggibili": 0,
+        "incompleti": 0
+      },
+      "messaggi": 8206,
+      "messaggi_per_porta": {
+        "8765": {
+          "frame": 2694,
+          "giudizio": 2635,
+          "mano": 2694
+        },
+        "8766": {
+          "ping": 92,
+          "pong": 91
+        }
+      }
+    }
+  },
+  "righe_registrate": {
+    "gateway_frame.csv": 2694,
+    "gateway_giudizi.csv": 2635,
+    "gateway_ping.csv": 92,
+    "gateway_messaggi.csv": 8206
+  },
+  "riepilogo": {
+    "messaggi": {
+      "frame": {
+        "visti_in_entrata": 2694,
+        "visti_in_uscita": 2694,
+        "abbinati": 2694,
+        "incompleti": 0,
+        "con_ripetizioni": 0
+      },
+      "mano": {
+        "visti_in_entrata": 2694,
+        "visti_in_uscita": 2694,
+        "abbinati": 2694,
+        "incompleti": 0,
+        "con_ripetizioni": 0
+      },
+      "giudizio": {
+        "visti_in_entrata": 2635,
+        "visti_in_uscita": 2635,
+        "abbinati": 2635,
+        "incompleti": 0,
+        "con_ripetizioni": 0
+      },
+      "ping": {
+        "visti_in_entrata": 92,
+        "visti_in_uscita": 92,
+        "abbinati": 92,
+        "incompleti": 0,
+        "con_ripetizioni": 0
+      },
+      "pong": {
+        "visti_in_entrata": 91,
+        "visti_in_uscita": 91,
+        "abbinati": 91,
+        "incompleti": 0,
+        "con_ripetizioni": 0
+      }
+    },
+    "doppioni": 0,
+    "arrivi_dal_pc_paziente": {
+      "t11": 2694,
+      "t12": 2635,
+      "t_d": 91
+    },
+    "orologi": {
+      "scarto_gateway_pc_us": -458.7,
+      "incertezza_gateway_pc_us": 423.1,
+      "scarto_server_gateway_us": 545.5,
+      "incertezza_server_gateway_us": 287.4
+    },
+    "tempi_us": {
+      "gateway_andata_us": {
+        "n": 2694,
+        "mediana": 25127.9,
+        "p95": 25226.5,
+        "massimo": 25840.8,
+        "media": 25127.879
+      },
+      "gateway_ritorno_mano_us": {
+        "n": 2694,
+        "mediana": 25079.1,
+        "p95": 25092.8,
+        "massimo": 25113.5,
+        "media": 25076.536
+      },
+      "gateway_ritorno_giudizio_us": {
+        "n": 2635,
+        "mediana": 25074.0,
+        "p95": 25090.0,
+        "massimo": 25216.1,
+        "media": 25071.255
+      },
+      "server_mano_us": {
+        "n": 2694,
+        "mediana": 11810.75,
+        "p95": 12700.82,
+        "massimo": 25080.9,
+        "media": 11938.988
+      },
+      "server_giudizio_us": {
+        "n": 2635,
+        "mediana": 15797.4,
+        "p95": 16928.9,
+        "massimo": 22458.0,
+        "media": 15942.478
+      },
+      "rete_lato_paziente_mano_us": {
+        "n": 2694,
+        "mediana": 1351.6,
+        "p95": 1795.735,
+        "massimo": 69348.9,
+        "media": 1468.845
+      },
+      "rete_lato_server_mano_us": {
+        "n": 2694,
+        "mediana": 811.5,
+        "p95": 1026.4,
+        "massimo": 1532.8,
+        "media": 821.469
+      },
+      "rete_lato_paziente_giudizio_us": {
+        "n": 2635,
+        "mediana": 1229.0,
+        "p95": 1591.18,
+        "massimo": 25763.5,
+        "media": 1347.842
+      },
+      "rete_lato_server_giudizio_us": {
+        "n": 2635,
+        "mediana": 774.2,
+        "p95": 986.6,
+        "massimo": 1349.8,
+        "media": 785.219
+      },
+      "totale_mano_us": {
+        "n": 2694,
+        "mediana": 64211.85,
+        "p95": 65382.34,
+        "massimo": 131996.1,
+        "media": 64433.718
+      },
+      "totale_giudizio_us": {
+        "n": 2635,
+        "mediana": 68054.7,
+        "p95": 69305.66,
+        "massimo": 92580.0,
+        "media": 68276.788
+      },
+      "durata_passaggio_frame_us": {
+        "n": 2694,
+        "mediana": 196.2,
+        "p95": 469.14,
+        "massimo": 51348.0,
+        "media": 278.597
+      },
+      "ping_gateway_andata_us": {
+        "n": 92,
+        "mediana": 37.8,
+        "p95": 48.5,
+        "massimo": 54.1,
+        "media": 37.93
+      },
+      "ping_gateway_ritorno_us": {
+        "n": 91,
+        "mediana": 36.3,
+        "p95": 46.45,
+        "massimo": 51.0,
+        "media": 38.323
+      }
+    },
+    "jitter_us": {
+      "gateway_andata_us": {
+        "n_coppie": 2693,
+        "jitter_medio": 59.386,
+        "jitter_p95": 163.64,
+        "pdv_p95": 220.2
+      },
+      "gateway_ritorno_mano_us": {
+        "n_coppie": 2693,
+        "jitter_medio": 10.465,
+        "jitter_p95": 34.7,
+        "pdv_p95": 75.6
+      },
+      "gateway_ritorno_giudizio_us": {
+        "n_coppie": 2634,
+        "jitter_medio": 13.689,
+        "jitter_p95": 35.1,
+        "pdv_p95": 75.6
+      },
+      "server_mano_us": {
+        "n_coppie": 2693,
+        "jitter_medio": 496.756,
+        "jitter_p95": 1246.54,
+        "pdv_p95": 1821.32
+      },
+      "server_giudizio_us": {
+        "n_coppie": 2634,
+        "jitter_medio": 567.834,
+        "jitter_p95": 1488.205,
+        "pdv_p95": 2090.0
+      },
+      "rete_lato_paziente_mano_us": {
+        "n_coppie": 2693,
+        "jitter_medio": 317.943,
+        "jitter_p95": 662.1,
+        "pdv_p95": 1000.235
+      },
+      "rete_lato_server_mano_us": {
+        "n_coppie": 2693,
+        "jitter_medio": 135.975,
+        "jitter_p95": 326.46,
+        "pdv_p95": 473.7
+      },
+      "rete_lato_paziente_giudizio_us": {
+        "n_coppie": 2634,
+        "jitter_medio": 379.979,
+        "jitter_p95": 546.155,
+        "pdv_p95": 785.38
+      },
+      "rete_lato_server_giudizio_us": {
+        "n_coppie": 2634,
+        "jitter_medio": 135.993,
+        "jitter_p95": 322.145,
+        "pdv_p95": 478.9
+      },
+      "totale_mano_us": {
+        "n_coppie": 2693,
+        "jitter_medio": 693.617,
+        "jitter_p95": 1618.54,
+        "pdv_p95": 2447.04
+      },
+      "totale_giudizio_us": {
+        "n_coppie": 2634,
+        "jitter_medio": 821.873,
+        "jitter_p95": 1866.57,
+        "pdv_p95": 2397.86
+      },
+      "durata_passaggio_frame_us": {
+        "n_coppie": 2693,
+        "jitter_medio": 140.205,
+        "jitter_p95": 285.7,
+        "pdv_p95": 420.34
+      },
+      "tratto_pc_gateway_us": {
+        "n_coppie": 2693,
+        "jitter_medio": 147.756,
+        "jitter_p95": 302.16
+      },
+      "tratto_gateway_server_us": {
+        "n_coppie": 2693,
+        "jitter_medio": 134.411,
+        "jitter_p95": 322.72
+      },
+      "tratto_server_gateway_mano_us": {
+        "n_coppie": 2693,
+        "jitter_medio": 19.888,
+        "jitter_p95": 62.3
+      },
+      "tratto_gateway_pc_mano_us": {
+        "n_coppie": 2693,
+        "jitter_medio": 229.756,
+        "jitter_p95": 538.22
+      },
+      "tratto_server_gateway_giudizio_us": {
+        "n_coppie": 2634,
+        "jitter_medio": 18.031,
+        "jitter_p95": 56.64
+      },
+      "tratto_gateway_pc_giudizio_us": {
+        "n_coppie": 2634,
+        "jitter_medio": 347.321,
+        "jitter_p95": 494.6
+      }
+    },
+    "avvisi": []
+  }
+}

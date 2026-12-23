@@ -1,0 +1,155 @@
+[
+  {
+    "prova": "wifits_srt_03",
+    "inizio": "2026-11-10T17:08:25",
+    "secondi": 95,
+    "ricevuti": 92175,
+    "trasmessi": 143813,
+    "ritrasmessi": 26,
+    "percento": 0.018079
+  },
+  {
+    "prova": "wifits_tcp_03",
+    "inizio": "2026-11-10T17:18:39",
+    "secondi": 94,
+    "ricevuti": 143414,
+    "trasmessi": 176795,
+    "ritrasmessi": 31,
+    "percento": 0.017534
+  },
+  {
+    "prova": "wifits_srt_04",
+    "inizio": "2026-11-10T17:22:15",
+    "secondi": 95,
+    "ricevuti": 96228,
+    "trasmessi": 145928,
+    "ritrasmessi": 1,
+    "percento": 0.000685
+  },
+  {
+    "prova": "hotspot5g_tcp_02",
+    "inizio": "2026-11-10T17:44:44",
+    "secondi": 94,
+    "ricevuti": 71493,
+    "trasmessi": 70303,
+    "ritrasmessi": 32,
+    "percento": 0.045517
+  },
+  {
+    "prova": "hotspot5g_srt_B125_01",
+    "inizio": "2026-11-10T17:50:48",
+    "secondi": 95,
+    "ricevuti": 34426,
+    "trasmessi": 34506,
+    "ritrasmessi": 0,
+    "percento": 0.0
+  },
+  {
+    "prova": "hotspot5g_senzats_tcp_01",
+    "inizio": "2026-11-10T17:58:14",
+    "secondi": 94,
+    "ricevuti": 47932,
+    "trasmessi": 66377,
+    "ritrasmessi": 28,
+    "percento": 0.042183
+  },
+  {
+    "prova": "hotspot5g_senzats_srt_B75_01",
+    "inizio": "2026-11-10T18:01:24",
+    "secondi": 94,
+    "ricevuti": 34665,
+    "trasmessi": 34639,
+    "ritrasmessi": 0,
+    "percento": 0.0
+  },
+  {
+    "prova": "hotspot5g_senzats_srt_B100_01",
+    "inizio": "2026-11-10T18:08:18",
+    "secondi": 95,
+    "ricevuti": 34484,
+    "trasmessi": 34479,
+    "ritrasmessi": 1,
+    "percento": 0.0029
+  },
+  {
+    "prova": "hotspot5g_senzats_srt_B125_01",
+    "inizio": "2026-11-10T18:17:07",
+    "secondi": 95,
+    "ricevuti": 35033,
+    "trasmessi": 34981,
+    "ritrasmessi": 0,
+    "percento": 0.0
+  },
+  {
+    "prova": "hotspot5g_tcp_03",
+    "inizio": "2026-11-10T18:21:50",
+    "secondi": 95,
+    "ricevuti": 70932,
+    "trasmessi": 70587,
+    "ritrasmessi": 12,
+    "percento": 0.017
+  },
+  {
+    "prova": "hotspot5g_srt_B125_02",
+    "inizio": "2026-11-10T18:25:12",
+    "secondi": 95,
+    "ricevuti": 35240,
+    "trasmessi": 35070,
+    "ritrasmessi": 0,
+    "percento": 0.0
+  },
+  {
+    "prova": "hotspot5g_senzats_tcp_02",
+    "inizio": "2026-11-10T18:28:41",
+    "secondi": 94,
+    "ricevuti": 48917,
+    "trasmessi": 65035,
+    "ritrasmessi": 1,
+    "percento": 0.001538
+  },
+  {
+    "prova": "hotspot5g_senzats_srt_B75_02",
+    "inizio": "2026-11-10T18:31:12",
+    "secondi": 95,
+    "ricevuti": 35193,
+    "trasmessi": 35122,
+    "ritrasmessi": 0,
+    "percento": 0.0
+  },
+  {
+    "prova": "hotspot5g_senzats_srt_B100_02",
+    "inizio": "2026-11-10T18:33:52",
+    "secondi": 95,
+    "ricevuti": 35061,
+    "trasmessi": 34967,
+    "ritrasmessi": 0,
+    "percento": 0.0
+  },
+  {
+    "prova": "hotspot5g_senzats_srt_B125_02",
+    "inizio": "2026-11-10T18:37:33",
+    "secondi": 95,
+    "ricevuti": 34797,
+    "trasmessi": 34750,
+    "ritrasmessi": 0,
+    "percento": 0.0
+  },
+  {
+    "prova": "hotspot5g_senzats_srt_B75R75_01",
+    "inizio": "2026-11-10T18:41:09",
+    "secondi": 95,
+    "ricevuti": 34750,
+    "trasmessi": 34720,
+    "ritrasmessi": 0,
+    "percento": 0.0
+  },
+  {
+    "prova": "hotspot5g_senzats_srt_B75R75_02",
+    "inizio": "2026-11-10T18:44:22",
+    "secondi": 95,
+    "ricevuti": 34504,
+    "trasmessi": 34498,
+    "ritrasmessi": 0,
+    "percento": 0.0
+  }
+]

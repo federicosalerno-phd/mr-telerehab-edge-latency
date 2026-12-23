@@ -1,0 +1,31 @@
+# plp_gw.conf - il GW di oggi, quando NON è quello di Torino (per esempio in un altro laboratorio)
+# ------------------------------------------------------------------------------------
+# Copialo come ~/plp/plp_gw.conf sul GW (accanto a gw_netem.sh, 02G-netem-plp.sh, gw_segue.py) e cambia i valori.
+# Lo leggono gw_netem.sh, 02G-netem-plp.sh e gw_segue.py. Senza questo file valgono le schede di Torino (eno1, ens1).
+# Una impostazione per riga, senza spazi intorno a "=". Per vedere i nomi delle schede: bash gw_netem.sh schede
+#
+#   PC paziente 10.66.1.1 ==cavo== [SCHEDA_PAZIENTE 10.66.1.2]  GW  [SCHEDA_SERVER ...] ==> server IA
+#
+# MODO=alias  il server IA è un PC collegato con un cavo a SCHEDA_SERVER: avrà 10.66.2.2, il GW 10.66.2.1.
+# MODO=nat    il server IA NON è su un cavo del GW ma su un'altra rete: server-pc a Torino via Internet, oppure un
+#             server della rete del posto. SCHEDA_SERVER è la scheda con cui il GW raggiunge quella rete, IP_SERVER è
+#             l'indirizzo del server (pubblico o della rete locale) e il GW fa NAT per il PC paziente.
+
+SCHEDA_PAZIENTE=enp1s0
+SCHEDA_SERVER=enp2s0
+MODO=alias
+IP_SERVER=10.66.2.2
+# MODO=nat:  IP_SERVER=192.0.2.117   (server-pc, Torino)   oppure l'indirizzo del server della rete locale
+
+# 1 = il GW è solo nostro: "bash gw_netem.sh prepara" accende l'inoltro, spegne gli offload e (MODO=nat) mette il NAT,
+#     salvando com'era; "bash gw_netem.sh chiudi" rimette tutto com'era. 0 = GW condiviso: si controlla soltanto.
+GW_NOSTRO=1
+
+# RTT fra PC paziente e server SENZA netem, in ms: serve solo per la coda con la banda (quarto argomento di 02G).
+# Cavi diretti: 2. MODO=nat: la "mediana" della porta 8766 che stampa "bash gw_netem.sh prova" senza netem (aprire
+# una connessione TCP dura un RTT) più 1 ms per il cavo del PC paziente, arrotondata (es. 37,4 -> 38).
+RTT_BASE_MS=2
+
+# MAC del PC paziente e del server IA (facoltativi): se scritti, "stato" controlla che risponda il PC giusto.
+MAC_PAZIENTE=
+MAC_SERVER=

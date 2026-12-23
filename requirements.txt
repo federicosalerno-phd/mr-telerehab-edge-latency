@@ -1,0 +1,3 @@
+# Environment of examples/ (Python 3.12). The measurement code in software/ has its own requirements files.
+numpy==2.5.4
+pandas==3.0.6

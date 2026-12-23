@@ -1,0 +1,11 @@
+18:30:15 Serve la password di sudo per tcpdump (la scrivi tu, non viene salvata).
+18:30:16 Catture avviate in /home/gwuser/catture/verifica_gw_02_gateway_20261026_183015 (si fermano da sole dopo 7200 s)
+18:30:16 Ora avvia il programma del PC paziente. A prova finita premi Ctrl+C qui.
+18:32:36 ATTENZIONE: una cattura si è fermata da sola prima del Ctrl+C: vedi /home/gwuser/catture/verifica_gw_02_gateway_20261026_183015/tcpdump_lato_*.txt
+18:32:36 
+18:32:36 Fermo le catture...
+18:32:36 Lato paziente: 13891 packets captured 0 packets dropped by kernel 
+18:32:36 Lato server:   13891 packets captured 0 packets dropped by kernel 
+18:32:36 Catture salvate in: /home/gwuser/catture/verifica_gw_02_gateway_20261026_183015
+18:32:36 Per copiarle sul server, in PowerShell sul server:
+18:32:36   scp -r gwuser@<indirizzo del gateway>:/home/gwuser/catture/verifica_gw_02_gateway_20261026_183015 .

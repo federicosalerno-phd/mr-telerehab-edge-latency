@@ -1,0 +1,56 @@
+scenario,pacchetto,tratta,numero_campioni,media_ms,mediana_ms,dev_std_ms,p95_ms,note
+catena,FRAME (video),t1 → t4  PC → server,1733,0.981,0.907,0.385,1.405,stima: metà del giro PC ↔ server (andata = ritorno)
+catena,server,t4 → t5  posa + scena: MANO pronta,1733,22.018,23.382,3.543,24.457,esatto: orologio del server
+catena,server,t4 → t6  posa + valutazione: GIUDIZIO pronto,1673,40.466,41.373,3.487,43.62,esatto: orologio del server
+catena,MANO (grafica),t5 → t11  server → PC,1733,0.981,0.907,0.385,1.405,stima: metà del giro PC ↔ server (andata = ritorno)
+catena,GIUDIZIO (controllo),t6 → t12  server → PC,1673,0.932,0.916,0.209,1.181,stima: metà del giro PC ↔ server (andata = ritorno)
+catena,MANO (grafica),t1 → t11  totale: immagine → mano,1733,23.98,25.227,3.7,26.963,esatto: orologio del PC paziente
+catena,GIUDIZIO (controllo),t1 → t12  totale: immagine → giudizio,1673,42.33,43.286,3.594,45.594,esatto: orologio del PC paziente
+catena,FRAME + MANO,giro PC ↔ server: (t11 − t1) − (t5 − t4),1733,1.962,1.813,0.77,2.81,"esatto: andata + ritorno, da due tempi presi ognuno con un solo orologio"
+catena,MANO → visore,giro PC ↔ visore (ricevuta),1733,3.652,2.84,2.407,8.274,"esatto: orologio del PC, tolto il tempo dentro il visore"
+catena,MANO → visore,t1 → mano arrivata nel visore,1733,25.945,26.864,3.93,30.429,stima: (inoltro − t1) + metà del giro PC ↔ visore
+catena,MANO → visore,t1 → mano applicata nel visore,1729,78.104,77.091,9.09,94.66,stima: come sopra + attesa nel visore; senza il disegno sullo schermo
+prima_sincro,FRAME (video),t1 → t4  PC → server,1801,0.764,0.741,0.162,1.027,stima: metà del giro PC ↔ server (andata = ritorno)
+prima_sincro,server,t4 → t5  posa + scena: MANO pronta,1801,13.598,13.572,0.351,13.988,esatto: orologio del server
+prima_sincro,server,t4 → t6  posa + valutazione: GIUDIZIO pronto,1742,31.207,31.085,1.011,32.25,esatto: orologio del server
+prima_sincro,MANO (grafica),t5 → t11  server → PC,1801,0.764,0.741,0.162,1.027,stima: metà del giro PC ↔ server (andata = ritorno)
+prima_sincro,GIUDIZIO (controllo),t6 → t12  server → PC,1742,0.758,0.735,0.163,1.049,stima: metà del giro PC ↔ server (andata = ritorno)
+prima_sincro,MANO (grafica),t1 → t11  totale: immagine → mano,1801,15.125,15.076,0.482,15.837,esatto: orologio del PC paziente
+prima_sincro,GIUDIZIO (controllo),t1 → t12  totale: immagine → giudizio,1742,32.723,32.587,1.036,33.878,esatto: orologio del PC paziente
+prima_sincro,FRAME + MANO,giro PC ↔ server: (t11 − t1) − (t5 − t4),1801,1.527,1.481,0.325,2.054,"esatto: andata + ritorno, da due tempi presi ognuno con un solo orologio"
+prima_sincro,MANO → visore,giro PC ↔ visore (ricevuta),0,,,,,"non misurato; esatto: orologio del PC, tolto il tempo dentro il visore"
+prima_sincro,MANO → visore,t1 → mano arrivata nel visore,0,,,,,non misurato; stima: (inoltro − t1) + metà del giro PC ↔ visore
+prima_sincro,MANO → visore,t1 → mano applicata nel visore,0,,,,,non misurato; stima: come sopra + attesa nel visore; senza il disegno sullo schermo
+sincro_diretta,FRAME (video),t1 → t4  PC → server,10417,1.005,0.945,0.323,1.337,stima: metà del giro PC ↔ server (andata = ritorno)
+sincro_diretta,server,t4 → t5  posa + scena: MANO pronta,10417,22.396,22.986,2.373,23.726,esatto: orologio del server
+sincro_diretta,server,t4 → t6  posa + valutazione: GIUDIZIO pronto,10234,40.168,40.652,2.366,41.871,esatto: orologio del server
+sincro_diretta,MANO (grafica),t5 → t11  server → PC,10417,1.005,0.945,0.323,1.337,stima: metà del giro PC ↔ server (andata = ritorno)
+sincro_diretta,GIUDIZIO (controllo),t6 → t12  server → PC,10234,0.956,0.933,0.227,1.212,stima: metà del giro PC ↔ server (andata = ritorno)
+sincro_diretta,MANO (grafica),t1 → t11  totale: immagine → mano,10417,24.405,24.893,2.481,26.022,esatto: orologio del PC paziente
+sincro_diretta,GIUDIZIO (controllo),t1 → t12  totale: immagine → giudizio,10234,42.08,42.547,2.447,43.927,esatto: orologio del PC paziente
+sincro_diretta,FRAME + MANO,giro PC ↔ server: (t11 − t1) − (t5 − t4),10417,2.01,1.891,0.646,2.674,"esatto: andata + ritorno, da due tempi presi ognuno con un solo orologio"
+sincro_diretta,MANO → visore,giro PC ↔ visore (ricevuta),10417,3.652,2.768,2.598,8.647,"esatto: orologio del PC, tolto il tempo dentro il visore"
+sincro_diretta,MANO → visore,t1 → mano arrivata nel visore,10417,26.393,26.527,2.801,30.144,stima: (inoltro − t1) + metà del giro PC ↔ visore
+sincro_diretta,MANO → visore,t1 → mano applicata nel visore,10397,34.568,34.082,6.423,45.597,stima: come sopra + attesa nel visore; senza il disegno sullo schermo
+sincro_fluida,FRAME (video),t1 → t4  PC → server,10417,1.003,0.939,0.33,1.394,stima: metà del giro PC ↔ server (andata = ritorno)
+sincro_fluida,server,t4 → t5  posa + scena: MANO pronta,10417,22.214,22.926,2.589,23.67,esatto: orologio del server
+sincro_fluida,server,t4 → t6  posa + valutazione: GIUDIZIO pronto,10237,39.95,40.554,2.612,41.747,esatto: orologio del server
+sincro_fluida,MANO (grafica),t5 → t11  server → PC,10417,1.003,0.939,0.33,1.394,stima: metà del giro PC ↔ server (andata = ritorno)
+sincro_fluida,GIUDIZIO (controllo),t6 → t12  server → PC,10237,0.952,0.93,0.2,1.201,stima: metà del giro PC ↔ server (andata = ritorno)
+sincro_fluida,MANO (grafica),t1 → t11  totale: immagine → mano,10417,24.22,24.824,2.689,26.051,esatto: orologio del PC paziente
+sincro_fluida,GIUDIZIO (controllo),t1 → t12  totale: immagine → giudizio,10237,41.855,42.449,2.681,43.807,esatto: orologio del PC paziente
+sincro_fluida,FRAME + MANO,giro PC ↔ server: (t11 − t1) − (t5 − t4),10417,2.007,1.878,0.659,2.787,"esatto: andata + ritorno, da due tempi presi ognuno con un solo orologio"
+sincro_fluida,MANO → visore,giro PC ↔ visore (ricevuta),10417,3.628,2.801,2.443,8.354,"esatto: orologio del PC, tolto il tempo dentro il visore"
+sincro_fluida,MANO → visore,t1 → mano arrivata nel visore,10417,26.184,26.466,3.0,29.97,stima: (inoltro − t1) + metà del giro PC ↔ visore
+sincro_fluida,MANO → visore,t1 → mano applicata nel visore,10412,78.448,77.188,8.656,94.884,stima: come sopra + attesa nel visore; senza il disegno sullo schermo
+webcam,FRAME (video),t1 → t4  PC → server,1732,1.001,0.971,0.231,1.296,stima: metà del giro PC ↔ server (andata = ritorno)
+webcam,server,t4 → t5  posa + scena: MANO pronta,1732,23.003,22.984,0.394,23.665,esatto: orologio del server
+webcam,server,t4 → t6  posa + valutazione: GIUDIZIO pronto,1673,40.683,40.65,0.639,41.743,esatto: orologio del server
+webcam,MANO (grafica),t5 → t11  server → PC,1732,1.001,0.971,0.231,1.296,stima: metà del giro PC ↔ server (andata = ritorno)
+webcam,GIUDIZIO (controllo),t6 → t12  server → PC,1673,0.975,0.96,0.164,1.251,stima: metà del giro PC ↔ server (andata = ritorno)
+webcam,MANO (grafica),t1 → t11  totale: immagine → mano,1732,25.005,24.951,0.605,25.878,esatto: orologio del PC paziente
+webcam,GIUDIZIO (controllo),t1 → t12  totale: immagine → giudizio,1673,42.634,42.6,0.748,43.902,esatto: orologio del PC paziente
+webcam,FRAME + MANO,giro PC ↔ server: (t11 − t1) − (t5 − t4),1732,2.002,1.942,0.463,2.591,"esatto: andata + ritorno, da due tempi presi ognuno con un solo orologio"
+webcam,MANO → visore,giro PC ↔ visore (ricevuta),0,,,,,"non misurato; esatto: orologio del PC, tolto il tempo dentro il visore"
+webcam,MANO → visore,t1 → mano arrivata nel visore,0,,,,,non misurato; stima: (inoltro − t1) + metà del giro PC ↔ visore
+webcam,MANO → visore,t1 → mano applicata nel visore,0,,,,,non misurato; stima: come sopra + attesa nel visore; senza il disegno sullo schermo

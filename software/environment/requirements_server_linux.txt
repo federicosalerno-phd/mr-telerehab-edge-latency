@@ -1,0 +1,19 @@
+# Server IA su LINUX (x86_64), PRIMO passo dell'installazione: tutto tranne MediaPipe.
+# Stesse versioni del server delle misure per i pacchetti che contano. OpenCV e' la versione "headless" (senza
+# grafica): non serve la libreria di sistema libGL. MediaPipe si installa nel secondo passo con --no-deps (vedi
+# requirements_mediapipe.txt), cosi' non si porta dietro l'OpenCV grafico. Con Python 3.10 ONNX Runtime e numpy sono
+# un po' piu' vecchi (le versioni nuove non esistono per 3.10): la LSTM da' gli stessi numeri (controllo d'avvio).
+# Si usa SOLO con:  server_ia.py --modalita-mano video --motore-lstm onnx-cpu   (niente TensorFlow).
+# Installazione: bash installa_server.sh (dalle cartelle pacchetti/linux-*, senza Internet).
+opencv-contrib-python-headless==4.13.0.92
+absl-py==2.4.0
+flatbuffers==25.12.19
+matplotlib==3.10.8
+sounddevice==0.5.5
+protobuf==7.34.1
+websockets==16.0
+h5py==3.14.0
+onnxruntime==1.31.1 ; python_version >= "3.11"
+numpy==2.4.4 ; python_version >= "3.11"
+onnxruntime==1.23.2 ; python_version < "3.11"
+numpy==2.2.6 ; python_version < "3.11"

@@ -1,0 +1,2936 @@
+{
+  "creato": "11/11/2026 18:32",
+  "comando": [
+    "report_netem.py",
+    "--data",
+    "20261111",
+    "--catture",
+    "../temp/report_20261111/catture_valide",
+    "--paziente",
+    "../temp/pcpaziente_20261111_misure/estratto",
+    "--uscita",
+    "../temp/report_20261111/report",
+    "--note",
+    "Punto 3 del prof (O2): 72 prove di 90 s in laboratorio con GW e netem, 18 profili x TCP/SRT x 2 ripetizioni, ordine alternato; visore DIRETTA su USB-C, videocamera esterna SV-USB8MP02G, server IA vid-onnx (MediaPipe video + LSTM onnx-cpu)"
+  ],
+  "config": {
+    "catture": "..\\temp\\report_20261111\\catture_valide",
+    "paziente": "..\\temp\\pcpaziente_20261111_misure\\estratto",
+    "data": "20261111",
+    "porta": 8765,
+    "cartella_misure": "..\\temp\\report_20261111\\report",
+    "includi_tutte": false,
+    "porta_orologio": 8766
+  },
+  "ambiente": {
+    "sistema": "Windows-11-10.0.26300-SP0",
+    "python": "3.12.7"
+  },
+  "prove": [
+    {
+      "prova": "vid-onnx_normale_01",
+      "scenario": "vid-onnx_normale",
+      "catture": "..\\temp\\report_20261111\\catture_valide\\vid-onnx_normale_01_gateway_20261111_144150",
+      "paziente": "..\\temp\\pcpaziente_20261111_misure\\estratto\\vid-onnx_normale_01_paziente_20261111_144154",
+      "risultati": "..\\temp\\report_20261111\\report\\giornata_20261111_182953\\vid-onnx_normale_01_gateway_20261111_182956",
+      "esclusione": "",
+      "contorno": {
+        "motivo_fine_pc": "durata",
+        "frame_inviati": 2693,
+        "fps_invio": 30.01,
+        "ricevute_mano": 2693,
+        "ricevute_giudizio": 2634,
+        "persi_kernel": {
+          "lato_paziente": 0,
+          "lato_server": 0
+        },
+        "code_prima": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc fq_codel 0: dev ens1 root limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64",
+          "qdisc fq_codel 0: dev eno1 root limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "code_dopo": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc fq_codel 0: dev ens1 root limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64",
+          "qdisc fq_codel 0: dev eno1 root limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "problemi": [],
+        "file_mancanti": []
+      },
+      "avvisi_analisi": []
+    },
+    {
+      "prova": "srt_normale_01",
+      "scenario": "srt_normale",
+      "catture": "..\\temp\\report_20261111\\catture_valide\\srt_normale_01_gateway_20261111_144353",
+      "paziente": "..\\temp\\pcpaziente_20261111_misure\\estratto\\srt_normale_01_paziente_20261111_144357",
+      "risultati": "..\\temp\\report_20261111\\report\\giornata_20261111_182953\\srt_normale_01_gateway_20261111_182958",
+      "esclusione": "cattura incompleta: 0 FRAME abbinati su 2694 inviati dal PC (cattura partita tardi o fermata presto?)",
+      "contorno": {
+        "motivo_fine_pc": "durata",
+        "frame_inviati": 2694,
+        "fps_invio": 30.01,
+        "ricevute_mano": 2694,
+        "ricevute_giudizio": 2635,
+        "persi_kernel": {
+          "lato_paziente": 0,
+          "lato_server": 0
+        },
+        "code_prima": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc fq_codel 0: dev ens1 root limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64",
+          "qdisc fq_codel 0: dev eno1 root limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "code_dopo": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc fq_codel 0: dev ens1 root limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64",
+          "qdisc fq_codel 0: dev eno1 root limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "problemi": [],
+        "file_mancanti": []
+      },
+      "avvisi_analisi": []
+    },
+    {
+      "prova": "vid-onnx_p02-r5_01",
+      "scenario": "vid-onnx_p02-r5",
+      "catture": "..\\temp\\report_20261111\\catture_valide\\vid-onnx_p02-r5_01_gateway_20261111_151415",
+      "paziente": "..\\temp\\pcpaziente_20261111_misure\\estratto\\vid-onnx_p02-r5_01_paziente_20261111_151419",
+      "risultati": "..\\temp\\report_20261111\\report\\giornata_20261111_182953\\vid-onnx_p02-r5_01_gateway_20261111_183002",
+      "esclusione": "",
+      "contorno": {
+        "motivo_fine_pc": "durata",
+        "frame_inviati": 2691,
+        "fps_invio": 30.01,
+        "ricevute_mano": 2691,
+        "ricevute_giudizio": 2632,
+        "persi_kernel": {
+          "lato_paziente": 0,
+          "lato_server": 0
+        },
+        "code_prima": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 100000 delay 5ms rate 10Gbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 100000 delay 5ms rate 10Gbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "code_dopo": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 100000 delay 5ms rate 10Gbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 100000 delay 5ms rate 10Gbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "problemi": [],
+        "file_mancanti": []
+      },
+      "avvisi_analisi": []
+    },
+    {
+      "prova": "srt_p02-r5_01",
+      "scenario": "srt_p02-r5",
+      "catture": "..\\temp\\report_20261111\\catture_valide\\srt_p02-r5_01_gateway_20261111_151618",
+      "paziente": "..\\temp\\pcpaziente_20261111_misure\\estratto\\srt_p02-r5_01_paziente_20261111_151622",
+      "risultati": "..\\temp\\report_20261111\\report\\giornata_20261111_182953\\srt_p02-r5_01_gateway_20261111_183004",
+      "esclusione": "cattura incompleta: 0 FRAME abbinati su 2696 inviati dal PC (cattura partita tardi o fermata presto?)",
+      "contorno": {
+        "motivo_fine_pc": "durata",
+        "frame_inviati": 2696,
+        "fps_invio": 30.01,
+        "ricevute_mano": 2696,
+        "ricevute_giudizio": 2637,
+        "persi_kernel": {
+          "lato_paziente": 0,
+          "lato_server": 0
+        },
+        "code_prima": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 100000 delay 5ms rate 10Gbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 100000 delay 5ms rate 10Gbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "code_dopo": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 100000 delay 5ms rate 10Gbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 100000 delay 5ms rate 10Gbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "problemi": [],
+        "file_mancanti": []
+      },
+      "avvisi_analisi": []
+    },
+    {
+      "prova": "vid-onnx_p02-r5_02",
+      "scenario": "vid-onnx_p02-r5",
+      "catture": "..\\temp\\report_20261111\\catture_valide\\vid-onnx_p02-r5_02_gateway_20261111_151819",
+      "paziente": "..\\temp\\pcpaziente_20261111_misure\\estratto\\vid-onnx_p02-r5_02_paziente_20261111_151823",
+      "risultati": "..\\temp\\report_20261111\\report\\giornata_20261111_182953\\vid-onnx_p02-r5_02_gateway_20261111_183007",
+      "esclusione": "",
+      "contorno": {
+        "motivo_fine_pc": "durata",
+        "frame_inviati": 2691,
+        "fps_invio": 30.01,
+        "ricevute_mano": 2691,
+        "ricevute_giudizio": 2632,
+        "persi_kernel": {
+          "lato_paziente": 0,
+          "lato_server": 0
+        },
+        "code_prima": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 100000 delay 5ms rate 10Gbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 100000 delay 5ms rate 10Gbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "code_dopo": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 100000 delay 5ms rate 10Gbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 100000 delay 5ms rate 10Gbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "problemi": [],
+        "file_mancanti": []
+      },
+      "avvisi_analisi": []
+    },
+    {
+      "prova": "srt_p02-r5_02",
+      "scenario": "srt_p02-r5",
+      "catture": "..\\temp\\report_20261111\\catture_valide\\srt_p02-r5_02_gateway_20261111_152022",
+      "paziente": "..\\temp\\pcpaziente_20261111_misure\\estratto\\srt_p02-r5_02_paziente_20261111_152027",
+      "risultati": "..\\temp\\report_20261111\\report\\giornata_20261111_182953\\srt_p02-r5_02_gateway_20261111_183009",
+      "esclusione": "cattura incompleta: 0 FRAME abbinati su 2696 inviati dal PC (cattura partita tardi o fermata presto?)",
+      "contorno": {
+        "motivo_fine_pc": "durata",
+        "frame_inviati": 2696,
+        "fps_invio": 30.01,
+        "ricevute_mano": 2696,
+        "ricevute_giudizio": 2637,
+        "persi_kernel": {
+          "lato_paziente": 0,
+          "lato_server": 0
+        },
+        "code_prima": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 100000 delay 5ms rate 10Gbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 100000 delay 5ms rate 10Gbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "code_dopo": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 100000 delay 5ms rate 10Gbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 100000 delay 5ms rate 10Gbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "problemi": [],
+        "file_mancanti": []
+      },
+      "avvisi_analisi": []
+    },
+    {
+      "prova": "vid-onnx_p03-r10_01",
+      "scenario": "vid-onnx_p03-r10",
+      "catture": "..\\temp\\report_20261111\\catture_valide\\vid-onnx_p03-r10_01_gateway_20261111_152227",
+      "paziente": "..\\temp\\pcpaziente_20261111_misure\\estratto\\vid-onnx_p03-r10_01_paziente_20261111_152231",
+      "risultati": "..\\temp\\report_20261111\\report\\giornata_20261111_182953\\vid-onnx_p03-r10_01_gateway_20261111_183013",
+      "esclusione": "",
+      "contorno": {
+        "motivo_fine_pc": "durata",
+        "frame_inviati": 2694,
+        "fps_invio": 30.01,
+        "ricevute_mano": 2694,
+        "ricevute_giudizio": 2635,
+        "persi_kernel": {
+          "lato_paziente": 0,
+          "lato_server": 0
+        },
+        "code_prima": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 100000 delay 10ms rate 10Gbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 100000 delay 10ms rate 10Gbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "code_dopo": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 100000 delay 10ms rate 10Gbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 100000 delay 10ms rate 10Gbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "problemi": [],
+        "file_mancanti": []
+      },
+      "avvisi_analisi": []
+    },
+    {
+      "prova": "srt_p03-r10_01",
+      "scenario": "srt_p03-r10",
+      "catture": "..\\temp\\report_20261111\\catture_valide\\srt_p03-r10_01_gateway_20261111_152430",
+      "paziente": "..\\temp\\pcpaziente_20261111_misure\\estratto\\srt_p03-r10_01_paziente_20261111_152434",
+      "risultati": "..\\temp\\report_20261111\\report\\giornata_20261111_182953\\srt_p03-r10_01_gateway_20261111_183015",
+      "esclusione": "cattura incompleta: 0 FRAME abbinati su 2700 inviati dal PC (cattura partita tardi o fermata presto?)",
+      "contorno": {
+        "motivo_fine_pc": "durata",
+        "frame_inviati": 2700,
+        "fps_invio": 30.0,
+        "ricevute_mano": 2700,
+        "ricevute_giudizio": 2641,
+        "persi_kernel": {
+          "lato_paziente": 0,
+          "lato_server": 0
+        },
+        "code_prima": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 100000 delay 10ms rate 10Gbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 100000 delay 10ms rate 10Gbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "code_dopo": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 100000 delay 10ms rate 10Gbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 100000 delay 10ms rate 10Gbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "problemi": [],
+        "file_mancanti": []
+      },
+      "avvisi_analisi": []
+    },
+    {
+      "prova": "vid-onnx_p03-r10_02",
+      "scenario": "vid-onnx_p03-r10",
+      "catture": "..\\temp\\report_20261111\\catture_valide\\vid-onnx_p03-r10_02_gateway_20261111_152632",
+      "paziente": "..\\temp\\pcpaziente_20261111_misure\\estratto\\vid-onnx_p03-r10_02_paziente_20261111_152636",
+      "risultati": "..\\temp\\report_20261111\\report\\giornata_20261111_182953\\vid-onnx_p03-r10_02_gateway_20261111_183019",
+      "esclusione": "",
+      "contorno": {
+        "motivo_fine_pc": "durata",
+        "frame_inviati": 2692,
+        "fps_invio": 30.01,
+        "ricevute_mano": 2692,
+        "ricevute_giudizio": 2633,
+        "persi_kernel": {
+          "lato_paziente": 0,
+          "lato_server": 0
+        },
+        "code_prima": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 100000 delay 10ms rate 10Gbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 100000 delay 10ms rate 10Gbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "code_dopo": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 100000 delay 10ms rate 10Gbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 100000 delay 10ms rate 10Gbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "problemi": [],
+        "file_mancanti": []
+      },
+      "avvisi_analisi": []
+    },
+    {
+      "prova": "srt_p03-r10_02",
+      "scenario": "srt_p03-r10",
+      "catture": "..\\temp\\report_20261111\\catture_valide\\srt_p03-r10_02_gateway_20261111_152835",
+      "paziente": "..\\temp\\pcpaziente_20261111_misure\\estratto\\srt_p03-r10_02_paziente_20261111_152839",
+      "risultati": "..\\temp\\report_20261111\\report\\giornata_20261111_182953\\srt_p03-r10_02_gateway_20261111_183020",
+      "esclusione": "cattura incompleta: 0 FRAME abbinati su 2701 inviati dal PC (cattura partita tardi o fermata presto?)",
+      "contorno": {
+        "motivo_fine_pc": "durata",
+        "frame_inviati": 2701,
+        "fps_invio": 30.0,
+        "ricevute_mano": 2701,
+        "ricevute_giudizio": 2642,
+        "persi_kernel": {
+          "lato_paziente": 0,
+          "lato_server": 0
+        },
+        "code_prima": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 100000 delay 10ms rate 10Gbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 100000 delay 10ms rate 10Gbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "code_dopo": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 100000 delay 10ms rate 10Gbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 100000 delay 10ms rate 10Gbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "problemi": [],
+        "file_mancanti": []
+      },
+      "avvisi_analisi": []
+    },
+    {
+      "prova": "vid-onnx_p04-r25_01",
+      "scenario": "vid-onnx_p04-r25",
+      "catture": "..\\temp\\report_20261111\\catture_valide\\vid-onnx_p04-r25_01_gateway_20261111_153040",
+      "paziente": "..\\temp\\pcpaziente_20261111_misure\\estratto\\vid-onnx_p04-r25_01_paziente_20261111_153044",
+      "risultati": "..\\temp\\report_20261111\\report\\giornata_20261111_182953\\vid-onnx_p04-r25_01_gateway_20261111_183024",
+      "esclusione": "",
+      "contorno": {
+        "motivo_fine_pc": "durata",
+        "frame_inviati": 2694,
+        "fps_invio": 30.01,
+        "ricevute_mano": 2694,
+        "ricevute_giudizio": 2635,
+        "persi_kernel": {
+          "lato_paziente": 0,
+          "lato_server": 0
+        },
+        "code_prima": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 100000 delay 25ms rate 10Gbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 100000 delay 25ms rate 10Gbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "code_dopo": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 100000 delay 25ms rate 10Gbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 100000 delay 25ms rate 10Gbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "problemi": [],
+        "file_mancanti": []
+      },
+      "avvisi_analisi": []
+    },
+    {
+      "prova": "srt_p04-r25_01",
+      "scenario": "srt_p04-r25",
+      "catture": "..\\temp\\report_20261111\\catture_valide\\srt_p04-r25_01_gateway_20261111_153243",
+      "paziente": "..\\temp\\pcpaziente_20261111_misure\\estratto\\srt_p04-r25_01_paziente_20261111_153247",
+      "risultati": "..\\temp\\report_20261111\\report\\giornata_20261111_182953\\srt_p04-r25_01_gateway_20261111_183026",
+      "esclusione": "cattura incompleta: 0 FRAME abbinati su 2701 inviati dal PC (cattura partita tardi o fermata presto?)",
+      "contorno": {
+        "motivo_fine_pc": "durata",
+        "frame_inviati": 2701,
+        "fps_invio": 30.01,
+        "ricevute_mano": 2701,
+        "ricevute_giudizio": 2642,
+        "persi_kernel": {
+          "lato_paziente": 0,
+          "lato_server": 0
+        },
+        "code_prima": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 100000 delay 25ms rate 10Gbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 100000 delay 25ms rate 10Gbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "code_dopo": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 100000 delay 25ms rate 10Gbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 100000 delay 25ms rate 10Gbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "problemi": [],
+        "file_mancanti": []
+      },
+      "avvisi_analisi": []
+    },
+    {
+      "prova": "vid-onnx_p04-r25_02",
+      "scenario": "vid-onnx_p04-r25",
+      "catture": "..\\temp\\report_20261111\\catture_valide\\vid-onnx_p04-r25_02_gateway_20261111_153445",
+      "paziente": "..\\temp\\pcpaziente_20261111_misure\\estratto\\vid-onnx_p04-r25_02_paziente_20261111_153449",
+      "risultati": "..\\temp\\report_20261111\\report\\giornata_20261111_182953\\vid-onnx_p04-r25_02_gateway_20261111_183030",
+      "esclusione": "",
+      "contorno": {
+        "motivo_fine_pc": "durata",
+        "frame_inviati": 2694,
+        "fps_invio": 30.01,
+        "ricevute_mano": 2694,
+        "ricevute_giudizio": 2635,
+        "persi_kernel": {
+          "lato_paziente": 0,
+          "lato_server": 0
+        },
+        "code_prima": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 100000 delay 25ms rate 10Gbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 100000 delay 25ms rate 10Gbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "code_dopo": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 100000 delay 25ms rate 10Gbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 100000 delay 25ms rate 10Gbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "problemi": [],
+        "file_mancanti": []
+      },
+      "avvisi_analisi": []
+    },
+    {
+      "prova": "srt_p04-r25_02",
+      "scenario": "srt_p04-r25",
+      "catture": "..\\temp\\report_20261111\\catture_valide\\srt_p04-r25_02_gateway_20261111_153647",
+      "paziente": "..\\temp\\pcpaziente_20261111_misure\\estratto\\srt_p04-r25_02_paziente_20261111_153652",
+      "risultati": "..\\temp\\report_20261111\\report\\giornata_20261111_182953\\srt_p04-r25_02_gateway_20261111_183031",
+      "esclusione": "cattura incompleta: 0 FRAME abbinati su 2700 inviati dal PC (cattura partita tardi o fermata presto?)",
+      "contorno": {
+        "motivo_fine_pc": "durata",
+        "frame_inviati": 2700,
+        "fps_invio": 30.0,
+        "ricevute_mano": 2700,
+        "ricevute_giudizio": 2641,
+        "persi_kernel": {
+          "lato_paziente": 0,
+          "lato_server": 0
+        },
+        "code_prima": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 100000 delay 25ms rate 10Gbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 100000 delay 25ms rate 10Gbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "code_dopo": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 100000 delay 25ms rate 10Gbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 100000 delay 25ms rate 10Gbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "problemi": [],
+        "file_mancanti": []
+      },
+      "avvisi_analisi": []
+    },
+    {
+      "prova": "vid-onnx_p05-r50_01",
+      "scenario": "vid-onnx_p05-r50",
+      "catture": "..\\temp\\report_20261111\\catture_valide\\vid-onnx_p05-r50_01_gateway_20261111_153852",
+      "paziente": "..\\temp\\pcpaziente_20261111_misure\\estratto\\vid-onnx_p05-r50_01_paziente_20261111_153857",
+      "risultati": "..\\temp\\report_20261111\\report\\giornata_20261111_182953\\vid-onnx_p05-r50_01_gateway_20261111_183035",
+      "esclusione": "",
+      "contorno": {
+        "motivo_fine_pc": "durata",
+        "frame_inviati": 2693,
+        "fps_invio": 29.96,
+        "ricevute_mano": 2693,
+        "ricevute_giudizio": 2634,
+        "persi_kernel": {
+          "lato_paziente": 0,
+          "lato_server": 0
+        },
+        "code_prima": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 100000 delay 50ms rate 10Gbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 100000 delay 50ms rate 10Gbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "code_dopo": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 100000 delay 50ms rate 10Gbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 100000 delay 50ms rate 10Gbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "problemi": [],
+        "file_mancanti": []
+      },
+      "avvisi_analisi": []
+    },
+    {
+      "prova": "srt_p05-r50_01",
+      "scenario": "srt_p05-r50",
+      "catture": "..\\temp\\report_20261111\\catture_valide\\srt_p05-r50_01_gateway_20261111_154055",
+      "paziente": "..\\temp\\pcpaziente_20261111_misure\\estratto\\srt_p05-r50_01_paziente_20261111_154100",
+      "risultati": "..\\temp\\report_20261111\\report\\giornata_20261111_182953\\srt_p05-r50_01_gateway_20261111_183037",
+      "esclusione": "cattura incompleta: 0 FRAME abbinati su 2700 inviati dal PC (cattura partita tardi o fermata presto?)",
+      "contorno": {
+        "motivo_fine_pc": "durata",
+        "frame_inviati": 2700,
+        "fps_invio": 30.01,
+        "ricevute_mano": 2700,
+        "ricevute_giudizio": 2641,
+        "persi_kernel": {
+          "lato_paziente": 0,
+          "lato_server": 0
+        },
+        "code_prima": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 100000 delay 50ms rate 10Gbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 100000 delay 50ms rate 10Gbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "code_dopo": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 100000 delay 50ms rate 10Gbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 100000 delay 50ms rate 10Gbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "problemi": [],
+        "file_mancanti": []
+      },
+      "avvisi_analisi": []
+    },
+    {
+      "prova": "vid-onnx_p05-r50_02",
+      "scenario": "vid-onnx_p05-r50",
+      "catture": "..\\temp\\report_20261111\\catture_valide\\vid-onnx_p05-r50_02_gateway_20261111_154257",
+      "paziente": "..\\temp\\pcpaziente_20261111_misure\\estratto\\vid-onnx_p05-r50_02_paziente_20261111_154302",
+      "risultati": "..\\temp\\report_20261111\\report\\giornata_20261111_182953\\vid-onnx_p05-r50_02_gateway_20261111_183041",
+      "esclusione": "",
+      "contorno": {
+        "motivo_fine_pc": "durata",
+        "frame_inviati": 2694,
+        "fps_invio": 29.98,
+        "ricevute_mano": 2694,
+        "ricevute_giudizio": 2635,
+        "persi_kernel": {
+          "lato_paziente": 0,
+          "lato_server": 0
+        },
+        "code_prima": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 100000 delay 50ms rate 10Gbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 100000 delay 50ms rate 10Gbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "code_dopo": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 100000 delay 50ms rate 10Gbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 100000 delay 50ms rate 10Gbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "problemi": [],
+        "file_mancanti": []
+      },
+      "avvisi_analisi": []
+    },
+    {
+      "prova": "srt_p05-r50_02",
+      "scenario": "srt_p05-r50",
+      "catture": "..\\temp\\report_20261111\\catture_valide\\srt_p05-r50_02_gateway_20261111_154500",
+      "paziente": "..\\temp\\pcpaziente_20261111_misure\\estratto\\srt_p05-r50_02_paziente_20261111_154505",
+      "risultati": "..\\temp\\report_20261111\\report\\giornata_20261111_182953\\srt_p05-r50_02_gateway_20261111_183042",
+      "esclusione": "cattura incompleta: 0 FRAME abbinati su 2700 inviati dal PC (cattura partita tardi o fermata presto?)",
+      "contorno": {
+        "motivo_fine_pc": "durata",
+        "frame_inviati": 2700,
+        "fps_invio": 30.0,
+        "ricevute_mano": 2700,
+        "ricevute_giudizio": 2641,
+        "persi_kernel": {
+          "lato_paziente": 0,
+          "lato_server": 0
+        },
+        "code_prima": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 100000 delay 50ms rate 10Gbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 100000 delay 50ms rate 10Gbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "code_dopo": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 100000 delay 50ms rate 10Gbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 100000 delay 50ms rate 10Gbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "problemi": [],
+        "file_mancanti": []
+      },
+      "avvisi_analisi": []
+    },
+    {
+      "prova": "vid-onnx_p06-r25j5_01",
+      "scenario": "vid-onnx_p06-r25j5",
+      "catture": "..\\temp\\report_20261111\\catture_valide\\vid-onnx_p06-r25j5_01_gateway_20261111_154705",
+      "paziente": "..\\temp\\pcpaziente_20261111_misure\\estratto\\vid-onnx_p06-r25j5_01_paziente_20261111_154709",
+      "risultati": "..\\temp\\report_20261111\\report\\giornata_20261111_182953\\vid-onnx_p06-r25j5_01_gateway_20261111_183046",
+      "esclusione": "",
+      "contorno": {
+        "motivo_fine_pc": "durata",
+        "frame_inviati": 2694,
+        "fps_invio": 30.01,
+        "ricevute_mano": 2694,
+        "ricevute_giudizio": 2635,
+        "persi_kernel": {
+          "lato_paziente": 0,
+          "lato_server": 0
+        },
+        "code_prima": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 100000 delay 25ms 5ms rate 10Gbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 100000 delay 25ms 5ms rate 10Gbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "code_dopo": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 100000 delay 25ms 5ms rate 10Gbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 100000 delay 25ms 5ms rate 10Gbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "problemi": [],
+        "file_mancanti": []
+      },
+      "avvisi_analisi": []
+    },
+    {
+      "prova": "srt_p06-r25j5_01",
+      "scenario": "srt_p06-r25j5",
+      "catture": "..\\temp\\report_20261111\\catture_valide\\srt_p06-r25j5_01_gateway_20261111_154908",
+      "paziente": "..\\temp\\pcpaziente_20261111_misure\\estratto\\srt_p06-r25j5_01_paziente_20261111_154912",
+      "risultati": "..\\temp\\report_20261111\\report\\giornata_20261111_182953\\srt_p06-r25j5_01_gateway_20261111_183048",
+      "esclusione": "cattura incompleta: 0 FRAME abbinati su 2700 inviati dal PC (cattura partita tardi o fermata presto?)",
+      "contorno": {
+        "motivo_fine_pc": "durata",
+        "frame_inviati": 2700,
+        "fps_invio": 30.0,
+        "ricevute_mano": 2700,
+        "ricevute_giudizio": 2641,
+        "persi_kernel": {
+          "lato_paziente": 0,
+          "lato_server": 0
+        },
+        "code_prima": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 100000 delay 25ms 5ms rate 10Gbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 100000 delay 25ms 5ms rate 10Gbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "code_dopo": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 100000 delay 25ms 5ms rate 10Gbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 100000 delay 25ms 5ms rate 10Gbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "problemi": [],
+        "file_mancanti": []
+      },
+      "avvisi_analisi": []
+    },
+    {
+      "prova": "vid-onnx_p06-r25j5_02",
+      "scenario": "vid-onnx_p06-r25j5",
+      "catture": "..\\temp\\report_20261111\\catture_valide\\vid-onnx_p06-r25j5_02_gateway_20261111_155110",
+      "paziente": "..\\temp\\pcpaziente_20261111_misure\\estratto\\vid-onnx_p06-r25j5_02_paziente_20261111_155114",
+      "risultati": "..\\temp\\report_20261111\\report\\giornata_20261111_182953\\vid-onnx_p06-r25j5_02_gateway_20261111_183052",
+      "esclusione": "",
+      "contorno": {
+        "motivo_fine_pc": "durata",
+        "frame_inviati": 2694,
+        "fps_invio": 30.01,
+        "ricevute_mano": 2694,
+        "ricevute_giudizio": 2635,
+        "persi_kernel": {
+          "lato_paziente": 0,
+          "lato_server": 0
+        },
+        "code_prima": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 100000 delay 25ms 5ms rate 10Gbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 100000 delay 25ms 5ms rate 10Gbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "code_dopo": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 100000 delay 25ms 5ms rate 10Gbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 100000 delay 25ms 5ms rate 10Gbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "problemi": [],
+        "file_mancanti": []
+      },
+      "avvisi_analisi": []
+    },
+    {
+      "prova": "srt_p06-r25j5_02",
+      "scenario": "srt_p06-r25j5",
+      "catture": "..\\temp\\report_20261111\\catture_valide\\srt_p06-r25j5_02_gateway_20261111_155313",
+      "paziente": "..\\temp\\pcpaziente_20261111_misure\\estratto\\srt_p06-r25j5_02_paziente_20261111_155317",
+      "risultati": "..\\temp\\report_20261111\\report\\giornata_20261111_182953\\srt_p06-r25j5_02_gateway_20261111_183054",
+      "esclusione": "cattura incompleta: 0 FRAME abbinati su 2701 inviati dal PC (cattura partita tardi o fermata presto?)",
+      "contorno": {
+        "motivo_fine_pc": "durata",
+        "frame_inviati": 2701,
+        "fps_invio": 30.01,
+        "ricevute_mano": 2701,
+        "ricevute_giudizio": 2642,
+        "persi_kernel": {
+          "lato_paziente": 0,
+          "lato_server": 0
+        },
+        "code_prima": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 100000 delay 25ms 5ms rate 10Gbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 100000 delay 25ms 5ms rate 10Gbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "code_dopo": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 100000 delay 25ms 5ms rate 10Gbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 100000 delay 25ms 5ms rate 10Gbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "problemi": [],
+        "file_mancanti": []
+      },
+      "avvisi_analisi": []
+    },
+    {
+      "prova": "vid-onnx_p07-r25j10_01",
+      "scenario": "vid-onnx_p07-r25j10",
+      "catture": "..\\temp\\report_20261111\\catture_valide\\vid-onnx_p07-r25j10_01_gateway_20261111_155517",
+      "paziente": "..\\temp\\pcpaziente_20261111_misure\\estratto\\vid-onnx_p07-r25j10_01_paziente_20261111_155522",
+      "risultati": "..\\temp\\report_20261111\\report\\giornata_20261111_182953\\vid-onnx_p07-r25j10_01_gateway_20261111_183058",
+      "esclusione": "",
+      "contorno": {
+        "motivo_fine_pc": "durata",
+        "frame_inviati": 2694,
+        "fps_invio": 30.0,
+        "ricevute_mano": 2694,
+        "ricevute_giudizio": 2635,
+        "persi_kernel": {
+          "lato_paziente": 0,
+          "lato_server": 0
+        },
+        "code_prima": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 100000 delay 25ms 10ms rate 10Gbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 100000 delay 25ms 10ms rate 10Gbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "code_dopo": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 100000 delay 25ms 10ms rate 10Gbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 100000 delay 25ms 10ms rate 10Gbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "problemi": [],
+        "file_mancanti": []
+      },
+      "avvisi_analisi": []
+    },
+    {
+      "prova": "srt_p07-r25j10_01",
+      "scenario": "srt_p07-r25j10",
+      "catture": "..\\temp\\report_20261111\\catture_valide\\srt_p07-r25j10_01_gateway_20261111_155720",
+      "paziente": "..\\temp\\pcpaziente_20261111_misure\\estratto\\srt_p07-r25j10_01_paziente_20261111_155725",
+      "risultati": "..\\temp\\report_20261111\\report\\giornata_20261111_182953\\srt_p07-r25j10_01_gateway_20261111_183059",
+      "esclusione": "cattura incompleta: 0 FRAME abbinati su 2701 inviati dal PC (cattura partita tardi o fermata presto?)",
+      "contorno": {
+        "motivo_fine_pc": "durata",
+        "frame_inviati": 2701,
+        "fps_invio": 30.01,
+        "ricevute_mano": 2701,
+        "ricevute_giudizio": 2642,
+        "persi_kernel": {
+          "lato_paziente": 0,
+          "lato_server": 0
+        },
+        "code_prima": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 100000 delay 25ms 10ms rate 10Gbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 100000 delay 25ms 10ms rate 10Gbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "code_dopo": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 100000 delay 25ms 10ms rate 10Gbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 100000 delay 25ms 10ms rate 10Gbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "problemi": [],
+        "file_mancanti": []
+      },
+      "avvisi_analisi": []
+    },
+    {
+      "prova": "vid-onnx_p07-r25j10_02",
+      "scenario": "vid-onnx_p07-r25j10",
+      "catture": "..\\temp\\report_20261111\\catture_valide\\vid-onnx_p07-r25j10_02_gateway_20261111_155922",
+      "paziente": "..\\temp\\pcpaziente_20261111_misure\\estratto\\vid-onnx_p07-r25j10_02_paziente_20261111_155926",
+      "risultati": "..\\temp\\report_20261111\\report\\giornata_20261111_182953\\vid-onnx_p07-r25j10_02_gateway_20261111_183103",
+      "esclusione": "",
+      "contorno": {
+        "motivo_fine_pc": "durata",
+        "frame_inviati": 2694,
+        "fps_invio": 30.01,
+        "ricevute_mano": 2694,
+        "ricevute_giudizio": 2635,
+        "persi_kernel": {
+          "lato_paziente": 0,
+          "lato_server": 0
+        },
+        "code_prima": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 100000 delay 25ms 10ms rate 10Gbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 100000 delay 25ms 10ms rate 10Gbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "code_dopo": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 100000 delay 25ms 10ms rate 10Gbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 100000 delay 25ms 10ms rate 10Gbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "problemi": [],
+        "file_mancanti": []
+      },
+      "avvisi_analisi": []
+    },
+    {
+      "prova": "srt_p07-r25j10_02",
+      "scenario": "srt_p07-r25j10",
+      "catture": "..\\temp\\report_20261111\\catture_valide\\srt_p07-r25j10_02_gateway_20261111_160125",
+      "paziente": "..\\temp\\pcpaziente_20261111_misure\\estratto\\srt_p07-r25j10_02_paziente_20261111_160130",
+      "risultati": "..\\temp\\report_20261111\\report\\giornata_20261111_182953\\srt_p07-r25j10_02_gateway_20261111_183105",
+      "esclusione": "cattura incompleta: 0 FRAME abbinati su 2701 inviati dal PC (cattura partita tardi o fermata presto?)",
+      "contorno": {
+        "motivo_fine_pc": "durata",
+        "frame_inviati": 2701,
+        "fps_invio": 30.0,
+        "ricevute_mano": 2701,
+        "ricevute_giudizio": 2642,
+        "persi_kernel": {
+          "lato_paziente": 0,
+          "lato_server": 0
+        },
+        "code_prima": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 100000 delay 25ms 10ms rate 10Gbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 100000 delay 25ms 10ms rate 10Gbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "code_dopo": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 100000 delay 25ms 10ms rate 10Gbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 100000 delay 25ms 10ms rate 10Gbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "problemi": [],
+        "file_mancanti": []
+      },
+      "avvisi_analisi": []
+    },
+    {
+      "prova": "vid-onnx_p08-r25j20_01",
+      "scenario": "vid-onnx_p08-r25j20",
+      "catture": "..\\temp\\report_20261111\\catture_valide\\vid-onnx_p08-r25j20_01_gateway_20261111_160330",
+      "paziente": "..\\temp\\pcpaziente_20261111_misure\\estratto\\vid-onnx_p08-r25j20_01_paziente_20261111_160334",
+      "risultati": "..\\temp\\report_20261111\\report\\giornata_20261111_182953\\vid-onnx_p08-r25j20_01_gateway_20261111_183109",
+      "esclusione": "",
+      "contorno": {
+        "motivo_fine_pc": "durata",
+        "frame_inviati": 2692,
+        "fps_invio": 29.98,
+        "ricevute_mano": 2692,
+        "ricevute_giudizio": 2633,
+        "persi_kernel": {
+          "lato_paziente": 0,
+          "lato_server": 0
+        },
+        "code_prima": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 100000 delay 25ms 20ms rate 10Gbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 100000 delay 25ms 20ms rate 10Gbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "code_dopo": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 100000 delay 25ms 20ms rate 10Gbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 100000 delay 25ms 20ms rate 10Gbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "problemi": [],
+        "file_mancanti": []
+      },
+      "avvisi_analisi": []
+    },
+    {
+      "prova": "srt_p08-r25j20_01",
+      "scenario": "srt_p08-r25j20",
+      "catture": "..\\temp\\report_20261111\\catture_valide\\srt_p08-r25j20_01_gateway_20261111_160533",
+      "paziente": "..\\temp\\pcpaziente_20261111_misure\\estratto\\srt_p08-r25j20_01_paziente_20261111_160538",
+      "risultati": "..\\temp\\report_20261111\\report\\giornata_20261111_182953\\srt_p08-r25j20_01_gateway_20261111_183111",
+      "esclusione": "cattura incompleta: 0 FRAME abbinati su 2701 inviati dal PC (cattura partita tardi o fermata presto?)",
+      "contorno": {
+        "motivo_fine_pc": "durata",
+        "frame_inviati": 2701,
+        "fps_invio": 30.01,
+        "ricevute_mano": 2701,
+        "ricevute_giudizio": 2642,
+        "persi_kernel": {
+          "lato_paziente": 0,
+          "lato_server": 0
+        },
+        "code_prima": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 100000 delay 25ms 20ms rate 10Gbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 100000 delay 25ms 20ms rate 10Gbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "code_dopo": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 100000 delay 25ms 20ms rate 10Gbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 100000 delay 25ms 20ms rate 10Gbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "problemi": [],
+        "file_mancanti": []
+      },
+      "avvisi_analisi": []
+    },
+    {
+      "prova": "vid-onnx_p08-r25j20_02",
+      "scenario": "vid-onnx_p08-r25j20",
+      "catture": "..\\temp\\report_20261111\\catture_valide\\vid-onnx_p08-r25j20_02_gateway_20261111_160735",
+      "paziente": "..\\temp\\pcpaziente_20261111_misure\\estratto\\vid-onnx_p08-r25j20_02_paziente_20261111_160739",
+      "risultati": "..\\temp\\report_20261111\\report\\giornata_20261111_182953\\vid-onnx_p08-r25j20_02_gateway_20261111_183115",
+      "esclusione": "",
+      "contorno": {
+        "motivo_fine_pc": "durata",
+        "frame_inviati": 2690,
+        "fps_invio": 29.97,
+        "ricevute_mano": 2690,
+        "ricevute_giudizio": 2631,
+        "persi_kernel": {
+          "lato_paziente": 0,
+          "lato_server": 0
+        },
+        "code_prima": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 100000 delay 25ms 20ms rate 10Gbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 100000 delay 25ms 20ms rate 10Gbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "code_dopo": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 100000 delay 25ms 20ms rate 10Gbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 100000 delay 25ms 20ms rate 10Gbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "problemi": [],
+        "file_mancanti": []
+      },
+      "avvisi_analisi": []
+    },
+    {
+      "prova": "srt_p08-r25j20_02",
+      "scenario": "srt_p08-r25j20",
+      "catture": "..\\temp\\report_20261111\\catture_valide\\srt_p08-r25j20_02_gateway_20261111_160938",
+      "paziente": "..\\temp\\pcpaziente_20261111_misure\\estratto\\srt_p08-r25j20_02_paziente_20261111_160942",
+      "risultati": "..\\temp\\report_20261111\\report\\giornata_20261111_182953\\srt_p08-r25j20_02_gateway_20261111_183117",
+      "esclusione": "cattura incompleta: 0 FRAME abbinati su 2701 inviati dal PC (cattura partita tardi o fermata presto?)",
+      "contorno": {
+        "motivo_fine_pc": "durata",
+        "frame_inviati": 2701,
+        "fps_invio": 30.01,
+        "ricevute_mano": 2701,
+        "ricevute_giudizio": 2642,
+        "persi_kernel": {
+          "lato_paziente": 0,
+          "lato_server": 0
+        },
+        "code_prima": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 100000 delay 25ms 20ms rate 10Gbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 100000 delay 25ms 20ms rate 10Gbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "code_dopo": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 100000 delay 25ms 20ms rate 10Gbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 100000 delay 25ms 20ms rate 10Gbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "problemi": [],
+        "file_mancanti": []
+      },
+      "avvisi_analisi": []
+    },
+    {
+      "prova": "vid-onnx_p18-r25j10p1_01",
+      "scenario": "vid-onnx_p18-r25j10p1",
+      "catture": "..\\temp\\report_20261111\\catture_valide\\vid-onnx_p18-r25j10p1_01_gateway_20261111_161143",
+      "paziente": "..\\temp\\pcpaziente_20261111_misure\\estratto\\vid-onnx_p18-r25j10p1_01_paziente_20261111_161147",
+      "risultati": "..\\temp\\report_20261111\\report\\giornata_20261111_182953\\vid-onnx_p18-r25j10p1_01_gateway_20261111_183118",
+      "esclusione": "",
+      "contorno": {
+        "motivo_fine_pc": "durata",
+        "frame_inviati": 859,
+        "fps_invio": 9.56,
+        "ricevute_mano": 859,
+        "ricevute_giudizio": 800,
+        "persi_kernel": {
+          "lato_paziente": 0,
+          "lato_server": 0
+        },
+        "code_prima": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 100000 delay 25ms 10ms loss 1% rate 10Gbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 100000 delay 25ms 10ms loss 1% rate 10Gbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "code_dopo": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 100000 delay 25ms 10ms loss 1% rate 10Gbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 100000 delay 25ms 10ms loss 1% rate 10Gbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "problemi": [],
+        "file_mancanti": []
+      },
+      "avvisi_analisi": []
+    },
+    {
+      "prova": "srt_p18-r25j10p1_01",
+      "scenario": "srt_p18-r25j10p1",
+      "catture": "..\\temp\\report_20261111\\catture_valide\\srt_p18-r25j10p1_01_gateway_20261111_161345",
+      "paziente": "..\\temp\\pcpaziente_20261111_misure\\estratto\\srt_p18-r25j10p1_01_paziente_20261111_161350",
+      "risultati": "..\\temp\\report_20261111\\report\\giornata_20261111_182953\\srt_p18-r25j10p1_01_gateway_20261111_183119",
+      "esclusione": "cattura incompleta: 0 FRAME abbinati su 2696 inviati dal PC (cattura partita tardi o fermata presto?)",
+      "contorno": {
+        "motivo_fine_pc": "durata",
+        "frame_inviati": 2696,
+        "fps_invio": 29.96,
+        "ricevute_mano": 2696,
+        "ricevute_giudizio": 2637,
+        "persi_kernel": {
+          "lato_paziente": 0,
+          "lato_server": 0
+        },
+        "code_prima": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 100000 delay 25ms 10ms loss 1% rate 10Gbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 100000 delay 25ms 10ms loss 1% rate 10Gbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "code_dopo": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 100000 delay 25ms 10ms loss 1% rate 10Gbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 100000 delay 25ms 10ms loss 1% rate 10Gbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "problemi": [],
+        "file_mancanti": []
+      },
+      "avvisi_analisi": []
+    },
+    {
+      "prova": "vid-onnx_p18-r25j10p1_02",
+      "scenario": "vid-onnx_p18-r25j10p1",
+      "catture": "..\\temp\\report_20261111\\catture_valide\\vid-onnx_p18-r25j10p1_02_gateway_20261111_161547",
+      "paziente": "..\\temp\\pcpaziente_20261111_misure\\estratto\\vid-onnx_p18-r25j10p1_02_paziente_20261111_161552",
+      "risultati": "..\\temp\\report_20261111\\report\\giornata_20261111_182953\\vid-onnx_p18-r25j10p1_02_gateway_20261111_183121",
+      "esclusione": "",
+      "contorno": {
+        "motivo_fine_pc": "durata",
+        "frame_inviati": 806,
+        "fps_invio": 8.96,
+        "ricevute_mano": 806,
+        "ricevute_giudizio": 747,
+        "persi_kernel": {
+          "lato_paziente": 0,
+          "lato_server": 0
+        },
+        "code_prima": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 100000 delay 25ms 10ms loss 1% rate 10Gbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 100000 delay 25ms 10ms loss 1% rate 10Gbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "code_dopo": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 100000 delay 25ms 10ms loss 1% rate 10Gbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 100000 delay 25ms 10ms loss 1% rate 10Gbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "problemi": [],
+        "file_mancanti": []
+      },
+      "avvisi_analisi": []
+    },
+    {
+      "prova": "srt_p18-r25j10p1_02",
+      "scenario": "srt_p18-r25j10p1",
+      "catture": "..\\temp\\report_20261111\\catture_valide\\srt_p18-r25j10p1_02_gateway_20261111_161750",
+      "paziente": "..\\temp\\pcpaziente_20261111_misure\\estratto\\srt_p18-r25j10p1_02_paziente_20261111_161755",
+      "risultati": "..\\temp\\report_20261111\\report\\giornata_20261111_182953\\srt_p18-r25j10p1_02_gateway_20261111_183122",
+      "esclusione": "cattura incompleta: 0 FRAME abbinati su 2693 inviati dal PC (cattura partita tardi o fermata presto?)",
+      "contorno": {
+        "motivo_fine_pc": "durata",
+        "frame_inviati": 2693,
+        "fps_invio": 29.91,
+        "ricevute_mano": 2693,
+        "ricevute_giudizio": 2634,
+        "persi_kernel": {
+          "lato_paziente": 0,
+          "lato_server": 0
+        },
+        "code_prima": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 100000 delay 25ms 10ms loss 1% rate 10Gbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 100000 delay 25ms 10ms loss 1% rate 10Gbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "code_dopo": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 100000 delay 25ms 10ms loss 1% rate 10Gbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 100000 delay 25ms 10ms loss 1% rate 10Gbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "problemi": [],
+        "file_mancanti": []
+      },
+      "avvisi_analisi": []
+    },
+    {
+      "prova": "vid-onnx_p09-r25p01_01",
+      "scenario": "vid-onnx_p09-r25p01",
+      "catture": "..\\temp\\report_20261111\\catture_valide\\vid-onnx_p09-r25p01_01_gateway_20261111_164134",
+      "paziente": "..\\temp\\pcpaziente_20261111_misure\\estratto\\vid-onnx_p09-r25p01_01_paziente_20261111_164137",
+      "risultati": "..\\temp\\report_20261111\\report\\giornata_20261111_182953\\vid-onnx_p09-r25p01_01_gateway_20261111_183126",
+      "esclusione": "",
+      "contorno": {
+        "motivo_fine_pc": "durata",
+        "frame_inviati": 2656,
+        "fps_invio": 29.58,
+        "ricevute_mano": 2656,
+        "ricevute_giudizio": 2597,
+        "persi_kernel": {
+          "lato_paziente": 0,
+          "lato_server": 0
+        },
+        "code_prima": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 100000 delay 25ms loss 0.1% rate 10Gbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 100000 delay 25ms loss 0.1% rate 10Gbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "code_dopo": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 100000 delay 25ms loss 0.1% rate 10Gbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 100000 delay 25ms loss 0.1% rate 10Gbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "problemi": [],
+        "file_mancanti": []
+      },
+      "avvisi_analisi": []
+    },
+    {
+      "prova": "srt_p09-r25p01_01",
+      "scenario": "srt_p09-r25p01",
+      "catture": "..\\temp\\report_20261111\\catture_valide\\srt_p09-r25p01_01_gateway_20261111_164336",
+      "paziente": "..\\temp\\pcpaziente_20261111_misure\\estratto\\srt_p09-r25p01_01_paziente_20261111_164341",
+      "risultati": "..\\temp\\report_20261111\\report\\giornata_20261111_182953\\srt_p09-r25p01_01_gateway_20261111_183127",
+      "esclusione": "cattura incompleta: 0 FRAME abbinati su 2701 inviati dal PC (cattura partita tardi o fermata presto?)",
+      "contorno": {
+        "motivo_fine_pc": "durata",
+        "frame_inviati": 2701,
+        "fps_invio": 30.01,
+        "ricevute_mano": 2701,
+        "ricevute_giudizio": 2642,
+        "persi_kernel": {
+          "lato_paziente": 0,
+          "lato_server": 0
+        },
+        "code_prima": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 100000 delay 25ms loss 0.1% rate 10Gbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 100000 delay 25ms loss 0.1% rate 10Gbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "code_dopo": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 100000 delay 25ms loss 0.1% rate 10Gbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 100000 delay 25ms loss 0.1% rate 10Gbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "problemi": [],
+        "file_mancanti": []
+      },
+      "avvisi_analisi": []
+    },
+    {
+      "prova": "vid-onnx_p09-r25p01_02",
+      "scenario": "vid-onnx_p09-r25p01",
+      "catture": "..\\temp\\report_20261111\\catture_valide\\vid-onnx_p09-r25p01_02_gateway_20261111_164538",
+      "paziente": "..\\temp\\pcpaziente_20261111_misure\\estratto\\vid-onnx_p09-r25p01_02_paziente_20261111_164542",
+      "risultati": "..\\temp\\report_20261111\\report\\giornata_20261111_182953\\vid-onnx_p09-r25p01_02_gateway_20261111_183131",
+      "esclusione": "",
+      "contorno": {
+        "motivo_fine_pc": "durata",
+        "frame_inviati": 2591,
+        "fps_invio": 28.86,
+        "ricevute_mano": 2591,
+        "ricevute_giudizio": 2532,
+        "persi_kernel": {
+          "lato_paziente": 0,
+          "lato_server": 0
+        },
+        "code_prima": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 100000 delay 25ms loss 0.1% rate 10Gbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 100000 delay 25ms loss 0.1% rate 10Gbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "code_dopo": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 100000 delay 25ms loss 0.1% rate 10Gbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 100000 delay 25ms loss 0.1% rate 10Gbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "problemi": [],
+        "file_mancanti": []
+      },
+      "avvisi_analisi": []
+    },
+    {
+      "prova": "srt_p09-r25p01_02",
+      "scenario": "srt_p09-r25p01",
+      "catture": "..\\temp\\report_20261111\\catture_valide\\srt_p09-r25p01_02_gateway_20261111_164741",
+      "paziente": "..\\temp\\pcpaziente_20261111_misure\\estratto\\srt_p09-r25p01_02_paziente_20261111_164745",
+      "risultati": "..\\temp\\report_20261111\\report\\giornata_20261111_182953\\srt_p09-r25p01_02_gateway_20261111_183132",
+      "esclusione": "cattura incompleta: 0 FRAME abbinati su 2701 inviati dal PC (cattura partita tardi o fermata presto?)",
+      "contorno": {
+        "motivo_fine_pc": "durata",
+        "frame_inviati": 2701,
+        "fps_invio": 30.01,
+        "ricevute_mano": 2701,
+        "ricevute_giudizio": 2642,
+        "persi_kernel": {
+          "lato_paziente": 0,
+          "lato_server": 0
+        },
+        "code_prima": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 100000 delay 25ms loss 0.1% rate 10Gbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 100000 delay 25ms loss 0.1% rate 10Gbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "code_dopo": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 100000 delay 25ms loss 0.1% rate 10Gbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 100000 delay 25ms loss 0.1% rate 10Gbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "problemi": [],
+        "file_mancanti": []
+      },
+      "avvisi_analisi": []
+    },
+    {
+      "prova": "vid-onnx_p10-r25p05_01",
+      "scenario": "vid-onnx_p10-r25p05",
+      "catture": "..\\temp\\report_20261111\\catture_valide\\vid-onnx_p10-r25p05_01_gateway_20261111_164946",
+      "paziente": "..\\temp\\pcpaziente_20261111_misure\\estratto\\vid-onnx_p10-r25p05_01_paziente_20261111_164950",
+      "risultati": "..\\temp\\report_20261111\\report\\giornata_20261111_182953\\vid-onnx_p10-r25p05_01_gateway_20261111_183134",
+      "esclusione": "",
+      "contorno": {
+        "motivo_fine_pc": "durata",
+        "frame_inviati": 1367,
+        "fps_invio": 15.22,
+        "ricevute_mano": 1367,
+        "ricevute_giudizio": 1308,
+        "persi_kernel": {
+          "lato_paziente": 0,
+          "lato_server": 0
+        },
+        "code_prima": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 100000 delay 25ms loss 0.5% rate 10Gbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 100000 delay 25ms loss 0.5% rate 10Gbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "code_dopo": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 100000 delay 25ms loss 0.5% rate 10Gbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 100000 delay 25ms loss 0.5% rate 10Gbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "problemi": [],
+        "file_mancanti": []
+      },
+      "avvisi_analisi": []
+    },
+    {
+      "prova": "srt_p10-r25p05_01",
+      "scenario": "srt_p10-r25p05",
+      "catture": "..\\temp\\report_20261111\\catture_valide\\srt_p10-r25p05_01_gateway_20261111_165149",
+      "paziente": "..\\temp\\pcpaziente_20261111_misure\\estratto\\srt_p10-r25p05_01_paziente_20261111_165153",
+      "risultati": "..\\temp\\report_20261111\\report\\giornata_20261111_182953\\srt_p10-r25p05_01_gateway_20261111_183136",
+      "esclusione": "cattura incompleta: 0 FRAME abbinati su 2700 inviati dal PC (cattura partita tardi o fermata presto?)",
+      "contorno": {
+        "motivo_fine_pc": "durata",
+        "frame_inviati": 2700,
+        "fps_invio": 30.0,
+        "ricevute_mano": 2700,
+        "ricevute_giudizio": 2641,
+        "persi_kernel": {
+          "lato_paziente": 0,
+          "lato_server": 0
+        },
+        "code_prima": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 100000 delay 25ms loss 0.5% rate 10Gbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 100000 delay 25ms loss 0.5% rate 10Gbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "code_dopo": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 100000 delay 25ms loss 0.5% rate 10Gbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 100000 delay 25ms loss 0.5% rate 10Gbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "problemi": [],
+        "file_mancanti": []
+      },
+      "avvisi_analisi": []
+    },
+    {
+      "prova": "vid-onnx_p10-r25p05_02",
+      "scenario": "vid-onnx_p10-r25p05",
+      "catture": "..\\temp\\report_20261111\\catture_valide\\vid-onnx_p10-r25p05_02_gateway_20261111_165351",
+      "paziente": "..\\temp\\pcpaziente_20261111_misure\\estratto\\vid-onnx_p10-r25p05_02_paziente_20261111_165355",
+      "risultati": "..\\temp\\report_20261111\\report\\giornata_20261111_182953\\vid-onnx_p10-r25p05_02_gateway_20261111_183138",
+      "esclusione": "",
+      "contorno": {
+        "motivo_fine_pc": "durata",
+        "frame_inviati": 1414,
+        "fps_invio": 15.77,
+        "ricevute_mano": 1414,
+        "ricevute_giudizio": 1355,
+        "persi_kernel": {
+          "lato_paziente": 0,
+          "lato_server": 0
+        },
+        "code_prima": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 100000 delay 25ms loss 0.5% rate 10Gbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 100000 delay 25ms loss 0.5% rate 10Gbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "code_dopo": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 100000 delay 25ms loss 0.5% rate 10Gbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 100000 delay 25ms loss 0.5% rate 10Gbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "problemi": [],
+        "file_mancanti": []
+      },
+      "avvisi_analisi": []
+    },
+    {
+      "prova": "srt_p10-r25p05_02",
+      "scenario": "srt_p10-r25p05",
+      "catture": "..\\temp\\report_20261111\\catture_valide\\srt_p10-r25p05_02_gateway_20261111_165554",
+      "paziente": "..\\temp\\pcpaziente_20261111_misure\\estratto\\srt_p10-r25p05_02_paziente_20261111_165558",
+      "risultati": "..\\temp\\report_20261111\\report\\giornata_20261111_182953\\srt_p10-r25p05_02_gateway_20261111_183140",
+      "esclusione": "cattura incompleta: 0 FRAME abbinati su 2702 inviati dal PC (cattura partita tardi o fermata presto?)",
+      "contorno": {
+        "motivo_fine_pc": "durata",
+        "frame_inviati": 2702,
+        "fps_invio": 30.01,
+        "ricevute_mano": 2702,
+        "ricevute_giudizio": 2643,
+        "persi_kernel": {
+          "lato_paziente": 0,
+          "lato_server": 0
+        },
+        "code_prima": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 100000 delay 25ms loss 0.5% rate 10Gbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 100000 delay 25ms loss 0.5% rate 10Gbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "code_dopo": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 100000 delay 25ms loss 0.5% rate 10Gbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 100000 delay 25ms loss 0.5% rate 10Gbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "problemi": [],
+        "file_mancanti": []
+      },
+      "avvisi_analisi": []
+    },
+    {
+      "prova": "vid-onnx_p11-r25p1_01",
+      "scenario": "vid-onnx_p11-r25p1",
+      "catture": "..\\temp\\report_20261111\\catture_valide\\vid-onnx_p11-r25p1_01_gateway_20261111_165759",
+      "paziente": "..\\temp\\pcpaziente_20261111_misure\\estratto\\vid-onnx_p11-r25p1_01_paziente_20261111_165802",
+      "risultati": "..\\temp\\report_20261111\\report\\giornata_20261111_182953\\vid-onnx_p11-r25p1_01_gateway_20261111_183141",
+      "esclusione": "",
+      "contorno": {
+        "motivo_fine_pc": "durata",
+        "frame_inviati": 1066,
+        "fps_invio": 11.87,
+        "ricevute_mano": 1066,
+        "ricevute_giudizio": 1007,
+        "persi_kernel": {
+          "lato_paziente": 0,
+          "lato_server": 0
+        },
+        "code_prima": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 100000 delay 25ms loss 1% rate 10Gbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 100000 delay 25ms loss 1% rate 10Gbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "code_dopo": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 100000 delay 25ms loss 1% rate 10Gbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 100000 delay 25ms loss 1% rate 10Gbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "problemi": [],
+        "file_mancanti": []
+      },
+      "avvisi_analisi": []
+    },
+    {
+      "prova": "srt_p11-r25p1_01",
+      "scenario": "srt_p11-r25p1",
+      "catture": "..\\temp\\report_20261111\\catture_valide\\srt_p11-r25p1_01_gateway_20261111_170002",
+      "paziente": "..\\temp\\pcpaziente_20261111_misure\\estratto\\srt_p11-r25p1_01_paziente_20261111_170006",
+      "risultati": "..\\temp\\report_20261111\\report\\giornata_20261111_182953\\srt_p11-r25p1_01_gateway_20261111_183143",
+      "esclusione": "cattura incompleta: 0 FRAME abbinati su 2700 inviati dal PC (cattura partita tardi o fermata presto?)",
+      "contorno": {
+        "motivo_fine_pc": "durata",
+        "frame_inviati": 2700,
+        "fps_invio": 30.0,
+        "ricevute_mano": 2700,
+        "ricevute_giudizio": 2641,
+        "persi_kernel": {
+          "lato_paziente": 0,
+          "lato_server": 0
+        },
+        "code_prima": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 100000 delay 25ms loss 1% rate 10Gbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 100000 delay 25ms loss 1% rate 10Gbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "code_dopo": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 100000 delay 25ms loss 1% rate 10Gbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 100000 delay 25ms loss 1% rate 10Gbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "problemi": [],
+        "file_mancanti": []
+      },
+      "avvisi_analisi": []
+    },
+    {
+      "prova": "vid-onnx_p11-r25p1_02",
+      "scenario": "vid-onnx_p11-r25p1",
+      "catture": "..\\temp\\report_20261111\\catture_valide\\vid-onnx_p11-r25p1_02_gateway_20261111_170203",
+      "paziente": "..\\temp\\pcpaziente_20261111_misure\\estratto\\vid-onnx_p11-r25p1_02_paziente_20261111_170207",
+      "risultati": "..\\temp\\report_20261111\\report\\giornata_20261111_182953\\vid-onnx_p11-r25p1_02_gateway_20261111_183144",
+      "esclusione": "",
+      "contorno": {
+        "motivo_fine_pc": "durata",
+        "frame_inviati": 1094,
+        "fps_invio": 12.18,
+        "ricevute_mano": 1094,
+        "ricevute_giudizio": 1035,
+        "persi_kernel": {
+          "lato_paziente": 0,
+          "lato_server": 0
+        },
+        "code_prima": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 100000 delay 25ms loss 1% rate 10Gbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 100000 delay 25ms loss 1% rate 10Gbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "code_dopo": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 100000 delay 25ms loss 1% rate 10Gbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 100000 delay 25ms loss 1% rate 10Gbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "problemi": [],
+        "file_mancanti": []
+      },
+      "avvisi_analisi": []
+    },
+    {
+      "prova": "srt_p11-r25p1_02",
+      "scenario": "srt_p11-r25p1",
+      "catture": "..\\temp\\report_20261111\\catture_valide\\srt_p11-r25p1_02_gateway_20261111_170406",
+      "paziente": "..\\temp\\pcpaziente_20261111_misure\\estratto\\srt_p11-r25p1_02_paziente_20261111_170411",
+      "risultati": "..\\temp\\report_20261111\\report\\giornata_20261111_182953\\srt_p11-r25p1_02_gateway_20261111_183146",
+      "esclusione": "cattura incompleta: 0 FRAME abbinati su 2701 inviati dal PC (cattura partita tardi o fermata presto?)",
+      "contorno": {
+        "motivo_fine_pc": "durata",
+        "frame_inviati": 2701,
+        "fps_invio": 30.0,
+        "ricevute_mano": 2701,
+        "ricevute_giudizio": 2642,
+        "persi_kernel": {
+          "lato_paziente": 0,
+          "lato_server": 0
+        },
+        "code_prima": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 100000 delay 25ms loss 1% rate 10Gbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 100000 delay 25ms loss 1% rate 10Gbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "code_dopo": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 100000 delay 25ms loss 1% rate 10Gbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 100000 delay 25ms loss 1% rate 10Gbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "problemi": [],
+        "file_mancanti": []
+      },
+      "avvisi_analisi": []
+    },
+    {
+      "prova": "vid-onnx_p12-r25p2_01",
+      "scenario": "vid-onnx_p12-r25p2",
+      "catture": "..\\temp\\report_20261111\\catture_valide\\vid-onnx_p12-r25p2_01_gateway_20261111_170611",
+      "paziente": "..\\temp\\pcpaziente_20261111_misure\\estratto\\vid-onnx_p12-r25p2_01_paziente_20261111_170615",
+      "risultati": "..\\temp\\report_20261111\\report\\giornata_20261111_182953\\vid-onnx_p12-r25p2_01_gateway_20261111_183147",
+      "esclusione": "",
+      "contorno": {
+        "motivo_fine_pc": "durata",
+        "frame_inviati": 844,
+        "fps_invio": 9.4,
+        "ricevute_mano": 844,
+        "ricevute_giudizio": 785,
+        "persi_kernel": {
+          "lato_paziente": 0,
+          "lato_server": 0
+        },
+        "code_prima": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 100000 delay 25ms loss 2% rate 10Gbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 100000 delay 25ms loss 2% rate 10Gbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "code_dopo": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 100000 delay 25ms loss 2% rate 10Gbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 100000 delay 25ms loss 2% rate 10Gbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "problemi": [],
+        "file_mancanti": []
+      },
+      "avvisi_analisi": []
+    },
+    {
+      "prova": "srt_p12-r25p2_01",
+      "scenario": "srt_p12-r25p2",
+      "catture": "..\\temp\\report_20261111\\catture_valide\\srt_p12-r25p2_01_gateway_20261111_170814",
+      "paziente": "..\\temp\\pcpaziente_20261111_misure\\estratto\\srt_p12-r25p2_01_paziente_20261111_170830",
+      "risultati": "..\\temp\\report_20261111\\report\\giornata_20261111_182953\\srt_p12-r25p2_01_gateway_20261111_183149",
+      "esclusione": "cattura incompleta: 0 FRAME abbinati su 2701 inviati dal PC (cattura partita tardi o fermata presto?)",
+      "contorno": {
+        "motivo_fine_pc": "durata",
+        "frame_inviati": 2701,
+        "fps_invio": 30.0,
+        "ricevute_mano": 2701,
+        "ricevute_giudizio": 2642,
+        "persi_kernel": {
+          "lato_paziente": 0,
+          "lato_server": 0
+        },
+        "code_prima": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 100000 delay 25ms loss 2% rate 10Gbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 100000 delay 25ms loss 2% rate 10Gbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "code_dopo": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 100000 delay 25ms loss 2% rate 10Gbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 100000 delay 25ms loss 2% rate 10Gbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "problemi": [],
+        "file_mancanti": []
+      },
+      "avvisi_analisi": []
+    },
+    {
+      "prova": "vid-onnx_p12-r25p2_02",
+      "scenario": "vid-onnx_p12-r25p2",
+      "catture": "..\\temp\\report_20261111\\catture_valide\\vid-onnx_p12-r25p2_02_gateway_20261111_171016",
+      "paziente": "..\\temp\\pcpaziente_20261111_misure\\estratto\\vid-onnx_p12-r25p2_02_paziente_20261111_171020",
+      "risultati": "..\\temp\\report_20261111\\report\\giornata_20261111_182953\\vid-onnx_p12-r25p2_02_gateway_20261111_183150",
+      "esclusione": "",
+      "contorno": {
+        "motivo_fine_pc": "durata",
+        "frame_inviati": 914,
+        "fps_invio": 10.17,
+        "ricevute_mano": 914,
+        "ricevute_giudizio": 855,
+        "persi_kernel": {
+          "lato_paziente": 0,
+          "lato_server": 0
+        },
+        "code_prima": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 100000 delay 25ms loss 2% rate 10Gbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 100000 delay 25ms loss 2% rate 10Gbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "code_dopo": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 100000 delay 25ms loss 2% rate 10Gbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 100000 delay 25ms loss 2% rate 10Gbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "problemi": [],
+        "file_mancanti": []
+      },
+      "avvisi_analisi": []
+    },
+    {
+      "prova": "srt_p12-r25p2_02",
+      "scenario": "srt_p12-r25p2",
+      "catture": "..\\temp\\report_20261111\\catture_valide\\srt_p12-r25p2_02_gateway_20261111_171219",
+      "paziente": "..\\temp\\pcpaziente_20261111_misure\\estratto\\srt_p12-r25p2_02_paziente_20261111_171223",
+      "risultati": "..\\temp\\report_20261111\\report\\giornata_20261111_182953\\srt_p12-r25p2_02_gateway_20261111_183151",
+      "esclusione": "cattura incompleta: 0 FRAME abbinati su 2702 inviati dal PC (cattura partita tardi o fermata presto?)",
+      "contorno": {
+        "motivo_fine_pc": "durata",
+        "frame_inviati": 2702,
+        "fps_invio": 30.01,
+        "ricevute_mano": 2702,
+        "ricevute_giudizio": 2643,
+        "persi_kernel": {
+          "lato_paziente": 0,
+          "lato_server": 0
+        },
+        "code_prima": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 100000 delay 25ms loss 2% rate 10Gbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 100000 delay 25ms loss 2% rate 10Gbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "code_dopo": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 100000 delay 25ms loss 2% rate 10Gbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 100000 delay 25ms loss 2% rate 10Gbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "problemi": [],
+        "file_mancanti": []
+      },
+      "avvisi_analisi": []
+    },
+    {
+      "prova": "vid-onnx_p13-r25ge1_01",
+      "scenario": "vid-onnx_p13-r25ge1",
+      "catture": "..\\temp\\report_20261111\\catture_valide\\vid-onnx_p13-r25ge1_01_gateway_20261111_171424",
+      "paziente": "..\\temp\\pcpaziente_20261111_misure\\estratto\\vid-onnx_p13-r25ge1_01_paziente_20261111_171427",
+      "risultati": "..\\temp\\report_20261111\\report\\giornata_20261111_182953\\vid-onnx_p13-r25ge1_01_gateway_20261111_183153",
+      "esclusione": "",
+      "contorno": {
+        "motivo_fine_pc": "durata",
+        "frame_inviati": 988,
+        "fps_invio": 11.0,
+        "ricevute_mano": 988,
+        "ricevute_giudizio": 929,
+        "persi_kernel": {
+          "lato_paziente": 0,
+          "lato_server": 0
+        },
+        "code_prima": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 100000 delay 25ms loss gemodel p 1% r 30% 1-h 70% 1-k 0.1% rate 10Gbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 100000 delay 25ms loss gemodel p 1% r 30% 1-h 70% 1-k 0.1% rate 10Gbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "code_dopo": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 100000 delay 25ms loss gemodel p 1% r 30% 1-h 70% 1-k 0.1% rate 10Gbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 100000 delay 25ms loss gemodel p 1% r 30% 1-h 70% 1-k 0.1% rate 10Gbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "problemi": [],
+        "file_mancanti": []
+      },
+      "avvisi_analisi": []
+    },
+    {
+      "prova": "srt_p13-r25ge1_01",
+      "scenario": "srt_p13-r25ge1",
+      "catture": "..\\temp\\report_20261111\\catture_valide\\srt_p13-r25ge1_01_gateway_20261111_171627",
+      "paziente": "..\\temp\\pcpaziente_20261111_misure\\estratto\\srt_p13-r25ge1_01_paziente_20261111_171631",
+      "risultati": "..\\temp\\report_20261111\\report\\giornata_20261111_182953\\srt_p13-r25ge1_01_gateway_20261111_183154",
+      "esclusione": "cattura incompleta: 0 FRAME abbinati su 2701 inviati dal PC (cattura partita tardi o fermata presto?)",
+      "contorno": {
+        "motivo_fine_pc": "durata",
+        "frame_inviati": 2701,
+        "fps_invio": 30.01,
+        "ricevute_mano": 2701,
+        "ricevute_giudizio": 2642,
+        "persi_kernel": {
+          "lato_paziente": 0,
+          "lato_server": 0
+        },
+        "code_prima": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 100000 delay 25ms loss gemodel p 1% r 30% 1-h 70% 1-k 0.1% rate 10Gbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 100000 delay 25ms loss gemodel p 1% r 30% 1-h 70% 1-k 0.1% rate 10Gbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "code_dopo": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 100000 delay 25ms loss gemodel p 1% r 30% 1-h 70% 1-k 0.1% rate 10Gbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 100000 delay 25ms loss gemodel p 1% r 30% 1-h 70% 1-k 0.1% rate 10Gbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "problemi": [],
+        "file_mancanti": []
+      },
+      "avvisi_analisi": []
+    },
+    {
+      "prova": "vid-onnx_p13-r25ge1_02",
+      "scenario": "vid-onnx_p13-r25ge1",
+      "catture": "..\\temp\\report_20261111\\catture_valide\\vid-onnx_p13-r25ge1_02_gateway_20261111_171828",
+      "paziente": "..\\temp\\pcpaziente_20261111_misure\\estratto\\vid-onnx_p13-r25ge1_02_paziente_20261111_171832",
+      "risultati": "..\\temp\\report_20261111\\report\\giornata_20261111_182953\\vid-onnx_p13-r25ge1_02_gateway_20261111_183156",
+      "esclusione": "",
+      "contorno": {
+        "motivo_fine_pc": "durata",
+        "frame_inviati": 1038,
+        "fps_invio": 11.57,
+        "ricevute_mano": 1038,
+        "ricevute_giudizio": 979,
+        "persi_kernel": {
+          "lato_paziente": 0,
+          "lato_server": 0
+        },
+        "code_prima": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 100000 delay 25ms loss gemodel p 1% r 30% 1-h 70% 1-k 0.1% rate 10Gbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 100000 delay 25ms loss gemodel p 1% r 30% 1-h 70% 1-k 0.1% rate 10Gbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "code_dopo": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 100000 delay 25ms loss gemodel p 1% r 30% 1-h 70% 1-k 0.1% rate 10Gbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 100000 delay 25ms loss gemodel p 1% r 30% 1-h 70% 1-k 0.1% rate 10Gbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "problemi": [],
+        "file_mancanti": []
+      },
+      "avvisi_analisi": []
+    },
+    {
+      "prova": "srt_p13-r25ge1_02",
+      "scenario": "srt_p13-r25ge1",
+      "catture": "..\\temp\\report_20261111\\catture_valide\\srt_p13-r25ge1_02_gateway_20261111_172031",
+      "paziente": "..\\temp\\pcpaziente_20261111_misure\\estratto\\srt_p13-r25ge1_02_paziente_20261111_172036",
+      "risultati": "..\\temp\\report_20261111\\report\\giornata_20261111_182953\\srt_p13-r25ge1_02_gateway_20261111_183157",
+      "esclusione": "cattura incompleta: 0 FRAME abbinati su 2701 inviati dal PC (cattura partita tardi o fermata presto?)",
+      "contorno": {
+        "motivo_fine_pc": "durata",
+        "frame_inviati": 2701,
+        "fps_invio": 30.01,
+        "ricevute_mano": 2701,
+        "ricevute_giudizio": 2642,
+        "persi_kernel": {
+          "lato_paziente": 0,
+          "lato_server": 0
+        },
+        "code_prima": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 100000 delay 25ms loss gemodel p 1% r 30% 1-h 70% 1-k 0.1% rate 10Gbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 100000 delay 25ms loss gemodel p 1% r 30% 1-h 70% 1-k 0.1% rate 10Gbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "code_dopo": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 100000 delay 25ms loss gemodel p 1% r 30% 1-h 70% 1-k 0.1% rate 10Gbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 100000 delay 25ms loss gemodel p 1% r 30% 1-h 70% 1-k 0.1% rate 10Gbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "problemi": [],
+        "file_mancanti": []
+      },
+      "avvisi_analisi": []
+    },
+    {
+      "prova": "vid-onnx_p14-r25ge2_01",
+      "scenario": "vid-onnx_p14-r25ge2",
+      "catture": "..\\temp\\report_20261111\\catture_valide\\vid-onnx_p14-r25ge2_01_gateway_20261111_172236",
+      "paziente": "..\\temp\\pcpaziente_20261111_misure\\estratto\\vid-onnx_p14-r25ge2_01_paziente_20261111_172241",
+      "risultati": "..\\temp\\report_20261111\\report\\giornata_20261111_182953\\vid-onnx_p14-r25ge2_01_gateway_20261111_183158",
+      "esclusione": "prova finita prima del tempo (motivo: server)",
+      "contorno": {
+        "motivo_fine_pc": "server",
+        "frame_inviati": 153,
+        "fps_invio": 4.67,
+        "ricevute_mano": 148,
+        "ricevute_giudizio": 89,
+        "persi_kernel": {
+          "lato_paziente": 0,
+          "lato_server": 0
+        },
+        "code_prima": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 100000 delay 25ms loss gemodel p 2% r 20% 1-h 70% 1-k 0.1% rate 10Gbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 100000 delay 25ms loss gemodel p 2% r 20% 1-h 70% 1-k 0.1% rate 10Gbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "code_dopo": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 100000 delay 25ms loss gemodel p 2% r 20% 1-h 70% 1-k 0.1% rate 10Gbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 100000 delay 25ms loss gemodel p 2% r 20% 1-h 70% 1-k 0.1% rate 10Gbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "problemi": [],
+        "file_mancanti": []
+      },
+      "avvisi_analisi": []
+    },
+    {
+      "prova": "srt_p14-r25ge2_01",
+      "scenario": "srt_p14-r25ge2",
+      "catture": "..\\temp\\report_20261111\\catture_valide\\srt_p14-r25ge2_01_gateway_20261111_172851",
+      "paziente": "..\\temp\\pcpaziente_20261111_misure\\estratto\\srt_p14-r25ge2_01_paziente_20261111_172855",
+      "risultati": "..\\temp\\report_20261111\\report\\giornata_20261111_182953\\srt_p14-r25ge2_01_gateway_20261111_183159",
+      "esclusione": "cattura incompleta: 0 FRAME abbinati su 2701 inviati dal PC (cattura partita tardi o fermata presto?)",
+      "contorno": {
+        "motivo_fine_pc": "durata",
+        "frame_inviati": 2701,
+        "fps_invio": 30.0,
+        "ricevute_mano": 2701,
+        "ricevute_giudizio": 2642,
+        "persi_kernel": {
+          "lato_paziente": 0,
+          "lato_server": 0
+        },
+        "code_prima": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 100000 delay 25ms loss gemodel p 2% r 20% 1-h 70% 1-k 0.1% rate 10Gbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 100000 delay 25ms loss gemodel p 2% r 20% 1-h 70% 1-k 0.1% rate 10Gbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "code_dopo": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 100000 delay 25ms loss gemodel p 2% r 20% 1-h 70% 1-k 0.1% rate 10Gbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 100000 delay 25ms loss gemodel p 2% r 20% 1-h 70% 1-k 0.1% rate 10Gbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "problemi": [],
+        "file_mancanti": []
+      },
+      "avvisi_analisi": []
+    },
+    {
+      "prova": "vid-onnx_p14-r25ge2_02",
+      "scenario": "vid-onnx_p14-r25ge2",
+      "catture": "..\\temp\\report_20261111\\catture_valide\\vid-onnx_p14-r25ge2_02_gateway_20261111_173053",
+      "paziente": "..\\temp\\pcpaziente_20261111_misure\\estratto\\vid-onnx_p14-r25ge2_02_paziente_20261111_173057",
+      "risultati": "..\\temp\\report_20261111\\report\\giornata_20261111_182953\\vid-onnx_p14-r25ge2_02_gateway_20261111_183159",
+      "esclusione": "prova finita prima del tempo (motivo: server)",
+      "contorno": {
+        "motivo_fine_pc": "server",
+        "frame_inviati": 61,
+        "fps_invio": 9.45,
+        "ricevute_mano": 57,
+        "ricevute_giudizio": 0,
+        "persi_kernel": {
+          "lato_paziente": 0,
+          "lato_server": 0
+        },
+        "code_prima": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 100000 delay 25ms loss gemodel p 2% r 20% 1-h 70% 1-k 0.1% rate 10Gbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 100000 delay 25ms loss gemodel p 2% r 20% 1-h 70% 1-k 0.1% rate 10Gbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "code_dopo": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 100000 delay 25ms loss gemodel p 2% r 20% 1-h 70% 1-k 0.1% rate 10Gbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 100000 delay 25ms loss gemodel p 2% r 20% 1-h 70% 1-k 0.1% rate 10Gbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "problemi": [],
+        "file_mancanti": []
+      },
+      "avvisi_analisi": []
+    },
+    {
+      "prova": "srt_p14-r25ge2_02",
+      "scenario": "srt_p14-r25ge2",
+      "catture": "..\\temp\\report_20261111\\catture_valide\\srt_p14-r25ge2_02_gateway_20261111_173556",
+      "paziente": "..\\temp\\pcpaziente_20261111_misure\\estratto\\srt_p14-r25ge2_02_paziente_20261111_173600",
+      "risultati": "..\\temp\\report_20261111\\report\\giornata_20261111_182953\\srt_p14-r25ge2_02_gateway_20261111_183201",
+      "esclusione": "cattura incompleta: 0 FRAME abbinati su 2701 inviati dal PC (cattura partita tardi o fermata presto?)",
+      "contorno": {
+        "motivo_fine_pc": "durata",
+        "frame_inviati": 2701,
+        "fps_invio": 30.01,
+        "ricevute_mano": 2701,
+        "ricevute_giudizio": 2642,
+        "persi_kernel": {
+          "lato_paziente": 0,
+          "lato_server": 0
+        },
+        "code_prima": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 100000 delay 25ms loss gemodel p 2% r 20% 1-h 70% 1-k 0.1% rate 10Gbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 100000 delay 25ms loss gemodel p 2% r 20% 1-h 70% 1-k 0.1% rate 10Gbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "code_dopo": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 100000 delay 25ms loss gemodel p 2% r 20% 1-h 70% 1-k 0.1% rate 10Gbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 100000 delay 25ms loss gemodel p 2% r 20% 1-h 70% 1-k 0.1% rate 10Gbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "problemi": [],
+        "file_mancanti": []
+      },
+      "avvisi_analisi": []
+    },
+    {
+      "prova": "vid-onnx_p15-r25b20_01",
+      "scenario": "vid-onnx_p15-r25b20",
+      "catture": "..\\temp\\report_20261111\\catture_valide\\vid-onnx_p15-r25b20_01_gateway_20261111_173802",
+      "paziente": "..\\temp\\pcpaziente_20261111_misure\\estratto\\vid-onnx_p15-r25b20_01_paziente_20261111_173806",
+      "risultati": "..\\temp\\report_20261111\\report\\giornata_20261111_182953\\vid-onnx_p15-r25b20_01_gateway_20261111_183205",
+      "esclusione": "",
+      "contorno": {
+        "motivo_fine_pc": "durata",
+        "frame_inviati": 2693,
+        "fps_invio": 30.01,
+        "ricevute_mano": 2693,
+        "ricevute_giudizio": 2634,
+        "persi_kernel": {
+          "lato_paziente": 0,
+          "lato_server": 0
+        },
+        "code_prima": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 283 delay 25ms rate 20Mbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 283 delay 25ms rate 20Mbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "code_dopo": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 283 delay 25ms rate 20Mbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 283 delay 25ms rate 20Mbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "problemi": [],
+        "file_mancanti": []
+      },
+      "avvisi_analisi": []
+    },
+    {
+      "prova": "srt_p15-r25b20_01",
+      "scenario": "srt_p15-r25b20",
+      "catture": "..\\temp\\report_20261111\\catture_valide\\srt_p15-r25b20_01_gateway_20261111_174005",
+      "paziente": "..\\temp\\pcpaziente_20261111_misure\\estratto\\srt_p15-r25b20_01_paziente_20261111_174009",
+      "risultati": "..\\temp\\report_20261111\\report\\giornata_20261111_182953\\srt_p15-r25b20_01_gateway_20261111_183207",
+      "esclusione": "cattura incompleta: 0 FRAME abbinati su 2700 inviati dal PC (cattura partita tardi o fermata presto?)",
+      "contorno": {
+        "motivo_fine_pc": "durata",
+        "frame_inviati": 2700,
+        "fps_invio": 30.0,
+        "ricevute_mano": 2700,
+        "ricevute_giudizio": 2641,
+        "persi_kernel": {
+          "lato_paziente": 0,
+          "lato_server": 0
+        },
+        "code_prima": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 283 delay 25ms rate 20Mbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 283 delay 25ms rate 20Mbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "code_dopo": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 283 delay 25ms rate 20Mbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 283 delay 25ms rate 20Mbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "problemi": [],
+        "file_mancanti": []
+      },
+      "avvisi_analisi": []
+    },
+    {
+      "prova": "vid-onnx_p15-r25b20_02",
+      "scenario": "vid-onnx_p15-r25b20",
+      "catture": "..\\temp\\report_20261111\\catture_valide\\vid-onnx_p15-r25b20_02_gateway_20261111_174207",
+      "paziente": "..\\temp\\pcpaziente_20261111_misure\\estratto\\vid-onnx_p15-r25b20_02_paziente_20261111_174210",
+      "risultati": "..\\temp\\report_20261111\\report\\giornata_20261111_182953\\vid-onnx_p15-r25b20_02_gateway_20261111_183212",
+      "esclusione": "",
+      "contorno": {
+        "motivo_fine_pc": "durata",
+        "frame_inviati": 2694,
+        "fps_invio": 30.01,
+        "ricevute_mano": 2694,
+        "ricevute_giudizio": 2635,
+        "persi_kernel": {
+          "lato_paziente": 0,
+          "lato_server": 0
+        },
+        "code_prima": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 283 delay 25ms rate 20Mbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 283 delay 25ms rate 20Mbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "code_dopo": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 283 delay 25ms rate 20Mbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 283 delay 25ms rate 20Mbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "problemi": [],
+        "file_mancanti": []
+      },
+      "avvisi_analisi": []
+    },
+    {
+      "prova": "srt_p15-r25b20_02",
+      "scenario": "srt_p15-r25b20",
+      "catture": "..\\temp\\report_20261111\\catture_valide\\srt_p15-r25b20_02_gateway_20261111_174410",
+      "paziente": "..\\temp\\pcpaziente_20261111_misure\\estratto\\srt_p15-r25b20_02_paziente_20261111_174414",
+      "risultati": "..\\temp\\report_20261111\\report\\giornata_20261111_182953\\srt_p15-r25b20_02_gateway_20261111_183213",
+      "esclusione": "cattura incompleta: 0 FRAME abbinati su 2700 inviati dal PC (cattura partita tardi o fermata presto?)",
+      "contorno": {
+        "motivo_fine_pc": "durata",
+        "frame_inviati": 2700,
+        "fps_invio": 30.0,
+        "ricevute_mano": 2700,
+        "ricevute_giudizio": 2641,
+        "persi_kernel": {
+          "lato_paziente": 0,
+          "lato_server": 0
+        },
+        "code_prima": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 283 delay 25ms rate 20Mbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 283 delay 25ms rate 20Mbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "code_dopo": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 283 delay 25ms rate 20Mbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 283 delay 25ms rate 20Mbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "problemi": [],
+        "file_mancanti": []
+      },
+      "avvisi_analisi": []
+    },
+    {
+      "prova": "vid-onnx_p16-r25b10_01",
+      "scenario": "vid-onnx_p16-r25b10",
+      "catture": "..\\temp\\report_20261111\\catture_valide\\vid-onnx_p16-r25b10_01_gateway_20261111_174615",
+      "paziente": "..\\temp\\pcpaziente_20261111_misure\\estratto\\vid-onnx_p16-r25b10_01_paziente_20261111_174619",
+      "risultati": "..\\temp\\report_20261111\\report\\giornata_20261111_182953\\vid-onnx_p16-r25b10_01_gateway_20261111_183218",
+      "esclusione": "",
+      "contorno": {
+        "motivo_fine_pc": "durata",
+        "frame_inviati": 2695,
+        "fps_invio": 30.01,
+        "ricevute_mano": 2695,
+        "ricevute_giudizio": 2636,
+        "persi_kernel": {
+          "lato_paziente": 0,
+          "lato_server": 0
+        },
+        "code_prima": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 142 delay 25ms rate 10Mbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 142 delay 25ms rate 10Mbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "code_dopo": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 142 delay 25ms rate 10Mbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 142 delay 25ms rate 10Mbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "problemi": [],
+        "file_mancanti": []
+      },
+      "avvisi_analisi": []
+    },
+    {
+      "prova": "srt_p16-r25b10_01",
+      "scenario": "srt_p16-r25b10",
+      "catture": "..\\temp\\report_20261111\\catture_valide\\srt_p16-r25b10_01_gateway_20261111_174817",
+      "paziente": "..\\temp\\pcpaziente_20261111_misure\\estratto\\srt_p16-r25b10_01_paziente_20261111_174822",
+      "risultati": "..\\temp\\report_20261111\\report\\giornata_20261111_182953\\srt_p16-r25b10_01_gateway_20261111_183220",
+      "esclusione": "cattura incompleta: 0 FRAME abbinati su 2700 inviati dal PC (cattura partita tardi o fermata presto?)",
+      "contorno": {
+        "motivo_fine_pc": "durata",
+        "frame_inviati": 2700,
+        "fps_invio": 30.01,
+        "ricevute_mano": 2700,
+        "ricevute_giudizio": 2641,
+        "persi_kernel": {
+          "lato_paziente": 0,
+          "lato_server": 0
+        },
+        "code_prima": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 142 delay 25ms rate 10Mbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 142 delay 25ms rate 10Mbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "code_dopo": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 142 delay 25ms rate 10Mbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 142 delay 25ms rate 10Mbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "problemi": [],
+        "file_mancanti": []
+      },
+      "avvisi_analisi": []
+    },
+    {
+      "prova": "vid-onnx_p16-r25b10_02",
+      "scenario": "vid-onnx_p16-r25b10",
+      "catture": "..\\temp\\report_20261111\\catture_valide\\vid-onnx_p16-r25b10_02_gateway_20261111_175019",
+      "paziente": "..\\temp\\pcpaziente_20261111_misure\\estratto\\vid-onnx_p16-r25b10_02_paziente_20261111_175023",
+      "risultati": "..\\temp\\report_20261111\\report\\giornata_20261111_182953\\vid-onnx_p16-r25b10_02_gateway_20261111_183224",
+      "esclusione": "",
+      "contorno": {
+        "motivo_fine_pc": "durata",
+        "frame_inviati": 2694,
+        "fps_invio": 30.01,
+        "ricevute_mano": 2694,
+        "ricevute_giudizio": 2635,
+        "persi_kernel": {
+          "lato_paziente": 0,
+          "lato_server": 0
+        },
+        "code_prima": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 142 delay 25ms rate 10Mbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 142 delay 25ms rate 10Mbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "code_dopo": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 142 delay 25ms rate 10Mbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 142 delay 25ms rate 10Mbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "problemi": [],
+        "file_mancanti": []
+      },
+      "avvisi_analisi": []
+    },
+    {
+      "prova": "srt_p16-r25b10_02",
+      "scenario": "srt_p16-r25b10",
+      "catture": "..\\temp\\report_20261111\\catture_valide\\srt_p16-r25b10_02_gateway_20261111_175222",
+      "paziente": "..\\temp\\pcpaziente_20261111_misure\\estratto\\srt_p16-r25b10_02_paziente_20261111_175227",
+      "risultati": "..\\temp\\report_20261111\\report\\giornata_20261111_182953\\srt_p16-r25b10_02_gateway_20261111_183226",
+      "esclusione": "cattura incompleta: 0 FRAME abbinati su 2699 inviati dal PC (cattura partita tardi o fermata presto?)",
+      "contorno": {
+        "motivo_fine_pc": "durata",
+        "frame_inviati": 2699,
+        "fps_invio": 30.0,
+        "ricevute_mano": 2699,
+        "ricevute_giudizio": 2640,
+        "persi_kernel": {
+          "lato_paziente": 0,
+          "lato_server": 0
+        },
+        "code_prima": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 142 delay 25ms rate 10Mbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 142 delay 25ms rate 10Mbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "code_dopo": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 142 delay 25ms rate 10Mbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 142 delay 25ms rate 10Mbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "problemi": [],
+        "file_mancanti": []
+      },
+      "avvisi_analisi": []
+    },
+    {
+      "prova": "vid-onnx_p17-r25b8_01",
+      "scenario": "vid-onnx_p17-r25b8",
+      "catture": "..\\temp\\report_20261111\\catture_valide\\vid-onnx_p17-r25b8_01_gateway_20261111_175427",
+      "paziente": "..\\temp\\pcpaziente_20261111_misure\\estratto\\vid-onnx_p17-r25b8_01_paziente_20261111_175431",
+      "risultati": "..\\temp\\report_20261111\\report\\giornata_20261111_182953\\vid-onnx_p17-r25b8_01_gateway_20261111_183231",
+      "esclusione": "",
+      "contorno": {
+        "motivo_fine_pc": "durata",
+        "frame_inviati": 2665,
+        "fps_invio": 29.67,
+        "ricevute_mano": 2665,
+        "ricevute_giudizio": 2606,
+        "persi_kernel": {
+          "lato_paziente": 0,
+          "lato_server": 0
+        },
+        "code_prima": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 113 delay 25ms rate 8Mbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 113 delay 25ms rate 8Mbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "code_dopo": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 113 delay 25ms rate 8Mbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 113 delay 25ms rate 8Mbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "problemi": [],
+        "file_mancanti": []
+      },
+      "avvisi_analisi": []
+    },
+    {
+      "prova": "srt_p17-r25b8_01",
+      "scenario": "srt_p17-r25b8",
+      "catture": "..\\temp\\report_20261111\\catture_valide\\srt_p17-r25b8_01_gateway_20261111_175630",
+      "paziente": "..\\temp\\pcpaziente_20261111_misure\\estratto\\srt_p17-r25b8_01_paziente_20261111_175635",
+      "risultati": "..\\temp\\report_20261111\\report\\giornata_20261111_182953\\srt_p17-r25b8_01_gateway_20261111_183239",
+      "esclusione": "cattura incompleta: 0 FRAME abbinati su 2592 inviati dal PC (cattura partita tardi o fermata presto?)",
+      "contorno": {
+        "motivo_fine_pc": "durata",
+        "frame_inviati": 2592,
+        "fps_invio": 28.8,
+        "ricevute_mano": 2584,
+        "ricevute_giudizio": 2525,
+        "persi_kernel": {
+          "lato_paziente": 0,
+          "lato_server": 0
+        },
+        "code_prima": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 113 delay 25ms rate 8Mbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 113 delay 25ms rate 8Mbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "code_dopo": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 113 delay 25ms rate 8Mbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 113 delay 25ms rate 8Mbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "problemi": [],
+        "file_mancanti": []
+      },
+      "avvisi_analisi": []
+    },
+    {
+      "prova": "vid-onnx_p17-r25b8_02",
+      "scenario": "vid-onnx_p17-r25b8",
+      "catture": "..\\temp\\report_20261111\\catture_valide\\vid-onnx_p17-r25b8_02_gateway_20261111_175901",
+      "paziente": "..\\temp\\pcpaziente_20261111_misure\\estratto\\vid-onnx_p17-r25b8_02_paziente_20261111_175906",
+      "risultati": "..\\temp\\report_20261111\\report\\giornata_20261111_182953\\vid-onnx_p17-r25b8_02_gateway_20261111_183244",
+      "esclusione": "",
+      "contorno": {
+        "motivo_fine_pc": "durata",
+        "frame_inviati": 2674,
+        "fps_invio": 29.79,
+        "ricevute_mano": 2674,
+        "ricevute_giudizio": 2615,
+        "persi_kernel": {
+          "lato_paziente": 0,
+          "lato_server": 0
+        },
+        "code_prima": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 113 delay 25ms rate 8Mbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 113 delay 25ms rate 8Mbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "code_dopo": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 113 delay 25ms rate 8Mbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 113 delay 25ms rate 8Mbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "problemi": [],
+        "file_mancanti": []
+      },
+      "avvisi_analisi": []
+    },
+    {
+      "prova": "srt_p17-r25b8_02",
+      "scenario": "srt_p17-r25b8",
+      "catture": "..\\temp\\report_20261111\\catture_valide\\srt_p17-r25b8_02_gateway_20261111_180104",
+      "paziente": "..\\temp\\pcpaziente_20261111_misure\\estratto\\srt_p17-r25b8_02_paziente_20261111_180109",
+      "risultati": "..\\temp\\report_20261111\\report\\giornata_20261111_182953\\srt_p17-r25b8_02_gateway_20261111_183252",
+      "esclusione": "cattura incompleta: 0 FRAME abbinati su 2593 inviati dal PC (cattura partita tardi o fermata presto?)",
+      "contorno": {
+        "motivo_fine_pc": "durata",
+        "frame_inviati": 2593,
+        "fps_invio": 28.8,
+        "ricevute_mano": 2592,
+        "ricevute_giudizio": 2533,
+        "persi_kernel": {
+          "lato_paziente": 0,
+          "lato_server": 0
+        },
+        "code_prima": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 113 delay 25ms rate 8Mbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 113 delay 25ms rate 8Mbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "code_dopo": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc prio 1: dev ens1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev ens1 parent 1:3 limit 113 delay 25ms rate 8Mbit",
+          "qdisc prio 1: dev eno1 root bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+          "qdisc netem 30: dev eno1 parent 1:3 limit 113 delay 25ms rate 8Mbit",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "problemi": [],
+        "file_mancanti": []
+      },
+      "avvisi_analisi": []
+    },
+    {
+      "prova": "vid-onnx_normale_02",
+      "scenario": "vid-onnx_normale",
+      "catture": "..\\temp\\report_20261111\\catture_valide\\vid-onnx_normale_02_gateway_20261111_180313",
+      "paziente": "..\\temp\\pcpaziente_20261111_misure\\estratto\\vid-onnx_normale_02_paziente_20261111_180318",
+      "risultati": "..\\temp\\report_20261111\\report\\giornata_20261111_182953\\vid-onnx_normale_02_gateway_20261111_183256",
+      "esclusione": "",
+      "contorno": {
+        "motivo_fine_pc": "durata",
+        "frame_inviati": 2691,
+        "fps_invio": 30.01,
+        "ricevute_mano": 2691,
+        "ricevute_giudizio": 2632,
+        "persi_kernel": {
+          "lato_paziente": 0,
+          "lato_server": 0
+        },
+        "code_prima": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc fq_codel 0: dev ens1 root limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64",
+          "qdisc fq_codel 0: dev eno1 root limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "code_dopo": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc fq_codel 0: dev ens1 root limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64",
+          "qdisc fq_codel 0: dev eno1 root limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "problemi": [],
+        "file_mancanti": []
+      },
+      "avvisi_analisi": []
+    },
+    {
+      "prova": "srt_normale_02",
+      "scenario": "srt_normale",
+      "catture": "..\\temp\\report_20261111\\catture_valide\\srt_normale_02_gateway_20261111_180516",
+      "paziente": "..\\temp\\pcpaziente_20261111_misure\\estratto\\srt_normale_02_paziente_20261111_180520",
+      "risultati": "..\\temp\\report_20261111\\report\\giornata_20261111_182953\\srt_normale_02_gateway_20261111_183257",
+      "esclusione": "cattura incompleta: 0 FRAME abbinati su 2693 inviati dal PC (cattura partita tardi o fermata presto?)",
+      "contorno": {
+        "motivo_fine_pc": "durata",
+        "frame_inviati": 2693,
+        "fps_invio": 30.01,
+        "ricevute_mano": 2693,
+        "ricevute_giudizio": 2634,
+        "persi_kernel": {
+          "lato_paziente": 0,
+          "lato_server": 0
+        },
+        "code_prima": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc fq_codel 0: dev ens1 root limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64",
+          "qdisc fq_codel 0: dev eno1 root limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "code_dopo": [
+          "qdisc noqueue 0: dev lo root",
+          "qdisc fq_codel 0: dev ens1 root limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64",
+          "qdisc fq_codel 0: dev eno1 root limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64",
+          "qdisc noqueue 0: dev virbr0 root",
+          "qdisc noqueue 0: dev virbr1 root"
+        ],
+        "problemi": [],
+        "file_mancanti": []
+      },
+      "avvisi_analisi": []
+    }
+  ],
+  "cartelle_pc_senza_catture": [],
+  "avvisi": [
+    "srt_normale_01: esclusa (cattura incompleta: 0 FRAME abbinati su 2694 inviati dal PC (cattura partita tardi o fermata presto?))",
+    "srt_p02-r5_01: esclusa (cattura incompleta: 0 FRAME abbinati su 2696 inviati dal PC (cattura partita tardi o fermata presto?))",
+    "srt_p02-r5_02: esclusa (cattura incompleta: 0 FRAME abbinati su 2696 inviati dal PC (cattura partita tardi o fermata presto?))",
+    "srt_p03-r10_01: esclusa (cattura incompleta: 0 FRAME abbinati su 2700 inviati dal PC (cattura partita tardi o fermata presto?))",
+    "srt_p03-r10_02: esclusa (cattura incompleta: 0 FRAME abbinati su 2701 inviati dal PC (cattura partita tardi o fermata presto?))",
+    "srt_p04-r25_01: esclusa (cattura incompleta: 0 FRAME abbinati su 2701 inviati dal PC (cattura partita tardi o fermata presto?))",
+    "srt_p04-r25_02: esclusa (cattura incompleta: 0 FRAME abbinati su 2700 inviati dal PC (cattura partita tardi o fermata presto?))",
+    "srt_p05-r50_01: esclusa (cattura incompleta: 0 FRAME abbinati su 2700 inviati dal PC (cattura partita tardi o fermata presto?))",
+    "srt_p05-r50_02: esclusa (cattura incompleta: 0 FRAME abbinati su 2700 inviati dal PC (cattura partita tardi o fermata presto?))",
+    "srt_p06-r25j5_01: esclusa (cattura incompleta: 0 FRAME abbinati su 2700 inviati dal PC (cattura partita tardi o fermata presto?))",
+    "srt_p06-r25j5_02: esclusa (cattura incompleta: 0 FRAME abbinati su 2701 inviati dal PC (cattura partita tardi o fermata presto?))",
+    "srt_p07-r25j10_01: esclusa (cattura incompleta: 0 FRAME abbinati su 2701 inviati dal PC (cattura partita tardi o fermata presto?))",
+    "srt_p07-r25j10_02: esclusa (cattura incompleta: 0 FRAME abbinati su 2701 inviati dal PC (cattura partita tardi o fermata presto?))",
+    "srt_p08-r25j20_01: esclusa (cattura incompleta: 0 FRAME abbinati su 2701 inviati dal PC (cattura partita tardi o fermata presto?))",
+    "srt_p08-r25j20_02: esclusa (cattura incompleta: 0 FRAME abbinati su 2701 inviati dal PC (cattura partita tardi o fermata presto?))",
+    "srt_p18-r25j10p1_01: esclusa (cattura incompleta: 0 FRAME abbinati su 2696 inviati dal PC (cattura partita tardi o fermata presto?))",
+    "srt_p18-r25j10p1_02: esclusa (cattura incompleta: 0 FRAME abbinati su 2693 inviati dal PC (cattura partita tardi o fermata presto?))",
+    "srt_p09-r25p01_01: esclusa (cattura incompleta: 0 FRAME abbinati su 2701 inviati dal PC (cattura partita tardi o fermata presto?))",
+    "srt_p09-r25p01_02: esclusa (cattura incompleta: 0 FRAME abbinati su 2701 inviati dal PC (cattura partita tardi o fermata presto?))",
+    "srt_p10-r25p05_01: esclusa (cattura incompleta: 0 FRAME abbinati su 2700 inviati dal PC (cattura partita tardi o fermata presto?))",
+    "srt_p10-r25p05_02: esclusa (cattura incompleta: 0 FRAME abbinati su 2702 inviati dal PC (cattura partita tardi o fermata presto?))",
+    "srt_p11-r25p1_01: esclusa (cattura incompleta: 0 FRAME abbinati su 2700 inviati dal PC (cattura partita tardi o fermata presto?))",
+    "srt_p11-r25p1_02: esclusa (cattura incompleta: 0 FRAME abbinati su 2701 inviati dal PC (cattura partita tardi o fermata presto?))",
+    "srt_p12-r25p2_01: esclusa (cattura incompleta: 0 FRAME abbinati su 2701 inviati dal PC (cattura partita tardi o fermata presto?))",
+    "srt_p12-r25p2_02: esclusa (cattura incompleta: 0 FRAME abbinati su 2702 inviati dal PC (cattura partita tardi o fermata presto?))",
+    "srt_p13-r25ge1_01: esclusa (cattura incompleta: 0 FRAME abbinati su 2701 inviati dal PC (cattura partita tardi o fermata presto?))",
+    "srt_p13-r25ge1_02: esclusa (cattura incompleta: 0 FRAME abbinati su 2701 inviati dal PC (cattura partita tardi o fermata presto?))",
+    "vid-onnx_p14-r25ge2_01: esclusa (prova finita prima del tempo (motivo: server))",
+    "srt_p14-r25ge2_01: esclusa (cattura incompleta: 0 FRAME abbinati su 2701 inviati dal PC (cattura partita tardi o fermata presto?))",
+    "vid-onnx_p14-r25ge2_02: esclusa (prova finita prima del tempo (motivo: server))",
+    "srt_p14-r25ge2_02: esclusa (cattura incompleta: 0 FRAME abbinati su 2701 inviati dal PC (cattura partita tardi o fermata presto?))",
+    "srt_p15-r25b20_01: esclusa (cattura incompleta: 0 FRAME abbinati su 2700 inviati dal PC (cattura partita tardi o fermata presto?))",
+    "srt_p15-r25b20_02: esclusa (cattura incompleta: 0 FRAME abbinati su 2700 inviati dal PC (cattura partita tardi o fermata presto?))",
+    "srt_p16-r25b10_01: esclusa (cattura incompleta: 0 FRAME abbinati su 2700 inviati dal PC (cattura partita tardi o fermata presto?))",
+    "srt_p16-r25b10_02: esclusa (cattura incompleta: 0 FRAME abbinati su 2699 inviati dal PC (cattura partita tardi o fermata presto?))",
+    "srt_p17-r25b8_01: esclusa (cattura incompleta: 0 FRAME abbinati su 2592 inviati dal PC (cattura partita tardi o fermata presto?))",
+    "srt_p17-r25b8_02: esclusa (cattura incompleta: 0 FRAME abbinati su 2593 inviati dal PC (cattura partita tardi o fermata presto?))",
+    "srt_normale_02: esclusa (cattura incompleta: 0 FRAME abbinati su 2693 inviati dal PC (cattura partita tardi o fermata presto?))"
+  ]
+}

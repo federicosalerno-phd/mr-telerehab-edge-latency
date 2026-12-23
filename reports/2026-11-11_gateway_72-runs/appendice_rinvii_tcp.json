@@ -1,0 +1,650 @@
+[
+  {
+    "prova": "vid-onnx_normale_01",
+    "inizio": "2026-11-11T14:41:51",
+    "secondi": 95,
+    "ricevuti": 32076,
+    "trasmessi": 86164,
+    "ritrasmessi": 0,
+    "percento": 0.0
+  },
+  {
+    "prova": "srt_normale_01",
+    "inizio": "2026-11-11T14:43:54",
+    "secondi": 95,
+    "ricevuti": 34489,
+    "trasmessi": 34553,
+    "ritrasmessi": 0,
+    "percento": 0.0
+  },
+  {
+    "prova": "vid-onnx_p02-r5_01",
+    "inizio": "2026-11-11T15:14:16",
+    "secondi": 95,
+    "ricevuti": 32282,
+    "trasmessi": 87065,
+    "ritrasmessi": 0,
+    "percento": 0.0
+  },
+  {
+    "prova": "srt_p02-r5_01",
+    "inizio": "2026-11-11T15:16:19",
+    "secondi": 94,
+    "ricevuti": 34414,
+    "trasmessi": 34481,
+    "ritrasmessi": 0,
+    "percento": 0.0
+  },
+  {
+    "prova": "vid-onnx_p02-r5_02",
+    "inizio": "2026-11-11T15:18:21",
+    "secondi": 94,
+    "ricevuti": 32675,
+    "trasmessi": 90401,
+    "ritrasmessi": 0,
+    "percento": 0.0
+  },
+  {
+    "prova": "srt_p02-r5_02",
+    "inizio": "2026-11-11T15:20:24",
+    "secondi": 94,
+    "ricevuti": 34413,
+    "trasmessi": 34473,
+    "ritrasmessi": 0,
+    "percento": 0.0
+  },
+  {
+    "prova": "vid-onnx_p03-r10_01",
+    "inizio": "2026-11-11T15:22:28",
+    "secondi": 94,
+    "ricevuti": 33204,
+    "trasmessi": 90480,
+    "ritrasmessi": 0,
+    "percento": 0.0
+  },
+  {
+    "prova": "srt_p03-r10_01",
+    "inizio": "2026-11-11T15:24:31",
+    "secondi": 95,
+    "ricevuti": 34430,
+    "trasmessi": 34516,
+    "ritrasmessi": 0,
+    "percento": 0.0
+  },
+  {
+    "prova": "vid-onnx_p03-r10_02",
+    "inizio": "2026-11-11T15:26:33",
+    "secondi": 95,
+    "ricevuti": 33172,
+    "trasmessi": 90128,
+    "ritrasmessi": 0,
+    "percento": 0.0
+  },
+  {
+    "prova": "srt_p03-r10_02",
+    "inizio": "2026-11-11T15:28:36",
+    "secondi": 95,
+    "ricevuti": 34460,
+    "trasmessi": 34546,
+    "ritrasmessi": 0,
+    "percento": 0.0
+  },
+  {
+    "prova": "vid-onnx_p04-r25_01",
+    "inizio": "2026-11-11T15:30:41",
+    "secondi": 94,
+    "ricevuti": 33132,
+    "trasmessi": 90828,
+    "ritrasmessi": 0,
+    "percento": 0.0
+  },
+  {
+    "prova": "srt_p04-r25_01",
+    "inizio": "2026-11-11T15:32:44",
+    "secondi": 95,
+    "ricevuti": 34461,
+    "trasmessi": 34549,
+    "ritrasmessi": 0,
+    "percento": 0.0
+  },
+  {
+    "prova": "vid-onnx_p04-r25_02",
+    "inizio": "2026-11-11T15:34:46",
+    "secondi": 94,
+    "ricevuti": 32563,
+    "trasmessi": 85200,
+    "ritrasmessi": 0,
+    "percento": 0.0
+  },
+  {
+    "prova": "srt_p04-r25_02",
+    "inizio": "2026-11-11T15:36:49",
+    "secondi": 95,
+    "ricevuti": 34509,
+    "trasmessi": 34592,
+    "ritrasmessi": 0,
+    "percento": 0.0
+  },
+  {
+    "prova": "vid-onnx_p05-r50_01",
+    "inizio": "2026-11-11T15:38:54",
+    "secondi": 94,
+    "ricevuti": 32811,
+    "trasmessi": 87707,
+    "ritrasmessi": 0,
+    "percento": 0.0
+  },
+  {
+    "prova": "srt_p05-r50_01",
+    "inizio": "2026-11-11T15:40:56",
+    "secondi": 96,
+    "ricevuti": 34490,
+    "trasmessi": 34576,
+    "ritrasmessi": 0,
+    "percento": 0.0
+  },
+  {
+    "prova": "vid-onnx_p05-r50_02",
+    "inizio": "2026-11-11T15:42:58",
+    "secondi": 95,
+    "ricevuti": 32827,
+    "trasmessi": 88090,
+    "ritrasmessi": 0,
+    "percento": 0.0
+  },
+  {
+    "prova": "srt_p05-r50_02",
+    "inizio": "2026-11-11T15:45:01",
+    "secondi": 96,
+    "ricevuti": 34480,
+    "trasmessi": 34558,
+    "ritrasmessi": 0,
+    "percento": 0.0
+  },
+  {
+    "prova": "vid-onnx_p06-r25j5_01",
+    "inizio": "2026-11-11T15:47:06",
+    "secondi": 95,
+    "ricevuti": 39609,
+    "trasmessi": 86829,
+    "ritrasmessi": 0,
+    "percento": 0.0
+  },
+  {
+    "prova": "srt_p06-r25j5_01",
+    "inizio": "2026-11-11T15:49:09",
+    "secondi": 95,
+    "ricevuti": 34447,
+    "trasmessi": 34534,
+    "ritrasmessi": 0,
+    "percento": 0.0
+  },
+  {
+    "prova": "vid-onnx_p06-r25j5_02",
+    "inizio": "2026-11-11T15:51:11",
+    "secondi": 94,
+    "ricevuti": 39833,
+    "trasmessi": 88141,
+    "ritrasmessi": 0,
+    "percento": 0.0
+  },
+  {
+    "prova": "srt_p06-r25j5_02",
+    "inizio": "2026-11-11T15:53:14",
+    "secondi": 95,
+    "ricevuti": 34468,
+    "trasmessi": 34536,
+    "ritrasmessi": 0,
+    "percento": 0.0
+  },
+  {
+    "prova": "vid-onnx_p07-r25j10_01",
+    "inizio": "2026-11-11T15:55:19",
+    "secondi": 94,
+    "ricevuti": 39085,
+    "trasmessi": 85685,
+    "ritrasmessi": 0,
+    "percento": 0.0
+  },
+  {
+    "prova": "srt_p07-r25j10_01",
+    "inizio": "2026-11-11T15:57:21",
+    "secondi": 96,
+    "ricevuti": 34476,
+    "trasmessi": 34559,
+    "ritrasmessi": 0,
+    "percento": 0.0
+  },
+  {
+    "prova": "vid-onnx_p07-r25j10_02",
+    "inizio": "2026-11-11T15:59:23",
+    "secondi": 95,
+    "ricevuti": 38774,
+    "trasmessi": 84713,
+    "ritrasmessi": 0,
+    "percento": 0.0
+  },
+  {
+    "prova": "srt_p07-r25j10_02",
+    "inizio": "2026-11-11T16:01:26",
+    "secondi": 95,
+    "ricevuti": 34552,
+    "trasmessi": 34645,
+    "ritrasmessi": 1,
+    "percento": 0.002886
+  },
+  {
+    "prova": "vid-onnx_p08-r25j20_01",
+    "inizio": "2026-11-11T16:03:31",
+    "secondi": 94,
+    "ricevuti": 37504,
+    "trasmessi": 87008,
+    "ritrasmessi": 0,
+    "percento": 0.0
+  },
+  {
+    "prova": "srt_p08-r25j20_01",
+    "inizio": "2026-11-11T16:05:34",
+    "secondi": 95,
+    "ricevuti": 34465,
+    "trasmessi": 34547,
+    "ritrasmessi": 0,
+    "percento": 0.0
+  },
+  {
+    "prova": "vid-onnx_p08-r25j20_02",
+    "inizio": "2026-11-11T16:07:36",
+    "secondi": 94,
+    "ricevuti": 37252,
+    "trasmessi": 86864,
+    "ritrasmessi": 0,
+    "percento": 0.0
+  },
+  {
+    "prova": "srt_p08-r25j20_02",
+    "inizio": "2026-11-11T16:09:39",
+    "secondi": 95,
+    "ricevuti": 34425,
+    "trasmessi": 34514,
+    "ritrasmessi": 0,
+    "percento": 0.0
+  },
+  {
+    "prova": "vid-onnx_p18-r25j10p1_01",
+    "inizio": "2026-11-11T16:11:44",
+    "secondi": 94,
+    "ricevuti": 20381,
+    "trasmessi": 31162,
+    "ritrasmessi": 218,
+    "percento": 0.69957
+  },
+  {
+    "prova": "srt_p18-r25j10p1_01",
+    "inizio": "2026-11-11T16:13:47",
+    "secondi": 95,
+    "ricevuti": 34472,
+    "trasmessi": 34538,
+    "ritrasmessi": 0,
+    "percento": 0.0
+  },
+  {
+    "prova": "vid-onnx_p18-r25j10p1_02",
+    "inizio": "2026-11-11T16:15:48",
+    "secondi": 95,
+    "ricevuti": 20049,
+    "trasmessi": 30738,
+    "ritrasmessi": 210,
+    "percento": 0.683193
+  },
+  {
+    "prova": "srt_p18-r25j10p1_02",
+    "inizio": "2026-11-11T16:17:51",
+    "secondi": 96,
+    "ricevuti": 34343,
+    "trasmessi": 34435,
+    "ritrasmessi": 0,
+    "percento": 0.0
+  },
+  {
+    "prova": "vid-onnx_p09-r25p01_01",
+    "inizio": "2026-11-11T16:41:35",
+    "secondi": 94,
+    "ricevuti": 34362,
+    "trasmessi": 79033,
+    "ritrasmessi": 49,
+    "percento": 0.061999
+  },
+  {
+    "prova": "srt_p09-r25p01_01",
+    "inizio": "2026-11-11T16:43:38",
+    "secondi": 94,
+    "ricevuti": 34553,
+    "trasmessi": 34588,
+    "ritrasmessi": 1,
+    "percento": 0.002891
+  },
+  {
+    "prova": "vid-onnx_p09-r25p01_02",
+    "inizio": "2026-11-11T16:45:39",
+    "secondi": 94,
+    "ricevuti": 36038,
+    "trasmessi": 76596,
+    "ritrasmessi": 68,
+    "percento": 0.088777
+  },
+  {
+    "prova": "srt_p09-r25p01_02",
+    "inizio": "2026-11-11T16:47:42",
+    "secondi": 95,
+    "ricevuti": 34521,
+    "trasmessi": 34582,
+    "ritrasmessi": 0,
+    "percento": 0.0
+  },
+  {
+    "prova": "vid-onnx_p10-r25p05_01",
+    "inizio": "2026-11-11T16:49:47",
+    "secondi": 94,
+    "ricevuti": 24753,
+    "trasmessi": 44542,
+    "ritrasmessi": 178,
+    "percento": 0.399623
+  },
+  {
+    "prova": "srt_p10-r25p05_01",
+    "inizio": "2026-11-11T16:51:50",
+    "secondi": 95,
+    "ricevuti": 34462,
+    "trasmessi": 34531,
+    "ritrasmessi": 0,
+    "percento": 0.0
+  },
+  {
+    "prova": "vid-onnx_p10-r25p05_02",
+    "inizio": "2026-11-11T16:53:52",
+    "secondi": 94,
+    "ricevuti": 26163,
+    "trasmessi": 47836,
+    "ritrasmessi": 163,
+    "percento": 0.340748
+  },
+  {
+    "prova": "srt_p10-r25p05_02",
+    "inizio": "2026-11-11T16:55:55",
+    "secondi": 95,
+    "ricevuti": 34525,
+    "trasmessi": 34578,
+    "ritrasmessi": 0,
+    "percento": 0.0
+  },
+  {
+    "prova": "vid-onnx_p11-r25p1_01",
+    "inizio": "2026-11-11T16:58:00",
+    "secondi": 94,
+    "ricevuti": 21288,
+    "trasmessi": 36713,
+    "ritrasmessi": 238,
+    "percento": 0.648272
+  },
+  {
+    "prova": "srt_p11-r25p1_01",
+    "inizio": "2026-11-11T17:00:03",
+    "secondi": 95,
+    "ricevuti": 34509,
+    "trasmessi": 34590,
+    "ritrasmessi": 0,
+    "percento": 0.0
+  },
+  {
+    "prova": "vid-onnx_p11-r25p1_02",
+    "inizio": "2026-11-11T17:02:04",
+    "secondi": 94,
+    "ricevuti": 21765,
+    "trasmessi": 37672,
+    "ritrasmessi": 244,
+    "percento": 0.647696
+  },
+  {
+    "prova": "srt_p11-r25p1_02",
+    "inizio": "2026-11-11T17:04:07",
+    "secondi": 95,
+    "ricevuti": 34689,
+    "trasmessi": 34744,
+    "ritrasmessi": 0,
+    "percento": 0.0
+  },
+  {
+    "prova": "vid-onnx_p12-r25p2_01",
+    "inizio": "2026-11-11T17:06:12",
+    "secondi": 94,
+    "ricevuti": 19025,
+    "trasmessi": 30236,
+    "ritrasmessi": 408,
+    "percento": 1.349385
+  },
+  {
+    "prova": "srt_p12-r25p2_01",
+    "inizio": "2026-11-11T17:08:15",
+    "secondi": 107,
+    "ricevuti": 34835,
+    "trasmessi": 34908,
+    "ritrasmessi": 0,
+    "percento": 0.0
+  },
+  {
+    "prova": "vid-onnx_p12-r25p2_02",
+    "inizio": "2026-11-11T17:10:17",
+    "secondi": 94,
+    "ricevuti": 19623,
+    "trasmessi": 31280,
+    "ritrasmessi": 420,
+    "percento": 1.342711
+  },
+  {
+    "prova": "srt_p12-r25p2_02",
+    "inizio": "2026-11-11T17:12:20",
+    "secondi": 95,
+    "ricevuti": 34494,
+    "trasmessi": 34560,
+    "ritrasmessi": 0,
+    "percento": 0.0
+  },
+  {
+    "prova": "vid-onnx_p13-r25ge1_01",
+    "inizio": "2026-11-11T17:14:25",
+    "secondi": 94,
+    "ricevuti": 19712,
+    "trasmessi": 34745,
+    "ritrasmessi": 532,
+    "percento": 1.531156
+  },
+  {
+    "prova": "srt_p13-r25ge1_01",
+    "inizio": "2026-11-11T17:16:28",
+    "secondi": 95,
+    "ricevuti": 34476,
+    "trasmessi": 34543,
+    "ritrasmessi": 0,
+    "percento": 0.0
+  },
+  {
+    "prova": "vid-onnx_p13-r25ge1_02",
+    "inizio": "2026-11-11T17:18:30",
+    "secondi": 94,
+    "ricevuti": 20803,
+    "trasmessi": 35384,
+    "ritrasmessi": 542,
+    "percento": 1.531766
+  },
+  {
+    "prova": "srt_p13-r25ge1_02",
+    "inizio": "2026-11-11T17:20:32",
+    "secondi": 105,
+    "ricevuti": 34723,
+    "trasmessi": 34796,
+    "ritrasmessi": 0,
+    "percento": 0.0
+  },
+  {
+    "prova": "vid-onnx_p14-r25ge2_01",
+    "inizio": "2026-11-11T17:22:37",
+    "secondi": 55,
+    "ricevuti": 6073,
+    "trasmessi": 8433,
+    "ritrasmessi": 271,
+    "percento": 3.213566
+  },
+  {
+    "prova": "srt_p14-r25ge2_01",
+    "inizio": "2026-11-11T17:28:52",
+    "secondi": 95,
+    "ricevuti": 34432,
+    "trasmessi": 34496,
+    "ritrasmessi": 0,
+    "percento": 0.0
+  },
+  {
+    "prova": "vid-onnx_p14-r25ge2_02",
+    "inizio": "2026-11-11T17:30:54",
+    "secondi": 21,
+    "ricevuti": 1992,
+    "trasmessi": 2848,
+    "ritrasmessi": 110,
+    "percento": 3.86236
+  },
+  {
+    "prova": "srt_p14-r25ge2_02",
+    "inizio": "2026-11-11T17:35:57",
+    "secondi": 95,
+    "ricevuti": 34503,
+    "trasmessi": 34561,
+    "ritrasmessi": 6,
+    "percento": 0.017361
+  },
+  {
+    "prova": "vid-onnx_p15-r25b20_01",
+    "inizio": "2026-11-11T17:38:03",
+    "secondi": 94,
+    "ricevuti": 77921,
+    "trasmessi": 78536,
+    "ritrasmessi": 1,
+    "percento": 0.001273
+  },
+  {
+    "prova": "srt_p15-r25b20_01",
+    "inizio": "2026-11-11T17:40:06",
+    "secondi": 94,
+    "ricevuti": 34754,
+    "trasmessi": 34821,
+    "ritrasmessi": 0,
+    "percento": 0.0
+  },
+  {
+    "prova": "vid-onnx_p15-r25b20_02",
+    "inizio": "2026-11-11T17:42:08",
+    "secondi": 94,
+    "ricevuti": 82236,
+    "trasmessi": 82878,
+    "ritrasmessi": 0,
+    "percento": 0.0
+  },
+  {
+    "prova": "srt_p15-r25b20_02",
+    "inizio": "2026-11-11T17:44:11",
+    "secondi": 95,
+    "ricevuti": 34804,
+    "trasmessi": 34863,
+    "ritrasmessi": 0,
+    "percento": 0.0
+  },
+  {
+    "prova": "vid-onnx_p16-r25b10_01",
+    "inizio": "2026-11-11T17:46:16",
+    "secondi": 94,
+    "ricevuti": 80444,
+    "trasmessi": 80183,
+    "ritrasmessi": 0,
+    "percento": 0.0
+  },
+  {
+    "prova": "srt_p16-r25b10_01",
+    "inizio": "2026-11-11T17:48:19",
+    "secondi": 95,
+    "ricevuti": 34529,
+    "trasmessi": 34606,
+    "ritrasmessi": 0,
+    "percento": 0.0
+  },
+  {
+    "prova": "vid-onnx_p16-r25b10_02",
+    "inizio": "2026-11-11T17:50:20",
+    "secondi": 95,
+    "ricevuti": 82073,
+    "trasmessi": 81882,
+    "ritrasmessi": 0,
+    "percento": 0.0
+  },
+  {
+    "prova": "srt_p16-r25b10_02",
+    "inizio": "2026-11-11T17:52:23",
+    "secondi": 95,
+    "ricevuti": 34403,
+    "trasmessi": 34493,
+    "ritrasmessi": 0,
+    "percento": 0.0
+  },
+  {
+    "prova": "vid-onnx_p17-r25b8_01",
+    "inizio": "2026-11-11T17:54:28",
+    "secondi": 95,
+    "ricevuti": 81386,
+    "trasmessi": 78689,
+    "ritrasmessi": 1876,
+    "percento": 2.384069
+  },
+  {
+    "prova": "srt_p17-r25b8_01",
+    "inizio": "2026-11-11T17:56:31",
+    "secondi": 105,
+    "ricevuti": 32981,
+    "trasmessi": 33065,
+    "ritrasmessi": 0,
+    "percento": 0.0
+  },
+  {
+    "prova": "vid-onnx_p17-r25b8_02",
+    "inizio": "2026-11-11T17:59:03",
+    "secondi": 94,
+    "ricevuti": 82104,
+    "trasmessi": 79169,
+    "ritrasmessi": 1489,
+    "percento": 1.880787
+  },
+  {
+    "prova": "srt_p17-r25b8_02",
+    "inizio": "2026-11-11T18:01:05",
+    "secondi": 104,
+    "ricevuti": 33125,
+    "trasmessi": 33180,
+    "ritrasmessi": 0,
+    "percento": 0.0
+  },
+  {
+    "prova": "vid-onnx_normale_02",
+    "inizio": "2026-11-11T18:03:15",
+    "secondi": 94,
+    "ricevuti": 31729,
+    "trasmessi": 82444,
+    "ritrasmessi": 0,
+    "percento": 0.0
+  },
+  {
+    "prova": "srt_normale_02",
+    "inizio": "2026-11-11T18:05:17",
+    "secondi": 95,
+    "ricevuti": 34386,
+    "trasmessi": 34456,
+    "ritrasmessi": 0,
+    "percento": 0.0
+  }
+]

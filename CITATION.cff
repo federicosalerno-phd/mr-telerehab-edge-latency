@@ -1,0 +1,78 @@
+cff-version: 1.2.0
+message: >-
+  If you use these data or this software, please cite the article below (in
+  preparation; the reference will be completed on publication) and this
+  repository.
+title: >-
+  mr-telerehab-edge-latency: data and measurement software of "Network and
+  inference latency in mixed-reality tele-rehabilitation with edge artificial
+  intelligence"
+type: dataset
+authors:
+  - family-names: Salerno
+    given-names: Federico
+    affiliation: Politecnico di Torino
+    orcid: "https://orcid.org/0000-0001-5282-9513"
+  - family-names: Parato
+    given-names: Carlo
+    affiliation: Politecnico di Torino
+    orcid: "https://orcid.org/0009-0004-3799-5969"
+  - family-names: Ulrich
+    given-names: Luca
+    affiliation: Politecnico di Torino
+    orcid: "https://orcid.org/0000-0001-8407-0660"
+  - family-names: Marullo
+    given-names: Giorgia
+    affiliation: Politecnico di Torino
+    orcid: "https://orcid.org/0000-0002-2359-4409"
+  - family-names: Moos
+    given-names: Sandro
+    affiliation: Politecnico di Torino
+    orcid: "https://orcid.org/0000-0001-5097-7344"
+  - family-names: Vezzetti
+    given-names: Enrico
+    affiliation: Politecnico di Torino
+    orcid: "https://orcid.org/0000-0001-8910-7020"
+repository-code: "https://github.com/federicosalerno-phd/mr-telerehab-edge-latency"
+license:
+  - MIT
+  - CC-BY-4.0
+keywords:
+  - tele-rehabilitation
+  - mixed reality
+  - HoloLens 2
+  - latency
+  - edge inference
+  - hand tracking
+  - gesture classification
+  - video transport
+  - Secure Reliable Transport
+  - sixth-generation networks
+preferred-citation:
+  type: article
+  title: >-
+    Network and inference latency in mixed-reality tele-rehabilitation with
+    edge artificial intelligence
+  authors:
+    - family-names: Salerno
+      given-names: Federico
+      orcid: "https://orcid.org/0000-0001-5282-9513"
+    - family-names: Parato
+      given-names: Carlo
+      orcid: "https://orcid.org/0009-0004-3799-5969"
+    - family-names: Ulrich
+      given-names: Luca
+      orcid: "https://orcid.org/0000-0001-8407-0660"
+    - family-names: Marullo
+      given-names: Giorgia
+      orcid: "https://orcid.org/0000-0002-2359-4409"
+    - family-names: Moos
+      given-names: Sandro
+      orcid: "https://orcid.org/0000-0001-5097-7344"
+    - family-names: Vezzetti
+      given-names: Enrico
+      orcid: "https://orcid.org/0000-0001-8910-7020"
+  journal: Computers
+  publisher:
+    name: MDPI
+  status: in-preparation

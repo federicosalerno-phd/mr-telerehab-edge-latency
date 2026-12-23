@@ -1,0 +1,2752 @@
+{
+  "data": "20261111",
+  "righe": [
+    {
+      "profilo": "01",
+      "trasporto": "TCP",
+      "nome_prof": "lab_tcp_p01",
+      "scenario": "vid-onnx_normale",
+      "netem_prof": "nessuno",
+      "tc_sul_gw": "nessun netem (coda normale)",
+      "rtt_aggiunto_ms": 0.0,
+      "latenza": {
+        "mediana_ms": 15.266,
+        "p95_ms": 17.781,
+        "n": 5384,
+        "da_prove_singole": false,
+        "solo_alcune": false
+      },
+      "prove_usate_dal_report": [
+        "vid-onnx_normale_01",
+        "vid-onnx_normale_02"
+      ],
+      "prove_escluse_dal_report": [],
+      "prove": [
+        {
+          "numero": 1,
+          "nome_prof": "lab_tcp_p01_01",
+          "nome_file": "vid-onnx_normale_01",
+          "profilo": "01",
+          "trasporto": "TCP",
+          "cartella": "vid-onnx_normale_01_paziente_20261111_144154",
+          "frame_inviati": 2693,
+          "buttate": 0,
+          "img_s": 30.01,
+          "img_s_su_tutta_la_prova": false,
+          "durata_s": 91.25,
+          "motivo_fine": "durata",
+          "latenza_mediana_ms": 15.028,
+          "latenza_p95_ms": 17.127,
+          "latenza_n": 2693,
+          "tcp": {
+            "trasmessi": 86164,
+            "ritrasmessi": 0,
+            "percento": 0.0
+          }
+        },
+        {
+          "numero": 71,
+          "nome_prof": "lab_tcp_p01_02",
+          "nome_file": "vid-onnx_normale_02",
+          "profilo": "01",
+          "trasporto": "TCP",
+          "cartella": "vid-onnx_normale_02_paziente_20261111_180318",
+          "frame_inviati": 2691,
+          "buttate": 0,
+          "img_s": 30.01,
+          "img_s_su_tutta_la_prova": false,
+          "durata_s": 91.24,
+          "motivo_fine": "durata",
+          "latenza_mediana_ms": 15.505,
+          "latenza_p95_ms": 18.261,
+          "latenza_n": 2691,
+          "tcp": {
+            "trasmessi": 82444,
+            "ritrasmessi": 0,
+            "percento": 0.0
+          }
+        }
+      ]
+    },
+    {
+      "profilo": "01",
+      "trasporto": "SRT",
+      "nome_prof": "lab_srt_p01",
+      "scenario": "srt_normale",
+      "netem_prof": "nessuno",
+      "tc_sul_gw": "nessun netem (coda normale)",
+      "rtt_aggiunto_ms": 0.0,
+      "latenza": {
+        "mediana_ms": 57.635,
+        "p95_ms": 61.476,
+        "n": 5387,
+        "da_prove_singole": false,
+        "solo_alcune": false
+      },
+      "prove_usate_dal_report": [
+        "srt_normale_01",
+        "srt_normale_02"
+      ],
+      "prove_escluse_dal_report": [],
+      "prove": [
+        {
+          "numero": 2,
+          "nome_prof": "lab_srt_p01_01",
+          "nome_file": "srt_normale_01",
+          "profilo": "01",
+          "trasporto": "SRT",
+          "cartella": "srt_normale_01_paziente_20261111_144357",
+          "frame_inviati": 2694,
+          "buttate": 0,
+          "img_s": 30.01,
+          "img_s_su_tutta_la_prova": false,
+          "durata_s": 91.25,
+          "motivo_fine": "durata",
+          "latenza_mediana_ms": 57.528,
+          "latenza_p95_ms": 60.756,
+          "latenza_n": 2694,
+          "srt": {
+            "sonde_ms": [
+              6.43,
+              2.76,
+              2.59
+            ],
+            "rtt_ms": 2.76,
+            "buffer_andata_ms": 20,
+            "buffer_ritorno_ms": 20,
+            "video_mandati": 70724.0,
+            "video_mancanti": 0.0,
+            "video_rimandati": 0.0,
+            "manca": []
+          }
+        },
+        {
+          "numero": 72,
+          "nome_prof": "lab_srt_p01_02",
+          "nome_file": "srt_normale_02",
+          "profilo": "01",
+          "trasporto": "SRT",
+          "cartella": "srt_normale_02_paziente_20261111_180520",
+          "frame_inviati": 2693,
+          "buttate": 0,
+          "img_s": 30.01,
+          "img_s_su_tutta_la_prova": false,
+          "durata_s": 91.24,
+          "motivo_fine": "durata",
+          "latenza_mediana_ms": 57.772,
+          "latenza_p95_ms": 62.047,
+          "latenza_n": 2693,
+          "srt": {
+            "sonde_ms": [
+              3.8,
+              2.23,
+              1.98
+            ],
+            "rtt_ms": 2.23,
+            "buffer_andata_ms": 20,
+            "buffer_ritorno_ms": 20,
+            "video_mandati": 68470.0,
+            "video_mancanti": 0.0,
+            "video_rimandati": 0.0,
+            "manca": []
+          }
+        }
+      ]
+    },
+    {
+      "profilo": "02",
+      "trasporto": "TCP",
+      "nome_prof": "lab_tcp_p02",
+      "scenario": "vid-onnx_p02-r5",
+      "netem_prof": "delay 5ms",
+      "tc_sul_gw": "delay 5ms rate 10gbit limit 100000",
+      "rtt_aggiunto_ms": 10.0,
+      "latenza": {
+        "mediana_ms": 25.379,
+        "p95_ms": 28.453,
+        "n": 5382,
+        "da_prove_singole": false,
+        "solo_alcune": false
+      },
+      "prove_usate_dal_report": [
+        "vid-onnx_p02-r5_01",
+        "vid-onnx_p02-r5_02"
+      ],
+      "prove_escluse_dal_report": [],
+      "prove": [
+        {
+          "numero": 3,
+          "nome_prof": "lab_tcp_p02_01",
+          "nome_file": "vid-onnx_p02-r5_01",
+          "profilo": "02",
+          "trasporto": "TCP",
+          "cartella": "vid-onnx_p02-r5_01_paziente_20261111_151419",
+          "frame_inviati": 2691,
+          "buttate": 0,
+          "img_s": 30.01,
+          "img_s_su_tutta_la_prova": false,
+          "durata_s": 91.03,
+          "motivo_fine": "durata",
+          "latenza_mediana_ms": 25.33,
+          "latenza_p95_ms": 28.382,
+          "latenza_n": 2691,
+          "tcp": {
+            "trasmessi": 87065,
+            "ritrasmessi": 0,
+            "percento": 0.0
+          }
+        },
+        {
+          "numero": 5,
+          "nome_prof": "lab_tcp_p02_02",
+          "nome_file": "vid-onnx_p02-r5_02",
+          "profilo": "02",
+          "trasporto": "TCP",
+          "cartella": "vid-onnx_p02-r5_02_paziente_20261111_151823",
+          "frame_inviati": 2691,
+          "buttate": 0,
+          "img_s": 30.01,
+          "img_s_su_tutta_la_prova": false,
+          "durata_s": 91.26,
+          "motivo_fine": "durata",
+          "latenza_mediana_ms": 25.439,
+          "latenza_p95_ms": 28.547,
+          "latenza_n": 2691,
+          "tcp": {
+            "trasmessi": 90401,
+            "ritrasmessi": 0,
+            "percento": 0.0
+          }
+        }
+      ]
+    },
+    {
+      "profilo": "02",
+      "trasporto": "SRT",
+      "nome_prof": "lab_srt_p02",
+      "scenario": "srt_p02-r5",
+      "netem_prof": "delay 5ms",
+      "tc_sul_gw": "delay 5ms rate 10gbit limit 100000",
+      "rtt_aggiunto_ms": 10.0,
+      "latenza": {
+        "mediana_ms": 80.561,
+        "p95_ms": 85.113,
+        "n": 5392,
+        "da_prove_singole": false,
+        "solo_alcune": false
+      },
+      "prove_usate_dal_report": [
+        "srt_p02-r5_01",
+        "srt_p02-r5_02"
+      ],
+      "prove_escluse_dal_report": [],
+      "prove": [
+        {
+          "numero": 4,
+          "nome_prof": "lab_srt_p02_01",
+          "nome_file": "srt_p02-r5_01",
+          "profilo": "02",
+          "trasporto": "SRT",
+          "cartella": "srt_p02-r5_01_paziente_20261111_151622",
+          "frame_inviati": 2696,
+          "buttate": 0,
+          "img_s": 30.01,
+          "img_s_su_tutta_la_prova": false,
+          "durata_s": 91.27,
+          "motivo_fine": "durata",
+          "latenza_mediana_ms": 80.076,
+          "latenza_p95_ms": 84.432,
+          "latenza_n": 2696,
+          "srt": {
+            "sonde_ms": [
+              14.62,
+              12.81,
+              12.46
+            ],
+            "rtt_ms": 12.81,
+            "buffer_andata_ms": 32,
+            "buffer_ritorno_ms": 20,
+            "video_mandati": 73899.0,
+            "video_mancanti": 0.0,
+            "video_rimandati": 0.0,
+            "manca": []
+          }
+        },
+        {
+          "numero": 6,
+          "nome_prof": "lab_srt_p02_02",
+          "nome_file": "srt_p02-r5_02",
+          "profilo": "02",
+          "trasporto": "SRT",
+          "cartella": "srt_p02-r5_02_paziente_20261111_152027",
+          "frame_inviati": 2696,
+          "buttate": 0,
+          "img_s": 30.01,
+          "img_s_su_tutta_la_prova": false,
+          "durata_s": 91.28,
+          "motivo_fine": "durata",
+          "latenza_mediana_ms": 80.857,
+          "latenza_p95_ms": 85.596,
+          "latenza_n": 2696,
+          "srt": {
+            "sonde_ms": [
+              14.7,
+              13.09,
+              12.42
+            ],
+            "rtt_ms": 13.09,
+            "buffer_andata_ms": 33,
+            "buffer_ritorno_ms": 20,
+            "video_mandati": 76275.0,
+            "video_mancanti": 0.0,
+            "video_rimandati": 0.0,
+            "manca": []
+          }
+        }
+      ]
+    },
+    {
+      "profilo": "03",
+      "trasporto": "TCP",
+      "nome_prof": "lab_tcp_p03",
+      "scenario": "vid-onnx_p03-r10",
+      "netem_prof": "delay 10ms",
+      "tc_sul_gw": "delay 10ms rate 10gbit limit 100000",
+      "rtt_aggiunto_ms": 20.0,
+      "latenza": {
+        "mediana_ms": 35.521,
+        "p95_ms": 38.691,
+        "n": 5386,
+        "da_prove_singole": false,
+        "solo_alcune": false
+      },
+      "prove_usate_dal_report": [
+        "vid-onnx_p03-r10_01",
+        "vid-onnx_p03-r10_02"
+      ],
+      "prove_escluse_dal_report": [],
+      "prove": [
+        {
+          "numero": 7,
+          "nome_prof": "lab_tcp_p03_01",
+          "nome_file": "vid-onnx_p03-r10_01",
+          "profilo": "03",
+          "trasporto": "TCP",
+          "cartella": "vid-onnx_p03-r10_01_paziente_20261111_152231",
+          "frame_inviati": 2694,
+          "buttate": 0,
+          "img_s": 30.01,
+          "img_s_su_tutta_la_prova": false,
+          "durata_s": 91.05,
+          "motivo_fine": "durata",
+          "latenza_mediana_ms": 35.45,
+          "latenza_p95_ms": 38.586,
+          "latenza_n": 2694,
+          "tcp": {
+            "trasmessi": 90480,
+            "ritrasmessi": 0,
+            "percento": 0.0
+          }
+        },
+        {
+          "numero": 9,
+          "nome_prof": "lab_tcp_p03_02",
+          "nome_file": "vid-onnx_p03-r10_02",
+          "profilo": "03",
+          "trasporto": "TCP",
+          "cartella": "vid-onnx_p03-r10_02_paziente_20261111_152636",
+          "frame_inviati": 2692,
+          "buttate": 0,
+          "img_s": 30.01,
+          "img_s_su_tutta_la_prova": false,
+          "durata_s": 91.05,
+          "motivo_fine": "durata",
+          "latenza_mediana_ms": 35.597,
+          "latenza_p95_ms": 38.876,
+          "latenza_n": 2692,
+          "tcp": {
+            "trasmessi": 90128,
+            "ritrasmessi": 0,
+            "percento": 0.0
+          }
+        }
+      ]
+    },
+    {
+      "profilo": "03",
+      "trasporto": "SRT",
+      "nome_prof": "lab_srt_p03",
+      "scenario": "srt_p03-r10",
+      "netem_prof": "delay 10ms",
+      "tc_sul_gw": "delay 10ms rate 10gbit limit 100000",
+      "rtt_aggiunto_ms": 20.0,
+      "latenza": {
+        "mediana_ms": 117.185,
+        "p95_ms": 122.278,
+        "n": 5401,
+        "da_prove_singole": false,
+        "solo_alcune": false
+      },
+      "prove_usate_dal_report": [
+        "srt_p03-r10_01",
+        "srt_p03-r10_02"
+      ],
+      "prove_escluse_dal_report": [],
+      "prove": [
+        {
+          "numero": 8,
+          "nome_prof": "lab_srt_p03_01",
+          "nome_file": "srt_p03-r10_01",
+          "profilo": "03",
+          "trasporto": "SRT",
+          "cartella": "srt_p03-r10_01_paziente_20261111_152434",
+          "frame_inviati": 2700,
+          "buttate": 0,
+          "img_s": 30.0,
+          "img_s_su_tutta_la_prova": false,
+          "durata_s": 91.3,
+          "motivo_fine": "durata",
+          "latenza_mediana_ms": 117.061,
+          "latenza_p95_ms": 122.829,
+          "latenza_n": 2700,
+          "srt": {
+            "sonde_ms": [
+              26.31,
+              23.17,
+              23.51
+            ],
+            "rtt_ms": 23.51,
+            "buffer_andata_ms": 59,
+            "buffer_ritorno_ms": 20,
+            "video_mandati": 78048.0,
+            "video_mancanti": 0.0,
+            "video_rimandati": 0.0,
+            "manca": []
+          }
+        },
+        {
+          "numero": 10,
+          "nome_prof": "lab_srt_p03_02",
+          "nome_file": "srt_p03-r10_02",
+          "profilo": "03",
+          "trasporto": "SRT",
+          "cartella": "srt_p03-r10_02_paziente_20261111_152839",
+          "frame_inviati": 2701,
+          "buttate": 0,
+          "img_s": 30.0,
+          "img_s_su_tutta_la_prova": false,
+          "durata_s": 91.33,
+          "motivo_fine": "durata",
+          "latenza_mediana_ms": 117.363,
+          "latenza_p95_ms": 121.605,
+          "latenza_n": 2701,
+          "srt": {
+            "sonde_ms": [
+              26.43,
+              23.52,
+              23.32
+            ],
+            "rtt_ms": 23.52,
+            "buffer_andata_ms": 59,
+            "buffer_ritorno_ms": 20,
+            "video_mandati": 74227.0,
+            "video_mancanti": 0.0,
+            "video_rimandati": 0.0,
+            "manca": []
+          }
+        }
+      ]
+    },
+    {
+      "profilo": "04",
+      "trasporto": "TCP",
+      "nome_prof": "lab_tcp_p04",
+      "scenario": "vid-onnx_p04-r25",
+      "netem_prof": "delay 25ms",
+      "tc_sul_gw": "delay 25ms rate 10gbit limit 100000",
+      "rtt_aggiunto_ms": 50.0,
+      "latenza": {
+        "mediana_ms": 65.878,
+        "p95_ms": 70.168,
+        "n": 5388,
+        "da_prove_singole": false,
+        "solo_alcune": false
+      },
+      "prove_usate_dal_report": [
+        "vid-onnx_p04-r25_01",
+        "vid-onnx_p04-r25_02"
+      ],
+      "prove_escluse_dal_report": [],
+      "prove": [
+        {
+          "numero": 11,
+          "nome_prof": "lab_tcp_p04_01",
+          "nome_file": "vid-onnx_p04-r25_01",
+          "profilo": "04",
+          "trasporto": "TCP",
+          "cartella": "vid-onnx_p04-r25_01_paziente_20261111_153044",
+          "frame_inviati": 2694,
+          "buttate": 0,
+          "img_s": 30.01,
+          "img_s_su_tutta_la_prova": false,
+          "durata_s": 91.06,
+          "motivo_fine": "durata",
+          "latenza_mediana_ms": 66.227,
+          "latenza_p95_ms": 71.006,
+          "latenza_n": 2694,
+          "tcp": {
+            "trasmessi": 90828,
+            "ritrasmessi": 0,
+            "percento": 0.0
+          }
+        },
+        {
+          "numero": 13,
+          "nome_prof": "lab_tcp_p04_02",
+          "nome_file": "vid-onnx_p04-r25_02",
+          "profilo": "04",
+          "trasporto": "TCP",
+          "cartella": "vid-onnx_p04-r25_02_paziente_20261111_153449",
+          "frame_inviati": 2694,
+          "buttate": 0,
+          "img_s": 30.01,
+          "img_s_su_tutta_la_prova": false,
+          "durata_s": 91.05,
+          "motivo_fine": "durata",
+          "latenza_mediana_ms": 65.635,
+          "latenza_p95_ms": 68.764,
+          "latenza_n": 2694,
+          "tcp": {
+            "trasmessi": 85200,
+            "ritrasmessi": 0,
+            "percento": 0.0
+          }
+        }
+      ]
+    },
+    {
+      "profilo": "04",
+      "trasporto": "SRT",
+      "nome_prof": "lab_srt_p04",
+      "scenario": "srt_p04-r25",
+      "netem_prof": "delay 25ms",
+      "tc_sul_gw": "delay 25ms rate 10gbit limit 100000",
+      "rtt_aggiunto_ms": 50.0,
+      "latenza": {
+        "mediana_ms": 221.732,
+        "p95_ms": 226.03,
+        "n": 5401,
+        "da_prove_singole": false,
+        "solo_alcune": false
+      },
+      "prove_usate_dal_report": [
+        "srt_p04-r25_01",
+        "srt_p04-r25_02"
+      ],
+      "prove_escluse_dal_report": [],
+      "prove": [
+        {
+          "numero": 12,
+          "nome_prof": "lab_srt_p04_01",
+          "nome_file": "srt_p04-r25_01",
+          "profilo": "04",
+          "trasporto": "SRT",
+          "cartella": "srt_p04-r25_01_paziente_20261111_153247",
+          "frame_inviati": 2701,
+          "buttate": 0,
+          "img_s": 30.01,
+          "img_s_su_tutta_la_prova": false,
+          "durata_s": 91.43,
+          "motivo_fine": "durata",
+          "latenza_mediana_ms": 221.716,
+          "latenza_p95_ms": 225.589,
+          "latenza_n": 2701,
+          "srt": {
+            "sonde_ms": [
+              55.08,
+              53.8,
+              52.87
+            ],
+            "rtt_ms": 53.8,
+            "buffer_andata_ms": 134,
+            "buffer_ritorno_ms": 20,
+            "video_mandati": 73665.0,
+            "video_mancanti": 0.0,
+            "video_rimandati": 0.0,
+            "manca": []
+          }
+        },
+        {
+          "numero": 14,
+          "nome_prof": "lab_srt_p04_02",
+          "nome_file": "srt_p04-r25_02",
+          "profilo": "04",
+          "trasporto": "SRT",
+          "cartella": "srt_p04-r25_02_paziente_20261111_153652",
+          "frame_inviati": 2700,
+          "buttate": 0,
+          "img_s": 30.0,
+          "img_s_su_tutta_la_prova": false,
+          "durata_s": 91.42,
+          "motivo_fine": "durata",
+          "latenza_mediana_ms": 221.75,
+          "latenza_p95_ms": 226.543,
+          "latenza_n": 2700,
+          "srt": {
+            "sonde_ms": [
+              57.21,
+              53.49,
+              53.19
+            ],
+            "rtt_ms": 53.49,
+            "buffer_andata_ms": 134,
+            "buffer_ritorno_ms": 20,
+            "video_mandati": 72717.0,
+            "video_mancanti": 0.0,
+            "video_rimandati": 0.0,
+            "manca": []
+          }
+        }
+      ]
+    },
+    {
+      "profilo": "05",
+      "trasporto": "TCP",
+      "nome_prof": "lab_tcp_p05",
+      "scenario": "vid-onnx_p05-r50",
+      "netem_prof": "delay 50ms",
+      "tc_sul_gw": "delay 50ms rate 10gbit limit 100000",
+      "rtt_aggiunto_ms": 100.0,
+      "latenza": {
+        "mediana_ms": 115.575,
+        "p95_ms": 119.108,
+        "n": 5387,
+        "da_prove_singole": false,
+        "solo_alcune": false
+      },
+      "prove_usate_dal_report": [
+        "vid-onnx_p05-r50_01",
+        "vid-onnx_p05-r50_02"
+      ],
+      "prove_escluse_dal_report": [],
+      "prove": [
+        {
+          "numero": 15,
+          "nome_prof": "lab_tcp_p05_01",
+          "nome_file": "vid-onnx_p05-r50_01",
+          "profilo": "05",
+          "trasporto": "TCP",
+          "cartella": "vid-onnx_p05-r50_01_paziente_20261111_153857",
+          "frame_inviati": 2693,
+          "buttate": 4,
+          "img_s": 29.96,
+          "img_s_su_tutta_la_prova": false,
+          "durata_s": 91.08,
+          "motivo_fine": "durata",
+          "latenza_mediana_ms": 115.586,
+          "latenza_p95_ms": 119.219,
+          "latenza_n": 2693,
+          "tcp": {
+            "trasmessi": 87707,
+            "ritrasmessi": 0,
+            "percento": 0.0
+          }
+        },
+        {
+          "numero": 17,
+          "nome_prof": "lab_tcp_p05_02",
+          "nome_file": "vid-onnx_p05-r50_02",
+          "profilo": "05",
+          "trasporto": "TCP",
+          "cartella": "vid-onnx_p05-r50_02_paziente_20261111_154302",
+          "frame_inviati": 2694,
+          "buttate": 3,
+          "img_s": 29.98,
+          "img_s_su_tutta_la_prova": false,
+          "durata_s": 91.1,
+          "motivo_fine": "durata",
+          "latenza_mediana_ms": 115.567,
+          "latenza_p95_ms": 119.079,
+          "latenza_n": 2694,
+          "tcp": {
+            "trasmessi": 88090,
+            "ritrasmessi": 0,
+            "percento": 0.0
+          }
+        }
+      ]
+    },
+    {
+      "profilo": "05",
+      "trasporto": "SRT",
+      "nome_prof": "lab_srt_p05",
+      "scenario": "srt_p05-r50",
+      "netem_prof": "delay 50ms",
+      "tc_sul_gw": "delay 50ms rate 10gbit limit 100000",
+      "rtt_aggiunto_ms": 100.0,
+      "latenza": {
+        "mediana_ms": 395.44,
+        "p95_ms": 399.47,
+        "n": 5400,
+        "da_prove_singole": false,
+        "solo_alcune": false
+      },
+      "prove_usate_dal_report": [
+        "srt_p05-r50_01",
+        "srt_p05-r50_02"
+      ],
+      "prove_escluse_dal_report": [],
+      "prove": [
+        {
+          "numero": 16,
+          "nome_prof": "lab_srt_p05_01",
+          "nome_file": "srt_p05-r50_01",
+          "profilo": "05",
+          "trasporto": "SRT",
+          "cartella": "srt_p05-r50_01_paziente_20261111_154100",
+          "frame_inviati": 2700,
+          "buttate": 0,
+          "img_s": 30.01,
+          "img_s_su_tutta_la_prova": false,
+          "durata_s": 91.56,
+          "motivo_fine": "durata",
+          "latenza_mediana_ms": 394.921,
+          "latenza_p95_ms": 399.526,
+          "latenza_n": 2700,
+          "srt": {
+            "sonde_ms": [
+              106.08,
+              102.72,
+              102.82
+            ],
+            "rtt_ms": 102.82,
+            "buffer_andata_ms": 257,
+            "buffer_ritorno_ms": 20,
+            "video_mandati": 72339.0,
+            "video_mancanti": 0.0,
+            "video_rimandati": 0.0,
+            "manca": []
+          }
+        },
+        {
+          "numero": 18,
+          "nome_prof": "lab_srt_p05_02",
+          "nome_file": "srt_p05-r50_02",
+          "profilo": "05",
+          "trasporto": "SRT",
+          "cartella": "srt_p05-r50_02_paziente_20261111_154505",
+          "frame_inviati": 2700,
+          "buttate": 0,
+          "img_s": 30.0,
+          "img_s_su_tutta_la_prova": false,
+          "durata_s": 91.57,
+          "motivo_fine": "durata",
+          "latenza_mediana_ms": 395.915,
+          "latenza_p95_ms": 399.417,
+          "latenza_n": 2700,
+          "srt": {
+            "sonde_ms": [
+              106.99,
+              103.04,
+              102.75
+            ],
+            "rtt_ms": 103.04,
+            "buffer_andata_ms": 258,
+            "buffer_ritorno_ms": 20,
+            "video_mandati": 73441.0,
+            "video_mancanti": 0.0,
+            "video_rimandati": 0.0,
+            "manca": []
+          }
+        }
+      ]
+    },
+    {
+      "profilo": "06",
+      "trasporto": "TCP",
+      "nome_prof": "lab_tcp_p06",
+      "scenario": "vid-onnx_p06-r25j5",
+      "netem_prof": "delay 25ms 5ms distribution normal",
+      "tc_sul_gw": "delay 25ms 5ms distribution normal rate 10gbit limit 100000",
+      "rtt_aggiunto_ms": 50.0,
+      "latenza": {
+        "mediana_ms": 75.734,
+        "p95_ms": 85.568,
+        "n": 5388,
+        "da_prove_singole": false,
+        "solo_alcune": false
+      },
+      "prove_usate_dal_report": [
+        "vid-onnx_p06-r25j5_01",
+        "vid-onnx_p06-r25j5_02"
+      ],
+      "prove_escluse_dal_report": [],
+      "prove": [
+        {
+          "numero": 19,
+          "nome_prof": "lab_tcp_p06_01",
+          "nome_file": "vid-onnx_p06-r25j5_01",
+          "profilo": "06",
+          "trasporto": "TCP",
+          "cartella": "vid-onnx_p06-r25j5_01_paziente_20261111_154709",
+          "frame_inviati": 2694,
+          "buttate": 0,
+          "img_s": 30.01,
+          "img_s_su_tutta_la_prova": false,
+          "durata_s": 91.07,
+          "motivo_fine": "durata",
+          "latenza_mediana_ms": 75.591,
+          "latenza_p95_ms": 85.051,
+          "latenza_n": 2694,
+          "tcp": {
+            "trasmessi": 86829,
+            "ritrasmessi": 0,
+            "percento": 0.0
+          }
+        },
+        {
+          "numero": 21,
+          "nome_prof": "lab_tcp_p06_02",
+          "nome_file": "vid-onnx_p06-r25j5_02",
+          "profilo": "06",
+          "trasporto": "TCP",
+          "cartella": "vid-onnx_p06-r25j5_02_paziente_20261111_155114",
+          "frame_inviati": 2694,
+          "buttate": 0,
+          "img_s": 30.01,
+          "img_s_su_tutta_la_prova": false,
+          "durata_s": 91.07,
+          "motivo_fine": "durata",
+          "latenza_mediana_ms": 75.906,
+          "latenza_p95_ms": 85.999,
+          "latenza_n": 2694,
+          "tcp": {
+            "trasmessi": 88141,
+            "ritrasmessi": 0,
+            "percento": 0.0
+          }
+        }
+      ]
+    },
+    {
+      "profilo": "06",
+      "trasporto": "SRT",
+      "nome_prof": "lab_srt_p06",
+      "scenario": "srt_p06-r25j5",
+      "netem_prof": "delay 25ms 5ms distribution normal",
+      "tc_sul_gw": "delay 25ms 5ms distribution normal rate 10gbit limit 100000",
+      "rtt_aggiunto_ms": 50.0,
+      "latenza": {
+        "mediana_ms": 233.718,
+        "p95_ms": 245.164,
+        "n": 5401,
+        "da_prove_singole": false,
+        "solo_alcune": false
+      },
+      "prove_usate_dal_report": [
+        "srt_p06-r25j5_01",
+        "srt_p06-r25j5_02"
+      ],
+      "prove_escluse_dal_report": [],
+      "prove": [
+        {
+          "numero": 20,
+          "nome_prof": "lab_srt_p06_01",
+          "nome_file": "srt_p06-r25j5_01",
+          "profilo": "06",
+          "trasporto": "SRT",
+          "cartella": "srt_p06-r25j5_01_paziente_20261111_154912",
+          "frame_inviati": 2700,
+          "buttate": 0,
+          "img_s": 30.0,
+          "img_s_su_tutta_la_prova": false,
+          "durata_s": 91.41,
+          "motivo_fine": "durata",
+          "latenza_mediana_ms": 219.303,
+          "latenza_p95_ms": 227.632,
+          "latenza_n": 2700,
+          "srt": {
+            "sonde_ms": [
+              45.68,
+              50.82,
+              61.5
+            ],
+            "rtt_ms": 50.82,
+            "buffer_andata_ms": 127,
+            "buffer_ritorno_ms": 20,
+            "video_mandati": 71708.0,
+            "video_mancanti": 0.0,
+            "video_rimandati": 0.0,
+            "manca": []
+          }
+        },
+        {
+          "numero": 22,
+          "nome_prof": "lab_srt_p06_02",
+          "nome_file": "srt_p06-r25j5_02",
+          "profilo": "06",
+          "trasporto": "SRT",
+          "cartella": "srt_p06-r25j5_02_paziente_20261111_155317",
+          "frame_inviati": 2701,
+          "buttate": 0,
+          "img_s": 30.01,
+          "img_s_su_tutta_la_prova": false,
+          "durata_s": 91.43,
+          "motivo_fine": "durata",
+          "latenza_mediana_ms": 242.768,
+          "latenza_p95_ms": 246.506,
+          "latenza_n": 2701,
+          "srt": {
+            "sonde_ms": [
+              60.78,
+              61.23,
+              47.03
+            ],
+            "rtt_ms": 60.78,
+            "buffer_andata_ms": 152,
+            "buffer_ritorno_ms": 20,
+            "video_mandati": 74302.0,
+            "video_mancanti": 0.0,
+            "video_rimandati": 0.0,
+            "manca": []
+          }
+        }
+      ]
+    },
+    {
+      "profilo": "07",
+      "trasporto": "TCP",
+      "nome_prof": "lab_tcp_p07",
+      "scenario": "vid-onnx_p07-r25j10",
+      "netem_prof": "delay 25ms 10ms distribution normal",
+      "tc_sul_gw": "delay 25ms 10ms distribution normal rate 10gbit limit 100000",
+      "rtt_aggiunto_ms": 50.0,
+      "latenza": {
+        "mediana_ms": 90.397,
+        "p95_ms": 118.196,
+        "n": 5388,
+        "da_prove_singole": false,
+        "solo_alcune": false
+      },
+      "prove_usate_dal_report": [
+        "vid-onnx_p07-r25j10_01",
+        "vid-onnx_p07-r25j10_02"
+      ],
+      "prove_escluse_dal_report": [],
+      "prove": [
+        {
+          "numero": 23,
+          "nome_prof": "lab_tcp_p07_01",
+          "nome_file": "vid-onnx_p07-r25j10_01",
+          "profilo": "07",
+          "trasporto": "TCP",
+          "cartella": "vid-onnx_p07-r25j10_01_paziente_20261111_155522",
+          "frame_inviati": 2694,
+          "buttate": 1,
+          "img_s": 30.0,
+          "img_s_su_tutta_la_prova": false,
+          "durata_s": 91.1,
+          "motivo_fine": "durata",
+          "latenza_mediana_ms": 91.287,
+          "latenza_p95_ms": 120.596,
+          "latenza_n": 2694,
+          "tcp": {
+            "trasmessi": 85685,
+            "ritrasmessi": 0,
+            "percento": 0.0
+          }
+        },
+        {
+          "numero": 25,
+          "nome_prof": "lab_tcp_p07_02",
+          "nome_file": "vid-onnx_p07-r25j10_02",
+          "profilo": "07",
+          "trasporto": "TCP",
+          "cartella": "vid-onnx_p07-r25j10_02_paziente_20261111_155926",
+          "frame_inviati": 2694,
+          "buttate": 0,
+          "img_s": 30.01,
+          "img_s_su_tutta_la_prova": false,
+          "durata_s": 91.07,
+          "motivo_fine": "durata",
+          "latenza_mediana_ms": 89.612,
+          "latenza_p95_ms": 115.523,
+          "latenza_n": 2694,
+          "tcp": {
+            "trasmessi": 84713,
+            "ritrasmessi": 0,
+            "percento": 0.0
+          }
+        }
+      ]
+    },
+    {
+      "profilo": "07",
+      "trasporto": "SRT",
+      "nome_prof": "lab_srt_p07",
+      "scenario": "srt_p07-r25j10",
+      "netem_prof": "delay 25ms 10ms distribution normal",
+      "tc_sul_gw": "delay 25ms 10ms distribution normal rate 10gbit limit 100000",
+      "rtt_aggiunto_ms": 50.0,
+      "latenza": {
+        "mediana_ms": 244.84,
+        "p95_ms": 265.14,
+        "n": 5402,
+        "da_prove_singole": false,
+        "solo_alcune": false
+      },
+      "prove_usate_dal_report": [
+        "srt_p07-r25j10_01",
+        "srt_p07-r25j10_02"
+      ],
+      "prove_escluse_dal_report": [],
+      "prove": [
+        {
+          "numero": 24,
+          "nome_prof": "lab_srt_p07_01",
+          "nome_file": "srt_p07-r25j10_01",
+          "profilo": "07",
+          "trasporto": "SRT",
+          "cartella": "srt_p07-r25j10_01_paziente_20261111_155725",
+          "frame_inviati": 2701,
+          "buttate": 0,
+          "img_s": 30.01,
+          "img_s_su_tutta_la_prova": false,
+          "durata_s": 91.45,
+          "motivo_fine": "durata",
+          "latenza_mediana_ms": 261.392,
+          "latenza_p95_ms": 268.205,
+          "latenza_n": 2701,
+          "srt": {
+            "sonde_ms": [
+              63.85,
+              43.77,
+              68.35
+            ],
+            "rtt_ms": 63.85,
+            "buffer_andata_ms": 160,
+            "buffer_ritorno_ms": 20,
+            "video_mandati": 73612.0,
+            "video_mancanti": 0.0,
+            "video_rimandati": 0.0,
+            "manca": []
+          }
+        },
+        {
+          "numero": 26,
+          "nome_prof": "lab_srt_p07_02",
+          "nome_file": "srt_p07-r25j10_02",
+          "profilo": "07",
+          "trasporto": "SRT",
+          "cartella": "srt_p07-r25j10_02_paziente_20261111_160130",
+          "frame_inviati": 2701,
+          "buttate": 0,
+          "img_s": 30.0,
+          "img_s_su_tutta_la_prova": false,
+          "durata_s": 91.44,
+          "motivo_fine": "durata",
+          "latenza_mediana_ms": 225.529,
+          "latenza_p95_ms": 231.047,
+          "latenza_n": 2701,
+          "srt": {
+            "sonde_ms": [
+              66.7,
+              49.69,
+              45.27
+            ],
+            "rtt_ms": 49.69,
+            "buffer_andata_ms": 124,
+            "buffer_ritorno_ms": 20,
+            "video_mandati": 74230.0,
+            "video_mancanti": 0.0,
+            "video_rimandati": 0.0,
+            "manca": []
+          }
+        }
+      ]
+    },
+    {
+      "profilo": "08",
+      "trasporto": "TCP",
+      "nome_prof": "lab_tcp_p08",
+      "scenario": "vid-onnx_p08-r25j20",
+      "netem_prof": "delay 25ms 20ms distribution normal",
+      "tc_sul_gw": "delay 25ms 20ms distribution normal rate 10gbit limit 100000",
+      "rtt_aggiunto_ms": 50.0,
+      "latenza": {
+        "mediana_ms": 136.023,
+        "p95_ms": 174.779,
+        "n": 5382,
+        "da_prove_singole": false,
+        "solo_alcune": false
+      },
+      "prove_usate_dal_report": [
+        "vid-onnx_p08-r25j20_01",
+        "vid-onnx_p08-r25j20_02"
+      ],
+      "prove_escluse_dal_report": [],
+      "prove": [
+        {
+          "numero": 27,
+          "nome_prof": "lab_tcp_p08_01",
+          "nome_file": "vid-onnx_p08-r25j20_01",
+          "profilo": "08",
+          "trasporto": "TCP",
+          "cartella": "vid-onnx_p08-r25j20_01_paziente_20261111_160334",
+          "frame_inviati": 2692,
+          "buttate": 3,
+          "img_s": 29.98,
+          "img_s_su_tutta_la_prova": false,
+          "durata_s": 91.15,
+          "motivo_fine": "durata",
+          "latenza_mediana_ms": 136.509,
+          "latenza_p95_ms": 173.759,
+          "latenza_n": 2692,
+          "tcp": {
+            "trasmessi": 87008,
+            "ritrasmessi": 0,
+            "percento": 0.0
+          }
+        },
+        {
+          "numero": 29,
+          "nome_prof": "lab_tcp_p08_02",
+          "nome_file": "vid-onnx_p08-r25j20_02",
+          "profilo": "08",
+          "trasporto": "TCP",
+          "cartella": "vid-onnx_p08-r25j20_02_paziente_20261111_160739",
+          "frame_inviati": 2690,
+          "buttate": 3,
+          "img_s": 29.97,
+          "img_s_su_tutta_la_prova": false,
+          "durata_s": 91.09,
+          "motivo_fine": "durata",
+          "latenza_mediana_ms": 135.256,
+          "latenza_p95_ms": 175.257,
+          "latenza_n": 2690,
+          "tcp": {
+            "trasmessi": 86864,
+            "ritrasmessi": 0,
+            "percento": 0.0
+          }
+        }
+      ]
+    },
+    {
+      "profilo": "08",
+      "trasporto": "SRT",
+      "nome_prof": "lab_srt_p08",
+      "scenario": "srt_p08-r25j20",
+      "netem_prof": "delay 25ms 20ms distribution normal",
+      "tc_sul_gw": "delay 25ms 20ms distribution normal rate 10gbit limit 100000",
+      "rtt_aggiunto_ms": 50.0,
+      "latenza": {
+        "mediana_ms": 310.699,
+        "p95_ms": 336.092,
+        "n": 5402,
+        "da_prove_singole": false,
+        "solo_alcune": false
+      },
+      "prove_usate_dal_report": [
+        "srt_p08-r25j20_01",
+        "srt_p08-r25j20_02"
+      ],
+      "prove_escluse_dal_report": [],
+      "prove": [
+        {
+          "numero": 28,
+          "nome_prof": "lab_srt_p08_01",
+          "nome_file": "srt_p08-r25j20_01",
+          "profilo": "08",
+          "trasporto": "SRT",
+          "cartella": "srt_p08-r25j20_01_paziente_20261111_160538",
+          "frame_inviati": 2701,
+          "buttate": 0,
+          "img_s": 30.01,
+          "img_s_su_tutta_la_prova": false,
+          "durata_s": 91.51,
+          "motivo_fine": "durata",
+          "latenza_mediana_ms": 309.289,
+          "latenza_p95_ms": 323.148,
+          "latenza_n": 2701,
+          "srt": {
+            "sonde_ms": [
+              55.89,
+              72.45,
+              78.58
+            ],
+            "rtt_ms": 72.45,
+            "buffer_andata_ms": 181,
+            "buffer_ritorno_ms": 20,
+            "video_mandati": 74944.0,
+            "video_mancanti": 0.0,
+            "video_rimandati": 0.0,
+            "manca": []
+          }
+        },
+        {
+          "numero": 30,
+          "nome_prof": "lab_srt_p08_02",
+          "nome_file": "srt_p08-r25j20_02",
+          "profilo": "08",
+          "trasporto": "SRT",
+          "cartella": "srt_p08-r25j20_02_paziente_20261111_160942",
+          "frame_inviati": 2701,
+          "buttate": 0,
+          "img_s": 30.01,
+          "img_s_su_tutta_la_prova": false,
+          "durata_s": 91.54,
+          "motivo_fine": "durata",
+          "latenza_mediana_ms": 328.613,
+          "latenza_p95_ms": 342.661,
+          "latenza_n": 2701,
+          "srt": {
+            "sonde_ms": [
+              24.27,
+              86.21,
+              80.58
+            ],
+            "rtt_ms": 80.58,
+            "buffer_andata_ms": 201,
+            "buffer_ritorno_ms": 20,
+            "video_mandati": 73597.0,
+            "video_mancanti": 0.0,
+            "video_rimandati": 0.0,
+            "manca": []
+          }
+        }
+      ]
+    },
+    {
+      "profilo": "09",
+      "trasporto": "TCP",
+      "nome_prof": "lab_tcp_p09",
+      "scenario": "vid-onnx_p09-r25p01",
+      "netem_prof": "delay 25ms loss 0.1%",
+      "tc_sul_gw": "delay 25ms loss 0.1% rate 10gbit limit 100000",
+      "rtt_aggiunto_ms": 50.0,
+      "latenza": {
+        "mediana_ms": 67.664,
+        "p95_ms": 439.161,
+        "n": 5247,
+        "da_prove_singole": false,
+        "solo_alcune": false
+      },
+      "prove_usate_dal_report": [
+        "vid-onnx_p09-r25p01_01",
+        "vid-onnx_p09-r25p01_02"
+      ],
+      "prove_escluse_dal_report": [],
+      "prove": [
+        {
+          "numero": 35,
+          "nome_prof": "lab_tcp_p09_01",
+          "nome_file": "vid-onnx_p09-r25p01_01",
+          "profilo": "09",
+          "trasporto": "TCP",
+          "cartella": "vid-onnx_p09-r25p01_01_paziente_20261111_164137",
+          "frame_inviati": 2656,
+          "buttate": 38,
+          "img_s": 29.58,
+          "img_s_su_tutta_la_prova": false,
+          "durata_s": 91.25,
+          "motivo_fine": "durata",
+          "latenza_mediana_ms": 67.04,
+          "latenza_p95_ms": 322.16,
+          "latenza_n": 2656,
+          "tcp": {
+            "trasmessi": 79033,
+            "ritrasmessi": 49,
+            "percento": 0.061999
+          }
+        },
+        {
+          "numero": 37,
+          "nome_prof": "lab_tcp_p09_02",
+          "nome_file": "vid-onnx_p09-r25p01_02",
+          "profilo": "09",
+          "trasporto": "TCP",
+          "cartella": "vid-onnx_p09-r25p01_02_paziente_20261111_164542",
+          "frame_inviati": 2591,
+          "buttate": 103,
+          "img_s": 28.86,
+          "img_s_su_tutta_la_prova": false,
+          "durata_s": 91.16,
+          "motivo_fine": "durata",
+          "latenza_mediana_ms": 82.874,
+          "latenza_p95_ms": 472.716,
+          "latenza_n": 2591,
+          "tcp": {
+            "trasmessi": 76596,
+            "ritrasmessi": 68,
+            "percento": 0.088777
+          }
+        }
+      ]
+    },
+    {
+      "profilo": "09",
+      "trasporto": "SRT",
+      "nome_prof": "lab_srt_p09",
+      "scenario": "srt_p09-r25p01",
+      "netem_prof": "delay 25ms loss 0.1%",
+      "tc_sul_gw": "delay 25ms loss 0.1% rate 10gbit limit 100000",
+      "rtt_aggiunto_ms": 50.0,
+      "latenza": {
+        "mediana_ms": 222.195,
+        "p95_ms": 226.109,
+        "n": 5402,
+        "da_prove_singole": false,
+        "solo_alcune": false
+      },
+      "prove_usate_dal_report": [
+        "srt_p09-r25p01_01",
+        "srt_p09-r25p01_02"
+      ],
+      "prove_escluse_dal_report": [],
+      "prove": [
+        {
+          "numero": 36,
+          "nome_prof": "lab_srt_p09_01",
+          "nome_file": "srt_p09-r25p01_01",
+          "profilo": "09",
+          "trasporto": "SRT",
+          "cartella": "srt_p09-r25p01_01_paziente_20261111_164341",
+          "frame_inviati": 2701,
+          "buttate": 0,
+          "img_s": 30.01,
+          "img_s_su_tutta_la_prova": false,
+          "durata_s": 91.41,
+          "motivo_fine": "durata",
+          "latenza_mediana_ms": 222.64,
+          "latenza_p95_ms": 226.475,
+          "latenza_n": 2701,
+          "srt": {
+            "sonde_ms": [
+              54.38,
+              53.33,
+              53.82
+            ],
+            "rtt_ms": 53.82,
+            "buffer_andata_ms": 135,
+            "buffer_ritorno_ms": 20,
+            "video_mandati": 67444.0,
+            "video_mancanti": 70.0,
+            "video_rimandati": 140.0,
+            "manca": []
+          }
+        },
+        {
+          "numero": 38,
+          "nome_prof": "lab_srt_p09_02",
+          "nome_file": "srt_p09-r25p01_02",
+          "profilo": "09",
+          "trasporto": "SRT",
+          "cartella": "srt_p09-r25p01_02_paziente_20261111_164745",
+          "frame_inviati": 2701,
+          "buttate": 0,
+          "img_s": 30.01,
+          "img_s_su_tutta_la_prova": false,
+          "durata_s": 91.41,
+          "motivo_fine": "durata",
+          "latenza_mediana_ms": 221.6,
+          "latenza_p95_ms": 225.677,
+          "latenza_n": 2701,
+          "srt": {
+            "sonde_ms": [
+              54.13,
+              53.78,
+              53.42
+            ],
+            "rtt_ms": 53.78,
+            "buffer_andata_ms": 134,
+            "buffer_ritorno_ms": 20,
+            "video_mandati": 64729.0,
+            "video_mancanti": 69.0,
+            "video_rimandati": 136.0,
+            "manca": []
+          }
+        }
+      ]
+    },
+    {
+      "profilo": "10",
+      "trasporto": "TCP",
+      "nome_prof": "lab_tcp_p10",
+      "scenario": "vid-onnx_p10-r25p05",
+      "netem_prof": "delay 25ms loss 0.5%",
+      "tc_sul_gw": "delay 25ms loss 0.5% rate 10gbit limit 100000",
+      "rtt_aggiunto_ms": 50.0,
+      "latenza": {
+        "mediana_ms": 284.168,
+        "p95_ms": 601.322,
+        "n": 2781,
+        "da_prove_singole": false,
+        "solo_alcune": false
+      },
+      "prove_usate_dal_report": [
+        "vid-onnx_p10-r25p05_01",
+        "vid-onnx_p10-r25p05_02"
+      ],
+      "prove_escluse_dal_report": [],
+      "prove": [
+        {
+          "numero": 39,
+          "nome_prof": "lab_tcp_p10_01",
+          "nome_file": "vid-onnx_p10-r25p05_01",
+          "profilo": "10",
+          "trasporto": "TCP",
+          "cartella": "vid-onnx_p10-r25p05_01_paziente_20261111_164950",
+          "frame_inviati": 1367,
+          "buttate": 1324,
+          "img_s": 15.22,
+          "img_s_su_tutta_la_prova": false,
+          "durata_s": 91.18,
+          "motivo_fine": "durata",
+          "latenza_mediana_ms": 392.251,
+          "latenza_p95_ms": 656.554,
+          "latenza_n": 1367,
+          "tcp": {
+            "trasmessi": 44542,
+            "ritrasmessi": 178,
+            "percento": 0.399623
+          }
+        },
+        {
+          "numero": 41,
+          "nome_prof": "lab_tcp_p10_02",
+          "nome_file": "vid-onnx_p10-r25p05_02",
+          "profilo": "10",
+          "trasporto": "TCP",
+          "cartella": "vid-onnx_p10-r25p05_02_paziente_20261111_165355",
+          "frame_inviati": 1414,
+          "buttate": 1278,
+          "img_s": 15.77,
+          "img_s_su_tutta_la_prova": false,
+          "durata_s": 91.08,
+          "motivo_fine": "durata",
+          "latenza_mediana_ms": 204.362,
+          "latenza_p95_ms": 370.519,
+          "latenza_n": 1414,
+          "tcp": {
+            "trasmessi": 47836,
+            "ritrasmessi": 163,
+            "percento": 0.340748
+          }
+        }
+      ]
+    },
+    {
+      "profilo": "10",
+      "trasporto": "SRT",
+      "nome_prof": "lab_srt_p10",
+      "scenario": "srt_p10-r25p05",
+      "netem_prof": "delay 25ms loss 0.5%",
+      "tc_sul_gw": "delay 25ms loss 0.5% rate 10gbit limit 100000",
+      "rtt_aggiunto_ms": 50.0,
+      "latenza": {
+        "mediana_ms": 220.572,
+        "p95_ms": 225.13,
+        "n": 5402,
+        "da_prove_singole": false,
+        "solo_alcune": false
+      },
+      "prove_usate_dal_report": [
+        "srt_p10-r25p05_01",
+        "srt_p10-r25p05_02"
+      ],
+      "prove_escluse_dal_report": [],
+      "prove": [
+        {
+          "numero": 40,
+          "nome_prof": "lab_srt_p10_01",
+          "nome_file": "srt_p10-r25p05_01",
+          "profilo": "10",
+          "trasporto": "SRT",
+          "cartella": "srt_p10-r25p05_01_paziente_20261111_165153",
+          "frame_inviati": 2700,
+          "buttate": 0,
+          "img_s": 30.0,
+          "img_s_su_tutta_la_prova": false,
+          "durata_s": 91.39,
+          "motivo_fine": "durata",
+          "latenza_mediana_ms": 220.547,
+          "latenza_p95_ms": 224.536,
+          "latenza_n": 2700,
+          "srt": {
+            "sonde_ms": [
+              54.82,
+              53.35,
+              53.2
+            ],
+            "rtt_ms": 53.35,
+            "buffer_andata_ms": 133,
+            "buffer_ritorno_ms": 20,
+            "video_mandati": 67886.0,
+            "video_mancanti": 336.0,
+            "video_rimandati": 670.0,
+            "manca": []
+          }
+        },
+        {
+          "numero": 42,
+          "nome_prof": "lab_srt_p10_02",
+          "nome_file": "srt_p10-r25p05_02",
+          "profilo": "10",
+          "trasporto": "SRT",
+          "cartella": "srt_p10-r25p05_02_paziente_20261111_165558",
+          "frame_inviati": 2702,
+          "buttate": 0,
+          "img_s": 30.01,
+          "img_s_su_tutta_la_prova": false,
+          "durata_s": 91.45,
+          "motivo_fine": "durata",
+          "latenza_mediana_ms": 220.6,
+          "latenza_p95_ms": 226.12,
+          "latenza_n": 2702,
+          "srt": {
+            "sonde_ms": [
+              54.55,
+              53.31,
+              52.64
+            ],
+            "rtt_ms": 53.31,
+            "buffer_andata_ms": 133,
+            "buffer_ritorno_ms": 20,
+            "video_mandati": 67876.0,
+            "video_mancanti": 326.0,
+            "video_rimandati": 657.0,
+            "manca": []
+          }
+        }
+      ]
+    },
+    {
+      "profilo": "11",
+      "trasporto": "TCP",
+      "nome_prof": "lab_tcp_p11",
+      "scenario": "vid-onnx_p11-r25p1",
+      "netem_prof": "delay 25ms loss 1%",
+      "tc_sul_gw": "delay 25ms loss 1% rate 10gbit limit 100000",
+      "rtt_aggiunto_ms": 50.0,
+      "latenza": {
+        "mediana_ms": 502.561,
+        "p95_ms": 1036.099,
+        "n": 2160,
+        "da_prove_singole": false,
+        "solo_alcune": false
+      },
+      "prove_usate_dal_report": [
+        "vid-onnx_p11-r25p1_01",
+        "vid-onnx_p11-r25p1_02"
+      ],
+      "prove_escluse_dal_report": [],
+      "prove": [
+        {
+          "numero": 43,
+          "nome_prof": "lab_tcp_p11_01",
+          "nome_file": "vid-onnx_p11-r25p1_01",
+          "profilo": "11",
+          "trasporto": "TCP",
+          "cartella": "vid-onnx_p11-r25p1_01_paziente_20261111_165802",
+          "frame_inviati": 1066,
+          "buttate": 1628,
+          "img_s": 11.87,
+          "img_s_su_tutta_la_prova": false,
+          "durata_s": 91.05,
+          "motivo_fine": "durata",
+          "latenza_mediana_ms": 361.799,
+          "latenza_p95_ms": 522.817,
+          "latenza_n": 1066,
+          "tcp": {
+            "trasmessi": 36713,
+            "ritrasmessi": 238,
+            "percento": 0.648272
+          }
+        },
+        {
+          "numero": 45,
+          "nome_prof": "lab_tcp_p11_02",
+          "nome_file": "vid-onnx_p11-r25p1_02",
+          "profilo": "11",
+          "trasporto": "TCP",
+          "cartella": "vid-onnx_p11-r25p1_02_paziente_20261111_170207",
+          "frame_inviati": 1094,
+          "buttate": 1599,
+          "img_s": 12.18,
+          "img_s_su_tutta_la_prova": false,
+          "durata_s": 91.06,
+          "motivo_fine": "durata",
+          "latenza_mediana_ms": 811.414,
+          "latenza_p95_ms": 1100.497,
+          "latenza_n": 1094,
+          "tcp": {
+            "trasmessi": 37672,
+            "ritrasmessi": 244,
+            "percento": 0.647696
+          }
+        }
+      ]
+    },
+    {
+      "profilo": "11",
+      "trasporto": "SRT",
+      "nome_prof": "lab_srt_p11",
+      "scenario": "srt_p11-r25p1",
+      "netem_prof": "delay 25ms loss 1%",
+      "tc_sul_gw": "delay 25ms loss 1% rate 10gbit limit 100000",
+      "rtt_aggiunto_ms": 50.0,
+      "latenza": {
+        "mediana_ms": 220.553,
+        "p95_ms": 225.592,
+        "n": 5401,
+        "da_prove_singole": false,
+        "solo_alcune": false
+      },
+      "prove_usate_dal_report": [
+        "srt_p11-r25p1_01",
+        "srt_p11-r25p1_02"
+      ],
+      "prove_escluse_dal_report": [],
+      "prove": [
+        {
+          "numero": 44,
+          "nome_prof": "lab_srt_p11_01",
+          "nome_file": "srt_p11-r25p1_01",
+          "profilo": "11",
+          "trasporto": "SRT",
+          "cartella": "srt_p11-r25p1_01_paziente_20261111_170006",
+          "frame_inviati": 2700,
+          "buttate": 0,
+          "img_s": 30.0,
+          "img_s_su_tutta_la_prova": false,
+          "durata_s": 91.4,
+          "motivo_fine": "durata",
+          "latenza_mediana_ms": 220.658,
+          "latenza_p95_ms": 226.229,
+          "latenza_n": 2700,
+          "srt": {
+            "sonde_ms": [
+              54.51,
+              53.39,
+              53.11
+            ],
+            "rtt_ms": 53.39,
+            "buffer_andata_ms": 133,
+            "buffer_ritorno_ms": 20,
+            "video_mandati": 68558.0,
+            "video_mancanti": 691.0,
+            "video_rimandati": 1385.0,
+            "manca": []
+          }
+        },
+        {
+          "numero": 46,
+          "nome_prof": "lab_srt_p11_02",
+          "nome_file": "srt_p11-r25p1_02",
+          "profilo": "11",
+          "trasporto": "SRT",
+          "cartella": "srt_p11-r25p1_02_paziente_20261111_170411",
+          "frame_inviati": 2701,
+          "buttate": 0,
+          "img_s": 30.0,
+          "img_s_su_tutta_la_prova": false,
+          "durata_s": 91.43,
+          "motivo_fine": "durata",
+          "latenza_mediana_ms": 220.455,
+          "latenza_p95_ms": 224.774,
+          "latenza_n": 2701,
+          "srt": {
+            "sonde_ms": [
+              54.21,
+              53.37,
+              52.99
+            ],
+            "rtt_ms": 53.37,
+            "buffer_andata_ms": 133,
+            "buffer_ritorno_ms": 20,
+            "video_mandati": 68710.0,
+            "video_mancanti": 687.0,
+            "video_rimandati": 1373.0,
+            "manca": []
+          }
+        }
+      ]
+    },
+    {
+      "profilo": "12",
+      "trasporto": "TCP",
+      "nome_prof": "lab_tcp_p12",
+      "scenario": "vid-onnx_p12-r25p2",
+      "netem_prof": "delay 25ms loss 2%",
+      "tc_sul_gw": "delay 25ms loss 2% rate 10gbit limit 100000",
+      "rtt_aggiunto_ms": 50.0,
+      "latenza": {
+        "mediana_ms": 474.644,
+        "p95_ms": 664.49,
+        "n": 1758,
+        "da_prove_singole": false,
+        "solo_alcune": false
+      },
+      "prove_usate_dal_report": [
+        "vid-onnx_p12-r25p2_01",
+        "vid-onnx_p12-r25p2_02"
+      ],
+      "prove_escluse_dal_report": [],
+      "prove": [
+        {
+          "numero": 47,
+          "nome_prof": "lab_tcp_p12_01",
+          "nome_file": "vid-onnx_p12-r25p2_01",
+          "profilo": "12",
+          "trasporto": "TCP",
+          "cartella": "vid-onnx_p12-r25p2_01_paziente_20261111_170615",
+          "frame_inviati": 844,
+          "buttate": 1849,
+          "img_s": 9.4,
+          "img_s_su_tutta_la_prova": false,
+          "durata_s": 91.0,
+          "motivo_fine": "durata",
+          "latenza_mediana_ms": 488.72,
+          "latenza_p95_ms": 688.888,
+          "latenza_n": 844,
+          "tcp": {
+            "trasmessi": 30236,
+            "ritrasmessi": 408,
+            "percento": 1.349385
+          }
+        },
+        {
+          "numero": 49,
+          "nome_prof": "lab_tcp_p12_02",
+          "nome_file": "vid-onnx_p12-r25p2_02",
+          "profilo": "12",
+          "trasporto": "TCP",
+          "cartella": "vid-onnx_p12-r25p2_02_paziente_20261111_171020",
+          "frame_inviati": 914,
+          "buttate": 1780,
+          "img_s": 10.17,
+          "img_s_su_tutta_la_prova": false,
+          "durata_s": 91.09,
+          "motivo_fine": "durata",
+          "latenza_mediana_ms": 471.993,
+          "latenza_p95_ms": 650.158,
+          "latenza_n": 914,
+          "tcp": {
+            "trasmessi": 31280,
+            "ritrasmessi": 420,
+            "percento": 1.342711
+          }
+        }
+      ]
+    },
+    {
+      "profilo": "12",
+      "trasporto": "SRT",
+      "nome_prof": "lab_srt_p12",
+      "scenario": "srt_p12-r25p2",
+      "netem_prof": "delay 25ms loss 2%",
+      "tc_sul_gw": "delay 25ms loss 2% rate 10gbit limit 100000",
+      "rtt_aggiunto_ms": 50.0,
+      "latenza": {
+        "mediana_ms": 220.378,
+        "p95_ms": 233.9,
+        "n": 5403,
+        "da_prove_singole": false,
+        "solo_alcune": false
+      },
+      "prove_usate_dal_report": [
+        "srt_p12-r25p2_01",
+        "srt_p12-r25p2_02"
+      ],
+      "prove_escluse_dal_report": [],
+      "prove": [
+        {
+          "numero": 48,
+          "nome_prof": "lab_srt_p12_01",
+          "nome_file": "srt_p12-r25p2_01",
+          "profilo": "12",
+          "trasporto": "SRT",
+          "cartella": "srt_p12-r25p2_01_paziente_20261111_170830",
+          "frame_inviati": 2701,
+          "buttate": 0,
+          "img_s": 30.0,
+          "img_s_su_tutta_la_prova": false,
+          "durata_s": 91.46,
+          "motivo_fine": "durata",
+          "latenza_mediana_ms": 219.991,
+          "latenza_p95_ms": 232.592,
+          "latenza_n": 2701,
+          "srt": {
+            "sonde_ms": [
+              52.9,
+              52.69,
+              52.7
+            ],
+            "rtt_ms": 52.7,
+            "buffer_andata_ms": 132,
+            "buffer_ritorno_ms": 20,
+            "video_mandati": 67667.0,
+            "video_mancanti": 1383.0,
+            "video_rimandati": 2816.0,
+            "manca": []
+          }
+        },
+        {
+          "numero": 50,
+          "nome_prof": "lab_srt_p12_02",
+          "nome_file": "srt_p12-r25p2_02",
+          "profilo": "12",
+          "trasporto": "SRT",
+          "cartella": "srt_p12-r25p2_02_paziente_20261111_171223",
+          "frame_inviati": 2702,
+          "buttate": 0,
+          "img_s": 30.01,
+          "img_s_su_tutta_la_prova": false,
+          "durata_s": 91.45,
+          "motivo_fine": "durata",
+          "latenza_mediana_ms": 220.737,
+          "latenza_p95_ms": 234.898,
+          "latenza_n": 2702,
+          "srt": {
+            "sonde_ms": [
+              54.4,
+              52.71,
+              53.24
+            ],
+            "rtt_ms": 53.24,
+            "buffer_andata_ms": 133,
+            "buffer_ritorno_ms": 20,
+            "video_mandati": 65509.0,
+            "video_mancanti": 1282.0,
+            "video_rimandati": 2606.0,
+            "manca": []
+          }
+        }
+      ]
+    },
+    {
+      "profilo": "13",
+      "trasporto": "TCP",
+      "nome_prof": "lab_tcp_p13",
+      "scenario": "vid-onnx_p13-r25ge1",
+      "netem_prof": "delay 25ms loss gemodel 1% 30% 70% 0.1%",
+      "tc_sul_gw": "delay 25ms loss gemodel 1% 30% 70% 0.1% rate 10gbit limit 100000",
+      "rtt_aggiunto_ms": 50.0,
+      "latenza": {
+        "mediana_ms": 434.78,
+        "p95_ms": 818.443,
+        "n": 2026,
+        "da_prove_singole": false,
+        "solo_alcune": false
+      },
+      "prove_usate_dal_report": [
+        "vid-onnx_p13-r25ge1_01",
+        "vid-onnx_p13-r25ge1_02"
+      ],
+      "prove_escluse_dal_report": [],
+      "prove": [
+        {
+          "numero": 51,
+          "nome_prof": "lab_tcp_p13_01",
+          "nome_file": "vid-onnx_p13-r25ge1_01",
+          "profilo": "13",
+          "trasporto": "TCP",
+          "cartella": "vid-onnx_p13-r25ge1_01_paziente_20261111_171427",
+          "frame_inviati": 988,
+          "buttate": 1704,
+          "img_s": 11.0,
+          "img_s_su_tutta_la_prova": false,
+          "durata_s": 91.15,
+          "motivo_fine": "durata",
+          "latenza_mediana_ms": 509.547,
+          "latenza_p95_ms": 915.754,
+          "latenza_n": 988,
+          "tcp": {
+            "trasmessi": 34745,
+            "ritrasmessi": 532,
+            "percento": 1.531156
+          }
+        },
+        {
+          "numero": 53,
+          "nome_prof": "lab_tcp_p13_02",
+          "nome_file": "vid-onnx_p13-r25ge1_02",
+          "profilo": "13",
+          "trasporto": "TCP",
+          "cartella": "vid-onnx_p13-r25ge1_02_paziente_20261111_171832",
+          "frame_inviati": 1038,
+          "buttate": 1654,
+          "img_s": 11.57,
+          "img_s_su_tutta_la_prova": false,
+          "durata_s": 91.13,
+          "motivo_fine": "durata",
+          "latenza_mediana_ms": 397.894,
+          "latenza_p95_ms": 663.067,
+          "latenza_n": 1038,
+          "tcp": {
+            "trasmessi": 35384,
+            "ritrasmessi": 542,
+            "percento": 1.531766
+          }
+        }
+      ]
+    },
+    {
+      "profilo": "13",
+      "trasporto": "SRT",
+      "nome_prof": "lab_srt_p13",
+      "scenario": "srt_p13-r25ge1",
+      "netem_prof": "delay 25ms loss gemodel 1% 30% 70% 0.1%",
+      "tc_sul_gw": "delay 25ms loss gemodel 1% 30% 70% 0.1% rate 10gbit limit 100000",
+      "rtt_aggiunto_ms": 50.0,
+      "latenza": {
+        "mediana_ms": 221.68,
+        "p95_ms": 235.067,
+        "n": 5402,
+        "da_prove_singole": false,
+        "solo_alcune": false
+      },
+      "prove_usate_dal_report": [
+        "srt_p13-r25ge1_01",
+        "srt_p13-r25ge1_02"
+      ],
+      "prove_escluse_dal_report": [],
+      "prove": [
+        {
+          "numero": 52,
+          "nome_prof": "lab_srt_p13_01",
+          "nome_file": "srt_p13-r25ge1_01",
+          "profilo": "13",
+          "trasporto": "SRT",
+          "cartella": "srt_p13-r25ge1_01_paziente_20261111_171631",
+          "frame_inviati": 2701,
+          "buttate": 0,
+          "img_s": 30.01,
+          "img_s_su_tutta_la_prova": false,
+          "durata_s": 91.42,
+          "motivo_fine": "durata",
+          "latenza_mediana_ms": 221.484,
+          "latenza_p95_ms": 234.202,
+          "latenza_n": 2701,
+          "srt": {
+            "sonde_ms": [
+              54.34,
+              53.65,
+              53.33
+            ],
+            "rtt_ms": 53.65,
+            "buffer_andata_ms": 134,
+            "buffer_ritorno_ms": 20,
+            "video_mandati": 65376.0,
+            "video_mancanti": 1543.0,
+            "video_rimandati": 3197.0,
+            "manca": []
+          }
+        },
+        {
+          "numero": 54,
+          "nome_prof": "lab_srt_p13_02",
+          "nome_file": "srt_p13-r25ge1_02",
+          "profilo": "13",
+          "trasporto": "SRT",
+          "cartella": "srt_p13-r25ge1_02_paziente_20261111_172036",
+          "frame_inviati": 2701,
+          "buttate": 0,
+          "img_s": 30.01,
+          "img_s_su_tutta_la_prova": false,
+          "durata_s": 101.05,
+          "motivo_fine": "durata",
+          "latenza_mediana_ms": 221.94,
+          "latenza_p95_ms": 236.023,
+          "latenza_n": 2701,
+          "srt": {
+            "sonde_ms": [
+              54.12,
+              53.71,
+              53.55
+            ],
+            "rtt_ms": 53.71,
+            "buffer_andata_ms": 134,
+            "buffer_ritorno_ms": 20,
+            "video_mandati": 66015.0,
+            "video_mancanti": 1440.0,
+            "video_rimandati": 2996.0,
+            "manca": []
+          }
+        }
+      ]
+    },
+    {
+      "profilo": "14",
+      "trasporto": "TCP",
+      "nome_prof": "lab_tcp_p14",
+      "scenario": "vid-onnx_p14-r25ge2",
+      "netem_prof": "delay 25ms loss gemodel 2% 20% 70% 0.1%",
+      "tc_sul_gw": "delay 25ms loss gemodel 2% 20% 70% 0.1% rate 10gbit limit 100000",
+      "rtt_aggiunto_ms": 50.0,
+      "latenza": {
+        "mediana_ms": 642.502,
+        "p95_ms": 3323.328,
+        "n": 205,
+        "da_prove_singole": true
+      },
+      "prove_usate_dal_report": [],
+      "prove_escluse_dal_report": [
+        [
+          "vid-onnx_p14-r25ge2_01",
+          "prova finita prima del tempo (motivo: server)"
+        ],
+        [
+          "vid-onnx_p14-r25ge2_02",
+          "prova finita prima del tempo (motivo: server)"
+        ]
+      ],
+      "prove": [
+        {
+          "numero": 55,
+          "nome_prof": "lab_tcp_p14_01",
+          "nome_file": "vid-onnx_p14-r25ge2_01",
+          "profilo": "14",
+          "trasporto": "TCP",
+          "cartella": "vid-onnx_p14-r25ge2_01_paziente_20261111_172241",
+          "frame_inviati": 153,
+          "buttate": 1358,
+          "img_s": 3.02,
+          "img_s_su_tutta_la_prova": true,
+          "durata_s": 50.62,
+          "motivo_fine": "server",
+          "latenza_mediana_ms": 830.628,
+          "latenza_p95_ms": 3323.328,
+          "latenza_n": 148,
+          "tcp": {
+            "trasmessi": 8433,
+            "ritrasmessi": 271,
+            "percento": 3.213566
+          }
+        },
+        {
+          "numero": 57,
+          "nome_prof": "lab_tcp_p14_02",
+          "nome_file": "vid-onnx_p14-r25ge2_02",
+          "profilo": "14",
+          "trasporto": "TCP",
+          "cartella": "vid-onnx_p14-r25ge2_02_paziente_20261111_173057",
+          "frame_inviati": 61,
+          "buttate": 460,
+          "img_s": 3.42,
+          "img_s_su_tutta_la_prova": true,
+          "durata_s": 17.85,
+          "motivo_fine": "server",
+          "latenza_mediana_ms": 454.375,
+          "latenza_p95_ms": 1545.859,
+          "latenza_n": 57,
+          "tcp": {
+            "trasmessi": 2848,
+            "ritrasmessi": 110,
+            "percento": 3.86236
+          }
+        }
+      ]
+    },
+    {
+      "profilo": "14",
+      "trasporto": "SRT",
+      "nome_prof": "lab_srt_p14",
+      "scenario": "srt_p14-r25ge2",
+      "netem_prof": "delay 25ms loss gemodel 2% 20% 70% 0.1%",
+      "tc_sul_gw": "delay 25ms loss gemodel 2% 20% 70% 0.1% rate 10gbit limit 100000",
+      "rtt_aggiunto_ms": 50.0,
+      "latenza": {
+        "mediana_ms": 222.604,
+        "p95_ms": 282.563,
+        "n": 5402,
+        "da_prove_singole": false,
+        "solo_alcune": false
+      },
+      "prove_usate_dal_report": [
+        "srt_p14-r25ge2_01",
+        "srt_p14-r25ge2_02"
+      ],
+      "prove_escluse_dal_report": [],
+      "prove": [
+        {
+          "numero": 56,
+          "nome_prof": "lab_srt_p14_01",
+          "nome_file": "srt_p14-r25ge2_01",
+          "profilo": "14",
+          "trasporto": "SRT",
+          "cartella": "srt_p14-r25ge2_01_paziente_20261111_172855",
+          "frame_inviati": 2701,
+          "buttate": 0,
+          "img_s": 30.0,
+          "img_s_su_tutta_la_prova": false,
+          "durata_s": 91.43,
+          "motivo_fine": "durata",
+          "latenza_mediana_ms": 222.854,
+          "latenza_p95_ms": 295.723,
+          "latenza_n": 2701,
+          "srt": {
+            "sonde_ms": [
+              54.47,
+              53.82,
+              53.42
+            ],
+            "rtt_ms": 53.82,
+            "buffer_andata_ms": 135,
+            "buffer_ritorno_ms": 20,
+            "video_mandati": 64682.0,
+            "video_mancanti": 4111.0,
+            "video_rimandati": 8845.0,
+            "manca": []
+          }
+        },
+        {
+          "numero": 58,
+          "nome_prof": "lab_srt_p14_02",
+          "nome_file": "srt_p14-r25ge2_02",
+          "profilo": "14",
+          "trasporto": "SRT",
+          "cartella": "srt_p14-r25ge2_02_paziente_20261111_173600",
+          "frame_inviati": 2701,
+          "buttate": 0,
+          "img_s": 30.01,
+          "img_s_su_tutta_la_prova": false,
+          "durata_s": 91.47,
+          "motivo_fine": "durata",
+          "latenza_mediana_ms": 222.277,
+          "latenza_p95_ms": 269.7,
+          "latenza_n": 2701,
+          "srt": {
+            "sonde_ms": [
+              54.4,
+              53.44,
+              52.91
+            ],
+            "rtt_ms": 53.44,
+            "buffer_andata_ms": 134,
+            "buffer_ritorno_ms": 20,
+            "video_mandati": 63788.0,
+            "video_mancanti": 4158.0,
+            "video_rimandati": 8820.0,
+            "manca": []
+          }
+        }
+      ]
+    },
+    {
+      "profilo": "15",
+      "trasporto": "TCP",
+      "nome_prof": "lab_tcp_p15",
+      "scenario": "vid-onnx_p15-r25b20",
+      "netem_prof": "delay 25ms rate 20mbit",
+      "tc_sul_gw": "delay 25ms rate 20mbit limit 283",
+      "rtt_aggiunto_ms": 50.0,
+      "latenza": {
+        "mediana_ms": 78.313,
+        "p95_ms": 81.462,
+        "n": 5387,
+        "da_prove_singole": false,
+        "solo_alcune": false
+      },
+      "prove_usate_dal_report": [
+        "vid-onnx_p15-r25b20_01",
+        "vid-onnx_p15-r25b20_02"
+      ],
+      "prove_escluse_dal_report": [],
+      "prove": [
+        {
+          "numero": 59,
+          "nome_prof": "lab_tcp_p15_01",
+          "nome_file": "vid-onnx_p15-r25b20_01",
+          "profilo": "15",
+          "trasporto": "TCP",
+          "cartella": "vid-onnx_p15-r25b20_01_paziente_20261111_173806",
+          "frame_inviati": 2693,
+          "buttate": 0,
+          "img_s": 30.01,
+          "img_s_su_tutta_la_prova": false,
+          "durata_s": 91.06,
+          "motivo_fine": "durata",
+          "latenza_mediana_ms": 77.797,
+          "latenza_p95_ms": 81.754,
+          "latenza_n": 2693,
+          "tcp": {
+            "trasmessi": 78536,
+            "ritrasmessi": 1,
+            "percento": 0.001273
+          }
+        },
+        {
+          "numero": 61,
+          "nome_prof": "lab_tcp_p15_02",
+          "nome_file": "vid-onnx_p15-r25b20_02",
+          "profilo": "15",
+          "trasporto": "TCP",
+          "cartella": "vid-onnx_p15-r25b20_02_paziente_20261111_174210",
+          "frame_inviati": 2694,
+          "buttate": 0,
+          "img_s": 30.01,
+          "img_s_su_tutta_la_prova": false,
+          "durata_s": 91.09,
+          "motivo_fine": "durata",
+          "latenza_mediana_ms": 78.699,
+          "latenza_p95_ms": 81.094,
+          "latenza_n": 2694,
+          "tcp": {
+            "trasmessi": 82878,
+            "ritrasmessi": 0,
+            "percento": 0.0
+          }
+        }
+      ]
+    },
+    {
+      "profilo": "15",
+      "trasporto": "SRT",
+      "nome_prof": "lab_srt_p15",
+      "scenario": "srt_p15-r25b20",
+      "netem_prof": "delay 25ms rate 20mbit",
+      "tc_sul_gw": "delay 25ms rate 20mbit limit 283",
+      "rtt_aggiunto_ms": 50.0,
+      "latenza": {
+        "mediana_ms": 223.824,
+        "p95_ms": 227.266,
+        "n": 5400,
+        "da_prove_singole": false,
+        "solo_alcune": false
+      },
+      "prove_usate_dal_report": [
+        "srt_p15-r25b20_01",
+        "srt_p15-r25b20_02"
+      ],
+      "prove_escluse_dal_report": [],
+      "prove": [
+        {
+          "numero": 60,
+          "nome_prof": "lab_srt_p15_01",
+          "nome_file": "srt_p15-r25b20_01",
+          "profilo": "15",
+          "trasporto": "SRT",
+          "cartella": "srt_p15-r25b20_01_paziente_20261111_174009",
+          "frame_inviati": 2700,
+          "buttate": 0,
+          "img_s": 30.0,
+          "img_s_su_tutta_la_prova": false,
+          "durata_s": 91.4,
+          "motivo_fine": "durata",
+          "latenza_mediana_ms": 222.636,
+          "latenza_p95_ms": 226.423,
+          "latenza_n": 2700,
+          "srt": {
+            "sonde_ms": [
+              54.29,
+              52.68,
+              53.33
+            ],
+            "rtt_ms": 53.33,
+            "buffer_andata_ms": 133,
+            "buffer_ritorno_ms": 20,
+            "video_mandati": 66861.0,
+            "video_mancanti": 0.0,
+            "video_rimandati": 0.0,
+            "manca": []
+          }
+        },
+        {
+          "numero": 62,
+          "nome_prof": "lab_srt_p15_02",
+          "nome_file": "srt_p15-r25b20_02",
+          "profilo": "15",
+          "trasporto": "SRT",
+          "cartella": "srt_p15-r25b20_02_paziente_20261111_174414",
+          "frame_inviati": 2700,
+          "buttate": 0,
+          "img_s": 30.0,
+          "img_s_su_tutta_la_prova": false,
+          "durata_s": 91.42,
+          "motivo_fine": "durata",
+          "latenza_mediana_ms": 224.605,
+          "latenza_p95_ms": 227.945,
+          "latenza_n": 2700,
+          "srt": {
+            "sonde_ms": [
+              55.1,
+              53.77,
+              53.88
+            ],
+            "rtt_ms": 53.88,
+            "buffer_andata_ms": 135,
+            "buffer_ritorno_ms": 20,
+            "video_mandati": 67132.0,
+            "video_mancanti": 0.0,
+            "video_rimandati": 0.0,
+            "manca": []
+          }
+        }
+      ]
+    },
+    {
+      "profilo": "16",
+      "trasporto": "TCP",
+      "nome_prof": "lab_tcp_p16",
+      "scenario": "vid-onnx_p16-r25b10",
+      "netem_prof": "delay 25ms rate 10mbit",
+      "tc_sul_gw": "delay 25ms rate 10mbit limit 142",
+      "rtt_aggiunto_ms": 50.0,
+      "latenza": {
+        "mediana_ms": 92.073,
+        "p95_ms": 95.327,
+        "n": 5389,
+        "da_prove_singole": false,
+        "solo_alcune": false
+      },
+      "prove_usate_dal_report": [
+        "vid-onnx_p16-r25b10_01",
+        "vid-onnx_p16-r25b10_02"
+      ],
+      "prove_escluse_dal_report": [],
+      "prove": [
+        {
+          "numero": 63,
+          "nome_prof": "lab_tcp_p16_01",
+          "nome_file": "vid-onnx_p16-r25b10_01",
+          "profilo": "16",
+          "trasporto": "TCP",
+          "cartella": "vid-onnx_p16-r25b10_01_paziente_20261111_174619",
+          "frame_inviati": 2695,
+          "buttate": 0,
+          "img_s": 30.01,
+          "img_s_su_tutta_la_prova": false,
+          "durata_s": 91.11,
+          "motivo_fine": "durata",
+          "latenza_mediana_ms": 91.705,
+          "latenza_p95_ms": 93.96,
+          "latenza_n": 2695,
+          "tcp": {
+            "trasmessi": 80183,
+            "ritrasmessi": 0,
+            "percento": 0.0
+          }
+        },
+        {
+          "numero": 65,
+          "nome_prof": "lab_tcp_p16_02",
+          "nome_file": "vid-onnx_p16-r25b10_02",
+          "profilo": "16",
+          "trasporto": "TCP",
+          "cartella": "vid-onnx_p16-r25b10_02_paziente_20261111_175023",
+          "frame_inviati": 2694,
+          "buttate": 0,
+          "img_s": 30.01,
+          "img_s_su_tutta_la_prova": false,
+          "durata_s": 91.08,
+          "motivo_fine": "durata",
+          "latenza_mediana_ms": 92.757,
+          "latenza_p95_ms": 97.279,
+          "latenza_n": 2694,
+          "tcp": {
+            "trasmessi": 81882,
+            "ritrasmessi": 0,
+            "percento": 0.0
+          }
+        }
+      ]
+    },
+    {
+      "profilo": "16",
+      "trasporto": "SRT",
+      "nome_prof": "lab_srt_p16",
+      "scenario": "srt_p16-r25b10",
+      "netem_prof": "delay 25ms rate 10mbit",
+      "tc_sul_gw": "delay 25ms rate 10mbit limit 142",
+      "rtt_aggiunto_ms": 50.0,
+      "latenza": {
+        "mediana_ms": 231.057,
+        "p95_ms": 234.177,
+        "n": 5399,
+        "da_prove_singole": false,
+        "solo_alcune": false
+      },
+      "prove_usate_dal_report": [
+        "srt_p16-r25b10_01",
+        "srt_p16-r25b10_02"
+      ],
+      "prove_escluse_dal_report": [],
+      "prove": [
+        {
+          "numero": 64,
+          "nome_prof": "lab_srt_p16_01",
+          "nome_file": "srt_p16-r25b10_01",
+          "profilo": "16",
+          "trasporto": "SRT",
+          "cartella": "srt_p16-r25b10_01_paziente_20261111_174822",
+          "frame_inviati": 2700,
+          "buttate": 0,
+          "img_s": 30.01,
+          "img_s_su_tutta_la_prova": false,
+          "durata_s": 91.41,
+          "motivo_fine": "durata",
+          "latenza_mediana_ms": 230.688,
+          "latenza_p95_ms": 233.435,
+          "latenza_n": 2700,
+          "srt": {
+            "sonde_ms": [
+              56.91,
+              53.63,
+              53.41
+            ],
+            "rtt_ms": 53.63,
+            "buffer_andata_ms": 134,
+            "buffer_ritorno_ms": 20,
+            "video_mandati": 67513.0,
+            "video_mancanti": 0.0,
+            "video_rimandati": 0.0,
+            "manca": []
+          }
+        },
+        {
+          "numero": 66,
+          "nome_prof": "lab_srt_p16_02",
+          "nome_file": "srt_p16-r25b10_02",
+          "profilo": "16",
+          "trasporto": "SRT",
+          "cartella": "srt_p16-r25b10_02_paziente_20261111_175227",
+          "frame_inviati": 2699,
+          "buttate": 0,
+          "img_s": 30.0,
+          "img_s_su_tutta_la_prova": false,
+          "durata_s": 91.39,
+          "motivo_fine": "durata",
+          "latenza_mediana_ms": 231.456,
+          "latenza_p95_ms": 234.737,
+          "latenza_n": 2699,
+          "srt": {
+            "sonde_ms": [
+              55.94,
+              53.71,
+              54.0
+            ],
+            "rtt_ms": 54.0,
+            "buffer_andata_ms": 135,
+            "buffer_ritorno_ms": 20,
+            "video_mandati": 67146.0,
+            "video_mancanti": 0.0,
+            "video_rimandati": 0.0,
+            "manca": []
+          }
+        }
+      ]
+    },
+    {
+      "profilo": "17",
+      "trasporto": "TCP",
+      "nome_prof": "lab_tcp_p17",
+      "scenario": "vid-onnx_p17-r25b8",
+      "netem_prof": "delay 25ms rate 8mbit",
+      "tc_sul_gw": "delay 25ms rate 8mbit limit 113",
+      "rtt_aggiunto_ms": 50.0,
+      "latenza": {
+        "mediana_ms": 100.385,
+        "p95_ms": 611.951,
+        "n": 5339,
+        "da_prove_singole": false,
+        "solo_alcune": false
+      },
+      "prove_usate_dal_report": [
+        "vid-onnx_p17-r25b8_01",
+        "vid-onnx_p17-r25b8_02"
+      ],
+      "prove_escluse_dal_report": [],
+      "prove": [
+        {
+          "numero": 67,
+          "nome_prof": "lab_tcp_p17_01",
+          "nome_file": "vid-onnx_p17-r25b8_01",
+          "profilo": "17",
+          "trasporto": "TCP",
+          "cartella": "vid-onnx_p17-r25b8_01_paziente_20261111_175431",
+          "frame_inviati": 2665,
+          "buttate": 28,
+          "img_s": 29.67,
+          "img_s_su_tutta_la_prova": false,
+          "durata_s": 91.11,
+          "motivo_fine": "durata",
+          "latenza_mediana_ms": 100.415,
+          "latenza_p95_ms": 602.533,
+          "latenza_n": 2665,
+          "tcp": {
+            "trasmessi": 78689,
+            "ritrasmessi": 1876,
+            "percento": 2.384069
+          }
+        },
+        {
+          "numero": 69,
+          "nome_prof": "lab_tcp_p17_02",
+          "nome_file": "vid-onnx_p17-r25b8_02",
+          "profilo": "17",
+          "trasporto": "TCP",
+          "cartella": "vid-onnx_p17-r25b8_02_paziente_20261111_175906",
+          "frame_inviati": 2674,
+          "buttate": 19,
+          "img_s": 29.79,
+          "img_s_su_tutta_la_prova": false,
+          "durata_s": 91.13,
+          "motivo_fine": "durata",
+          "latenza_mediana_ms": 100.365,
+          "latenza_p95_ms": 627.611,
+          "latenza_n": 2674,
+          "tcp": {
+            "trasmessi": 79169,
+            "ritrasmessi": 1489,
+            "percento": 1.880787
+          }
+        }
+      ]
+    },
+    {
+      "profilo": "17",
+      "trasporto": "SRT",
+      "nome_prof": "lab_srt_p17",
+      "scenario": "srt_p17-r25b8",
+      "netem_prof": "delay 25ms rate 8mbit",
+      "tc_sul_gw": "delay 25ms rate 8mbit limit 113",
+      "rtt_aggiunto_ms": 50.0,
+      "latenza": {
+        "mediana_ms": 11495.936,
+        "p95_ms": 14273.199,
+        "n": 5176,
+        "da_prove_singole": false,
+        "solo_alcune": false
+      },
+      "prove_usate_dal_report": [
+        "srt_p17-r25b8_01",
+        "srt_p17-r25b8_02"
+      ],
+      "prove_escluse_dal_report": [],
+      "prove": [
+        {
+          "numero": 68,
+          "nome_prof": "lab_srt_p17_01",
+          "nome_file": "srt_p17-r25b8_01",
+          "profilo": "17",
+          "trasporto": "SRT",
+          "cartella": "srt_p17-r25b8_01_paziente_20261111_175635",
+          "frame_inviati": 2592,
+          "buttate": 108,
+          "img_s": 28.8,
+          "img_s_su_tutta_la_prova": false,
+          "durata_s": 101.03,
+          "motivo_fine": "durata",
+          "latenza_mediana_ms": 11513.073,
+          "latenza_p95_ms": 13853.142,
+          "latenza_n": 2584,
+          "srt": {
+            "sonde_ms": [
+              57.49,
+              53.27,
+              53.53
+            ],
+            "rtt_ms": 53.53,
+            "buffer_andata_ms": 134,
+            "buffer_ritorno_ms": 20,
+            "video_mandati": 63259.0,
+            "video_mancanti": 38345.0,
+            "video_rimandati": 804318.0,
+            "manca": []
+          }
+        },
+        {
+          "numero": 70,
+          "nome_prof": "lab_srt_p17_02",
+          "nome_file": "srt_p17-r25b8_02",
+          "profilo": "17",
+          "trasporto": "SRT",
+          "cartella": "srt_p17-r25b8_02_paziente_20261111_180109",
+          "frame_inviati": 2593,
+          "buttate": 108,
+          "img_s": 28.8,
+          "img_s_su_tutta_la_prova": false,
+          "durata_s": 100.07,
+          "motivo_fine": "durata",
+          "latenza_mediana_ms": 11472.251,
+          "latenza_p95_ms": 14907.423,
+          "latenza_n": 2592,
+          "srt": {
+            "sonde_ms": [
+              56.14,
+              53.86,
+              53.64
+            ],
+            "rtt_ms": 53.86,
+            "buffer_andata_ms": 135,
+            "buffer_ritorno_ms": 20,
+            "video_mandati": 62949.0,
+            "video_mancanti": 37704.0,
+            "video_rimandati": 794314.0,
+            "manca": []
+          }
+        }
+      ]
+    },
+    {
+      "profilo": "18",
+      "trasporto": "TCP",
+      "nome_prof": "lab_tcp_p18",
+      "scenario": "vid-onnx_p18-r25j10p1",
+      "netem_prof": "delay 25ms 10ms loss 1%",
+      "tc_sul_gw": "delay 25ms 10ms distribution normal loss 1% rate 10gbit limit 100000",
+      "rtt_aggiunto_ms": 50.0,
+      "latenza": {
+        "mediana_ms": 516.105,
+        "p95_ms": 866.19,
+        "n": 1665,
+        "da_prove_singole": false,
+        "solo_alcune": false
+      },
+      "prove_usate_dal_report": [
+        "vid-onnx_p18-r25j10p1_01",
+        "vid-onnx_p18-r25j10p1_02"
+      ],
+      "prove_escluse_dal_report": [],
+      "prove": [
+        {
+          "numero": 31,
+          "nome_prof": "lab_tcp_p18_01",
+          "nome_file": "vid-onnx_p18-r25j10p1_01",
+          "profilo": "18",
+          "trasporto": "TCP",
+          "cartella": "vid-onnx_p18-r25j10p1_01_paziente_20261111_161147",
+          "frame_inviati": 859,
+          "buttate": 1816,
+          "img_s": 9.56,
+          "img_s_su_tutta_la_prova": false,
+          "durata_s": 91.15,
+          "motivo_fine": "durata",
+          "latenza_mediana_ms": 409.046,
+          "latenza_p95_ms": 635.296,
+          "latenza_n": 859,
+          "tcp": {
+            "trasmessi": 31162,
+            "ritrasmessi": 218,
+            "percento": 0.69957
+          }
+        },
+        {
+          "numero": 33,
+          "nome_prof": "lab_tcp_p18_02",
+          "nome_file": "vid-onnx_p18-r25j10p1_02",
+          "profilo": "18",
+          "trasporto": "TCP",
+          "cartella": "vid-onnx_p18-r25j10p1_02_paziente_20261111_161552",
+          "frame_inviati": 806,
+          "buttate": 1874,
+          "img_s": 8.96,
+          "img_s_su_tutta_la_prova": false,
+          "durata_s": 91.16,
+          "motivo_fine": "durata",
+          "latenza_mediana_ms": 668.724,
+          "latenza_p95_ms": 908.976,
+          "latenza_n": 806,
+          "tcp": {
+            "trasmessi": 30738,
+            "ritrasmessi": 210,
+            "percento": 0.683193
+          }
+        }
+      ]
+    },
+    {
+      "profilo": "18",
+      "trasporto": "SRT",
+      "nome_prof": "lab_srt_p18",
+      "scenario": "srt_p18-r25j10p1",
+      "netem_prof": "delay 25ms 10ms loss 1%",
+      "tc_sul_gw": "delay 25ms 10ms distribution normal loss 1% rate 10gbit limit 100000",
+      "rtt_aggiunto_ms": 50.0,
+      "latenza": {
+        "mediana_ms": 244.271,
+        "p95_ms": 260.434,
+        "n": 5389,
+        "da_prove_singole": false,
+        "solo_alcune": false
+      },
+      "prove_usate_dal_report": [
+        "srt_p18-r25j10p1_01",
+        "srt_p18-r25j10p1_02"
+      ],
+      "prove_escluse_dal_report": [],
+      "prove": [
+        {
+          "numero": 32,
+          "nome_prof": "lab_srt_p18_01",
+          "nome_file": "srt_p18-r25j10p1_01",
+          "profilo": "18",
+          "trasporto": "SRT",
+          "cartella": "srt_p18-r25j10p1_01_paziente_20261111_161350",
+          "frame_inviati": 2696,
+          "buttate": 0,
+          "img_s": 29.96,
+          "img_s_su_tutta_la_prova": false,
+          "durata_s": 91.44,
+          "motivo_fine": "durata",
+          "latenza_mediana_ms": 254.87,
+          "latenza_p95_ms": 264.5,
+          "latenza_n": 2696,
+          "srt": {
+            "sonde_ms": [
+              67.24,
+              46.89,
+              61.81
+            ],
+            "rtt_ms": 61.81,
+            "buffer_andata_ms": 155,
+            "buffer_ritorno_ms": 20,
+            "video_mandati": 70774.0,
+            "video_mancanti": 711.0,
+            "video_rimandati": 1490.0,
+            "manca": []
+          }
+        },
+        {
+          "numero": 34,
+          "nome_prof": "lab_srt_p18_02",
+          "nome_file": "srt_p18-r25j10p1_02",
+          "profilo": "18",
+          "trasporto": "SRT",
+          "cartella": "srt_p18-r25j10p1_02_paziente_20261111_161755",
+          "frame_inviati": 2693,
+          "buttate": 0,
+          "img_s": 29.91,
+          "img_s_su_tutta_la_prova": false,
+          "durata_s": 91.44,
+          "motivo_fine": "durata",
+          "latenza_mediana_ms": 219.48,
+          "latenza_p95_ms": 233.109,
+          "latenza_n": 2693,
+          "srt": {
+            "sonde_ms": [
+              47.07,
+              50.66,
+              44.55
+            ],
+            "rtt_ms": 47.07,
+            "buffer_andata_ms": 118,
+            "buffer_ritorno_ms": 20,
+            "video_mandati": 73033.0,
+            "video_mancanti": 669.0,
+            "video_rimandati": 1408.0,
+            "manca": []
+          }
+        }
+      ]
+    }
+  ],
+  "grafici": [
+    "grafico_punto3_rtt.png",
+    "grafico_punto3_disturbi.png",
+    "grafico_punto3_immagini.png"
+  ],
+  "mancano": []
+}

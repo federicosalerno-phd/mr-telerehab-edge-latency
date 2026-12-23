@@ -1,0 +1,22 @@
+# Ambiente della copia GPU del SERVER IA:  SERVER IA GPU\.venv_gpu  (Python 3.12, da anaconda)
+# Creazione (dalla cartella SERVER IA GPU):
+#   C:\Users\user\anaconda3\python.exe -m venv .venv_gpu
+#   .venv_gpu\Scripts\python.exe -m pip install -r requirements_gpu.txt
+#
+# Server: stesse versioni del venv rete6g usato per le misure (04/11/2026)
+numpy==2.4.4
+opencv-python==4.13.0.92
+opencv-contrib-python==4.13.0.92
+mediapipe==0.10.33
+absl-py==2.4.0
+flatbuffers==25.12.19
+matplotlib==3.10.8
+sounddevice==0.5.5
+websockets==16.0
+protobuf==7.34.1
+ml_dtypes==0.5.4
+# LSTM sulla GPU: ONNX Runtime con CUDA 13 e cuDNN 9 (le librerie NVIDIA arrivano da PyPI, niente installazioni di sistema)
+onnxruntime-gpu[cuda,cudnn]==1.31.1
+# Conversione della LSTM da .h5 a .onnx
+onnx==1.23.2
+h5py==3.14.0

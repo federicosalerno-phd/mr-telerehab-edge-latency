@@ -1,0 +1,1217 @@
+{
+  "creato": "09/11/2026 16:05",
+  "data": "20261109",
+  "note": "09/11: senza GW. Wi-Fi eduroam + Tailscale via ripetitore DERP par (Parigi), quindi SRT dentro TCP; hotspot del telefono + Tailscale diretto; una prova SRT dall'hotspot senza Tailscale verso 192.0.2.117. Server vid-onnx. Videocamera USB 640x480 30 img/s, visore DIRETTA. SRT su UDP 1234, buffer 2,5 x RTT, pacchetti da 1200 byte con Tailscale e 1316 senza. wifits_srt_01 esclusa (blocco di 30 s).",
+  "comando": [
+    "report_netem.py",
+    "--data",
+    "20261109",
+    "--paziente",
+    "../temp/pcpaziente_20261109_misure",
+    "--uscita",
+    "../temp/report_20261109/report",
+    "--senza-pdf",
+    "--note",
+    "09/11: senza GW. Wi-Fi eduroam + Tailscale via ripetitore DERP par (Parigi), quindi SRT dentro TCP; hotspot del telefono + Tailscale diretto; una prova SRT dall'hotspot senza Tailscale verso 192.0.2.117. Server vid-onnx. Videocamera USB 640x480 30 img/s, visore DIRETTA. SRT su UDP 1234, buffer 2,5 x RTT, pacchetti da 1200 byte con Tailscale e 1316 senza. wifits_srt_01 esclusa (blocco di 30 s)."
+  ],
+  "includi_tutte": false,
+  "porte": {
+    "app": 8765,
+    "orologio": 8766
+  },
+  "cartelle": {
+    "catture": "C:\\Users\\user\\Desktop\\PLP-XR\\GATEWAY\\catture",
+    "paziente": "..\\temp\\pcpaziente_20261109_misure",
+    "report": "..\\temp\\report_20261109\\report",
+    "giornata": null
+  },
+  "prove": [
+    {
+      "prova": "hotspot5g_senzats_srt_01",
+      "scenario": "hotspot5g_senzats_srt",
+      "usata": true,
+      "esclusione": "",
+      "netem": {
+        "ens1": "senza GW",
+        "eno1": "senza GW"
+      },
+      "solo_pc": true
+    },
+    {
+      "prova": "hotspot5g_srt_01",
+      "scenario": "hotspot5g_srt",
+      "usata": true,
+      "esclusione": "",
+      "netem": {
+        "ens1": "senza GW",
+        "eno1": "senza GW"
+      },
+      "solo_pc": true
+    },
+    {
+      "prova": "hotspot5g_tcp_01",
+      "scenario": "hotspot5g_tcp",
+      "usata": true,
+      "esclusione": "",
+      "netem": {
+        "ens1": "senza GW",
+        "eno1": "senza GW"
+      },
+      "solo_pc": true
+    },
+    {
+      "prova": "wifits_srt_02",
+      "scenario": "wifits_srt",
+      "usata": true,
+      "esclusione": "",
+      "netem": {
+        "ens1": "senza GW",
+        "eno1": "senza GW"
+      },
+      "solo_pc": true
+    },
+    {
+      "prova": "wifits_tcp_01",
+      "scenario": "wifits_tcp",
+      "usata": true,
+      "esclusione": "",
+      "netem": {
+        "ens1": "senza GW",
+        "eno1": "senza GW"
+      },
+      "solo_pc": true
+    },
+    {
+      "prova": "wifits_tcp_02",
+      "scenario": "wifits_tcp",
+      "usata": true,
+      "esclusione": "",
+      "netem": {
+        "ens1": "senza GW",
+        "eno1": "senza GW"
+      },
+      "solo_pc": true
+    }
+  ],
+  "scenari": [
+    {
+      "nome": "hotspot5g_senzats_srt",
+      "netem": {
+        "ens1": "senza GW",
+        "eno1": "senza GW"
+      },
+      "ritardi_ms": null,
+      "jitter_nominale_ms": null,
+      "prove_usate": [
+        "hotspot5g_senzats_srt_01"
+      ],
+      "prove_escluse": [],
+      "frame": 2701,
+      "misure": {
+        "totale_mano": {
+          "n": 2701,
+          "mediana_ms": 228.972,
+          "p95_ms": 240.73
+        },
+        "totale_giudizio": {
+          "n": 2642,
+          "mediana_ms": 233.105,
+          "p95_ms": 245.206
+        },
+        "rete_gateway": {
+          "n": 2701,
+          "mediana_ms": 216.944,
+          "p95_ms": 228.457
+        },
+        "giro_pc_gateway": {
+          "n": 0,
+          "mediana_ms": null,
+          "p95_ms": null
+        },
+        "giro_gateway_server": {
+          "n": 0,
+          "mediana_ms": null,
+          "p95_ms": null
+        },
+        "gateway_andata": {
+          "n": 0,
+          "mediana_ms": null,
+          "p95_ms": null
+        },
+        "gateway_ritorno": {
+          "n": 0,
+          "mediana_ms": null,
+          "p95_ms": null
+        },
+        "server_mano": {
+          "n": 2701,
+          "mediana_ms": 11.888,
+          "p95_ms": 13.382
+        },
+        "server_giudizio": {
+          "n": 2642,
+          "mediana_ms": 16.484,
+          "p95_ms": 18.395
+        },
+        "visore_arrivata": {
+          "n": 2701,
+          "mediana_ms": 230.32,
+          "p95_ms": 242.648
+        },
+        "visore_applicata": {
+          "n": 2686,
+          "mediana_ms": 240.231,
+          "p95_ms": 252.281
+        },
+        "visore_giro": {
+          "n": 2701,
+          "mediana_ms": 2.01,
+          "p95_ms": 6.962
+        },
+        "attesa_prima_t1": {
+          "n": 2701,
+          "mediana_ms": 1.573,
+          "p95_ms": 2.712
+        },
+        "cattura_mano": {
+          "n": 2701,
+          "mediana_ms": 230.63,
+          "p95_ms": 242.231
+        },
+        "cattura_giudizio": {
+          "n": 2642,
+          "mediana_ms": 235.088,
+          "p95_ms": 246.928
+        },
+        "cattura_visore": {
+          "n": 2686,
+          "mediana_ms": 242.002,
+          "p95_ms": 253.93
+        }
+      },
+      "dev_std_andata_ms": null,
+      "jitter": {},
+      "filtro_netem": "senza GW",
+      "perdita": {
+        "impostata_pct": {},
+        "prove_contate": [],
+        "app": {},
+        "ping": {}
+      },
+      "video": {
+        "prove": 1,
+        "immagini": 2701,
+        "immagini_s": 30.01,
+        "immagini_webcam_s": 30.01,
+        "fps_impostati": 30.0,
+        "peso_mediano_kib": 34.7,
+        "bitrate_mbit_s": 8.52,
+        "bitrate_offerto_mbit_s": 8.52,
+        "scartate": 0,
+        "risoluzione": "640×480"
+      },
+      "scomposizione": {
+        "grafica": [
+          {
+            "tratto": "rete PC ↔ server, andata + ritorno con i buffer SRT",
+            "gruppo": "rete_srt",
+            "stima": false,
+            "media_ms": 217.237
+          },
+          {
+            "tratto": "t4 → t5  server",
+            "gruppo": "server",
+            "stima": false,
+            "media_ms": 12.08
+          },
+          {
+            "tratto": "t11 → mano applicata nel visore",
+            "gruppo": "visore",
+            "stima": true,
+            "media_ms": 10.264
+          }
+        ],
+        "rete_neurale": [
+          {
+            "tratto": "rete PC ↔ server, andata + ritorno con i buffer SRT",
+            "gruppo": "rete_srt",
+            "stima": false,
+            "media_ms": 217.224
+          },
+          {
+            "tratto": "t4 → t6  server",
+            "gruppo": "server",
+            "stima": false,
+            "media_ms": 16.746
+          }
+        ]
+      },
+      "jitter_rfc3550": {},
+      "server": {
+        "configurazione": "MediaPipe video, LSTM onnx-cpu",
+        "cartelle": [
+          "SERVER IA GPU\\vid-onnx_20261109_20261109_153500"
+        ],
+        "immagini_s": 30.01,
+        "mediane_ms": {
+          "attesa": 0.07,
+          "decodifica": 1.157,
+          "mediapipe": 9.658,
+          "scena": 0.613,
+          "mano": 11.888,
+          "prima_lstm": 12.263,
+          "lstm": 3.831,
+          "giudizio": 16.484
+        },
+        "medie_ms": {
+          "attesa": 0.076,
+          "decodifica": 1.172,
+          "mediapipe": 9.825,
+          "scena": 0.635,
+          "mano": 12.08,
+          "prima_lstm": 12.453,
+          "lstm": 3.913,
+          "giudizio": 16.746
+        },
+        "p95_ms": {
+          "attesa": 0.104,
+          "decodifica": 1.407,
+          "mediapipe": 10.933,
+          "scena": 0.775,
+          "mano": 13.382,
+          "prima_lstm": 13.788,
+          "lstm": 4.372,
+          "giudizio": 18.395
+        }
+      },
+      "solo_pc": true,
+      "collegamento": "hotspot del telefono (Wi-Fi + rete mobile), senza Tailscale (diretto su Internet), video su SRT (UDP), senza GW"
+    },
+    {
+      "nome": "hotspot5g_srt",
+      "netem": {
+        "ens1": "senza GW",
+        "eno1": "senza GW"
+      },
+      "ritardi_ms": null,
+      "jitter_nominale_ms": null,
+      "prove_usate": [
+        "hotspot5g_srt_01"
+      ],
+      "prove_escluse": [],
+      "frame": 2700,
+      "misure": {
+        "totale_mano": {
+          "n": 2700,
+          "mediana_ms": 272.28,
+          "p95_ms": 285.049
+        },
+        "totale_giudizio": {
+          "n": 2641,
+          "mediana_ms": 275.994,
+          "p95_ms": 288.188
+        },
+        "rete_gateway": {
+          "n": 2700,
+          "mediana_ms": 259.835,
+          "p95_ms": 272.469
+        },
+        "giro_pc_gateway": {
+          "n": 0,
+          "mediana_ms": null,
+          "p95_ms": null
+        },
+        "giro_gateway_server": {
+          "n": 0,
+          "mediana_ms": null,
+          "p95_ms": null
+        },
+        "gateway_andata": {
+          "n": 0,
+          "mediana_ms": null,
+          "p95_ms": null
+        },
+        "gateway_ritorno": {
+          "n": 0,
+          "mediana_ms": null,
+          "p95_ms": null
+        },
+        "server_mano": {
+          "n": 2700,
+          "mediana_ms": 12.072,
+          "p95_ms": 14.87
+        },
+        "server_giudizio": {
+          "n": 2641,
+          "mediana_ms": 16.745,
+          "p95_ms": 19.382
+        },
+        "visore_arrivata": {
+          "n": 2700,
+          "mediana_ms": 273.456,
+          "p95_ms": 286.277
+        },
+        "visore_applicata": {
+          "n": 2686,
+          "mediana_ms": 282.742,
+          "p95_ms": 299.142
+        },
+        "visore_giro": {
+          "n": 2700,
+          "mediana_ms": 1.843,
+          "p95_ms": 4.947
+        },
+        "attesa_prima_t1": {
+          "n": 2700,
+          "mediana_ms": 1.758,
+          "p95_ms": 3.091
+        },
+        "cattura_mano": {
+          "n": 2700,
+          "mediana_ms": 274.2,
+          "p95_ms": 286.911
+        },
+        "cattura_giudizio": {
+          "n": 2641,
+          "mediana_ms": 278.033,
+          "p95_ms": 290.211
+        },
+        "cattura_visore": {
+          "n": 2686,
+          "mediana_ms": 284.706,
+          "p95_ms": 301.262
+        }
+      },
+      "dev_std_andata_ms": null,
+      "jitter": {},
+      "filtro_netem": "senza GW",
+      "perdita": {
+        "impostata_pct": {},
+        "prove_contate": [],
+        "app": {},
+        "ping": {}
+      },
+      "video": {
+        "prove": 1,
+        "immagini": 2700,
+        "immagini_s": 30.0,
+        "immagini_webcam_s": 30.0,
+        "fps_impostati": 30.0,
+        "peso_mediano_kib": 34.8,
+        "bitrate_mbit_s": 8.54,
+        "bitrate_offerto_mbit_s": 8.54,
+        "scartate": 0,
+        "risoluzione": "640×480"
+      },
+      "scomposizione": {
+        "grafica": [
+          {
+            "tratto": "rete PC ↔ server, andata + ritorno con i buffer SRT",
+            "gruppo": "rete_srt",
+            "stima": false,
+            "media_ms": 260.441
+          },
+          {
+            "tratto": "t4 → t5  server",
+            "gruppo": "server",
+            "stima": false,
+            "media_ms": 12.38
+          },
+          {
+            "tratto": "t11 → mano applicata nel visore",
+            "gruppo": "visore",
+            "stima": true,
+            "media_ms": 9.578
+          }
+        ],
+        "rete_neurale": [
+          {
+            "tratto": "rete PC ↔ server, andata + ritorno con i buffer SRT",
+            "gruppo": "rete_srt",
+            "stima": false,
+            "media_ms": 259.455
+          },
+          {
+            "tratto": "t4 → t6  server",
+            "gruppo": "server",
+            "stima": false,
+            "media_ms": 17.068
+          }
+        ]
+      },
+      "jitter_rfc3550": {},
+      "server": {
+        "configurazione": "MediaPipe video, LSTM onnx-cpu",
+        "cartelle": [
+          "SERVER IA GPU\\vid-onnx_20261109_20261109_153200"
+        ],
+        "immagini_s": 30.0,
+        "mediane_ms": {
+          "attesa": 0.07,
+          "decodifica": 1.157,
+          "mediapipe": 9.824,
+          "scena": 0.611,
+          "mano": 12.072,
+          "prima_lstm": 12.45,
+          "lstm": 3.891,
+          "giudizio": 16.745
+        },
+        "medie_ms": {
+          "attesa": 0.074,
+          "decodifica": 1.177,
+          "mediapipe": 10.126,
+          "scena": 0.626,
+          "mano": 12.38,
+          "prima_lstm": 12.693,
+          "lstm": 3.991,
+          "giudizio": 17.068
+        },
+        "p95_ms": {
+          "attesa": 0.101,
+          "decodifica": 1.415,
+          "mediapipe": 12.678,
+          "scena": 0.873,
+          "mano": 14.87,
+          "prima_lstm": 14.73,
+          "lstm": 4.705,
+          "giudizio": 19.382
+        }
+      },
+      "solo_pc": true,
+      "collegamento": "hotspot del telefono (Wi-Fi + rete mobile) + Tailscale, video su SRT (UDP), senza GW"
+    },
+    {
+      "nome": "hotspot5g_tcp",
+      "netem": {
+        "ens1": "senza GW",
+        "eno1": "senza GW"
+      },
+      "ritardi_ms": null,
+      "jitter_nominale_ms": null,
+      "prove_usate": [
+        "hotspot5g_tcp_01"
+      ],
+      "prove_escluse": [],
+      "frame": 2694,
+      "misure": {
+        "totale_mano": {
+          "n": 2694,
+          "mediana_ms": 78.679,
+          "p95_ms": 100.103
+        },
+        "totale_giudizio": {
+          "n": 2635,
+          "mediana_ms": 84.917,
+          "p95_ms": 104.458
+        },
+        "rete_gateway": {
+          "n": 2694,
+          "mediana_ms": 66.002,
+          "p95_ms": 86.472
+        },
+        "giro_pc_gateway": {
+          "n": 0,
+          "mediana_ms": null,
+          "p95_ms": null
+        },
+        "giro_gateway_server": {
+          "n": 0,
+          "mediana_ms": null,
+          "p95_ms": null
+        },
+        "gateway_andata": {
+          "n": 0,
+          "mediana_ms": null,
+          "p95_ms": null
+        },
+        "gateway_ritorno": {
+          "n": 0,
+          "mediana_ms": null,
+          "p95_ms": null
+        },
+        "server_mano": {
+          "n": 2694,
+          "mediana_ms": 12.01,
+          "p95_ms": 16.17
+        },
+        "server_giudizio": {
+          "n": 2635,
+          "mediana_ms": 16.453,
+          "p95_ms": 21.062
+        },
+        "visore_arrivata": {
+          "n": 2694,
+          "mediana_ms": 79.81,
+          "p95_ms": 101.604
+        },
+        "visore_applicata": {
+          "n": 2560,
+          "mediana_ms": 88.446,
+          "p95_ms": 108.57
+        },
+        "visore_giro": {
+          "n": 2694,
+          "mediana_ms": 1.691,
+          "p95_ms": 4.735
+        },
+        "attesa_prima_t1": {
+          "n": 2694,
+          "mediana_ms": 1.488,
+          "p95_ms": 2.684
+        },
+        "cattura_mano": {
+          "n": 2694,
+          "mediana_ms": 80.334,
+          "p95_ms": 101.517
+        },
+        "cattura_giudizio": {
+          "n": 2635,
+          "mediana_ms": 86.485,
+          "p95_ms": 106.312
+        },
+        "cattura_visore": {
+          "n": 2560,
+          "mediana_ms": 90.077,
+          "p95_ms": 110.312
+        }
+      },
+      "dev_std_andata_ms": null,
+      "jitter": {},
+      "filtro_netem": "senza GW",
+      "perdita": {
+        "impostata_pct": {},
+        "prove_contate": [],
+        "app": {},
+        "ping": {}
+      },
+      "video": {
+        "prove": 1,
+        "immagini": 2694,
+        "immagini_s": 30.0,
+        "immagini_webcam_s": 30.01,
+        "fps_impostati": 30.0,
+        "peso_mediano_kib": 34.9,
+        "bitrate_mbit_s": 8.56,
+        "bitrate_offerto_mbit_s": 8.56,
+        "scartate": 1,
+        "risoluzione": "640×480"
+      },
+      "scomposizione": {
+        "grafica": [
+          {
+            "tratto": "t1 → t4  PC → server",
+            "gruppo": "rete_pc",
+            "stima": true,
+            "media_ms": 34.134
+          },
+          {
+            "tratto": "t4 → t5  server",
+            "gruppo": "server",
+            "stima": false,
+            "media_ms": 12.733
+          },
+          {
+            "tratto": "t5 → t11  server → PC",
+            "gruppo": "rete_pc",
+            "stima": true,
+            "media_ms": 34.134
+          },
+          {
+            "tratto": "t11 → mano applicata nel visore",
+            "gruppo": "visore",
+            "stima": true,
+            "media_ms": 8.513
+          }
+        ],
+        "rete_neurale": [
+          {
+            "tratto": "t1 → t4  PC → server",
+            "gruppo": "rete_pc",
+            "stima": true,
+            "media_ms": 34.612
+          },
+          {
+            "tratto": "t4 → t6  server",
+            "gruppo": "server",
+            "stima": false,
+            "media_ms": 17.214
+          },
+          {
+            "tratto": "t6 → t12  server → PC",
+            "gruppo": "rete_pc",
+            "stima": true,
+            "media_ms": 34.612
+          }
+        ]
+      },
+      "jitter_rfc3550": {},
+      "server": {
+        "configurazione": "MediaPipe video, LSTM onnx-cpu",
+        "cartelle": [
+          "SERVER IA GPU\\vid-onnx_20261109_20261109_152946"
+        ],
+        "immagini_s": 30.02,
+        "mediane_ms": {
+          "attesa": 0.07,
+          "decodifica": 1.16,
+          "mediapipe": 9.742,
+          "scena": 0.609,
+          "mano": 12.01,
+          "prima_lstm": 12.308,
+          "lstm": 3.714,
+          "giudizio": 16.453
+        },
+        "medie_ms": {
+          "attesa": 0.546,
+          "decodifica": 1.184,
+          "mediapipe": 9.996,
+          "scena": 0.624,
+          "mano": 12.733,
+          "prima_lstm": 12.975,
+          "lstm": 3.85,
+          "giudizio": 17.214
+        },
+        "p95_ms": {
+          "attesa": 0.987,
+          "decodifica": 1.446,
+          "mediapipe": 11.945,
+          "scena": 0.834,
+          "mano": 16.17,
+          "prima_lstm": 16.223,
+          "lstm": 4.777,
+          "giudizio": 21.062
+        }
+      },
+      "solo_pc": true,
+      "collegamento": "hotspot del telefono (Wi-Fi + rete mobile) + Tailscale, video su TCP, senza GW"
+    },
+    {
+      "nome": "wifits_srt",
+      "netem": {
+        "ens1": "senza GW",
+        "eno1": "senza GW"
+      },
+      "ritardi_ms": null,
+      "jitter_nominale_ms": null,
+      "prove_usate": [
+        "wifits_srt_02"
+      ],
+      "prove_escluse": [],
+      "frame": 2700,
+      "misure": {
+        "totale_mano": {
+          "n": 2700,
+          "mediana_ms": 290.889,
+          "p95_ms": 336.569
+        },
+        "totale_giudizio": {
+          "n": 2641,
+          "mediana_ms": 294.954,
+          "p95_ms": 353.876
+        },
+        "rete_gateway": {
+          "n": 2700,
+          "mediana_ms": 278.637,
+          "p95_ms": 312.045
+        },
+        "giro_pc_gateway": {
+          "n": 0,
+          "mediana_ms": null,
+          "p95_ms": null
+        },
+        "giro_gateway_server": {
+          "n": 0,
+          "mediana_ms": null,
+          "p95_ms": null
+        },
+        "gateway_andata": {
+          "n": 0,
+          "mediana_ms": null,
+          "p95_ms": null
+        },
+        "gateway_ritorno": {
+          "n": 0,
+          "mediana_ms": null,
+          "p95_ms": null
+        },
+        "server_mano": {
+          "n": 2700,
+          "mediana_ms": 12.013,
+          "p95_ms": 16.622
+        },
+        "server_giudizio": {
+          "n": 2641,
+          "mediana_ms": 16.71,
+          "p95_ms": 21.064
+        },
+        "visore_arrivata": {
+          "n": 2700,
+          "mediana_ms": 291.977,
+          "p95_ms": 337.587
+        },
+        "visore_applicata": {
+          "n": 2664,
+          "mediana_ms": 301.932,
+          "p95_ms": 334.929
+        },
+        "visore_giro": {
+          "n": 2700,
+          "mediana_ms": 1.802,
+          "p95_ms": 4.218
+        },
+        "attesa_prima_t1": {
+          "n": 2700,
+          "mediana_ms": 1.653,
+          "p95_ms": 3.033
+        },
+        "cattura_mano": {
+          "n": 2700,
+          "mediana_ms": 292.915,
+          "p95_ms": 338.462
+        },
+        "cattura_giudizio": {
+          "n": 2641,
+          "mediana_ms": 296.878,
+          "p95_ms": 355.618
+        },
+        "cattura_visore": {
+          "n": 2664,
+          "mediana_ms": 303.794,
+          "p95_ms": 336.11
+        }
+      },
+      "dev_std_andata_ms": null,
+      "jitter": {},
+      "filtro_netem": "senza GW",
+      "perdita": {
+        "impostata_pct": {},
+        "prove_contate": [],
+        "app": {},
+        "ping": {}
+      },
+      "video": {
+        "prove": 1,
+        "immagini": 2700,
+        "immagini_s": 30.0,
+        "immagini_webcam_s": 30.0,
+        "fps_impostati": 30.0,
+        "peso_mediano_kib": 35.8,
+        "bitrate_mbit_s": 8.79,
+        "bitrate_offerto_mbit_s": 8.79,
+        "scartate": 0,
+        "risoluzione": "640×480"
+      },
+      "scomposizione": {
+        "grafica": [
+          {
+            "tratto": "rete PC ↔ server, andata + ritorno con i buffer SRT",
+            "gruppo": "rete_srt",
+            "stima": false,
+            "media_ms": 303.951
+          },
+          {
+            "tratto": "t4 → t5  server",
+            "gruppo": "server",
+            "stima": false,
+            "media_ms": 19.278
+          },
+          {
+            "tratto": "t11 → mano applicata nel visore",
+            "gruppo": "visore",
+            "stima": true,
+            "media_ms": 6.621
+          }
+        ],
+        "rete_neurale": [
+          {
+            "tratto": "rete PC ↔ server, andata + ritorno con i buffer SRT",
+            "gruppo": "rete_srt",
+            "stima": false,
+            "media_ms": 303.724
+          },
+          {
+            "tratto": "t4 → t6  server",
+            "gruppo": "server",
+            "stima": false,
+            "media_ms": 24.108
+          }
+        ]
+      },
+      "jitter_rfc3550": {},
+      "server": {
+        "configurazione": "MediaPipe video, LSTM onnx-cpu",
+        "cartelle": [
+          "SERVER IA GPU\\vid-onnx_20261109_20261109_152034"
+        ],
+        "immagini_s": 29.99,
+        "mediane_ms": {
+          "attesa": 0.07,
+          "decodifica": 1.169,
+          "mediapipe": 9.763,
+          "scena": 0.611,
+          "mano": 12.013,
+          "prima_lstm": 12.397,
+          "lstm": 3.904,
+          "giudizio": 16.71
+        },
+        "medie_ms": {
+          "attesa": 6.995,
+          "decodifica": 1.191,
+          "mediapipe": 10.092,
+          "scena": 0.63,
+          "mano": 19.278,
+          "prima_lstm": 19.729,
+          "lstm": 3.998,
+          "giudizio": 24.108
+        },
+        "p95_ms": {
+          "attesa": 0.125,
+          "decodifica": 1.449,
+          "mediapipe": 12.395,
+          "scena": 0.839,
+          "mano": 16.622,
+          "prima_lstm": 16.397,
+          "lstm": 4.712,
+          "giudizio": 21.064
+        }
+      },
+      "solo_pc": true,
+      "collegamento": "Wi-Fi + Tailscale, video su SRT (UDP), senza GW"
+    },
+    {
+      "nome": "wifits_tcp",
+      "netem": {
+        "ens1": "senza GW",
+        "eno1": "senza GW"
+      },
+      "ritardi_ms": null,
+      "jitter_nominale_ms": null,
+      "prove_usate": [
+        "wifits_tcp_01",
+        "wifits_tcp_02"
+      ],
+      "prove_escluse": [],
+      "frame": 5263,
+      "misure": {
+        "totale_mano": {
+          "n": 5263,
+          "mediana_ms": 90.695,
+          "p95_ms": 297.074
+        },
+        "totale_giudizio": {
+          "n": 5145,
+          "mediana_ms": 95.138,
+          "p95_ms": 308.681
+        },
+        "rete_gateway": {
+          "n": 5263,
+          "mediana_ms": 78.477,
+          "p95_ms": 282.212
+        },
+        "giro_pc_gateway": {
+          "n": 0,
+          "mediana_ms": null,
+          "p95_ms": null
+        },
+        "giro_gateway_server": {
+          "n": 0,
+          "mediana_ms": null,
+          "p95_ms": null
+        },
+        "gateway_andata": {
+          "n": 0,
+          "mediana_ms": null,
+          "p95_ms": null
+        },
+        "gateway_ritorno": {
+          "n": 0,
+          "mediana_ms": null,
+          "p95_ms": null
+        },
+        "server_mano": {
+          "n": 5263,
+          "mediana_ms": 11.99,
+          "p95_ms": 15.258
+        },
+        "server_giudizio": {
+          "n": 5145,
+          "mediana_ms": 16.42,
+          "p95_ms": 20.287
+        },
+        "visore_arrivata": {
+          "n": 5263,
+          "mediana_ms": 91.648,
+          "p95_ms": 298.047
+        },
+        "visore_applicata": {
+          "n": 5161,
+          "mediana_ms": 101.201,
+          "p95_ms": 275.282
+        },
+        "visore_giro": {
+          "n": 5263,
+          "mediana_ms": 1.616,
+          "p95_ms": 4.414
+        },
+        "attesa_prima_t1": {
+          "n": 5263,
+          "mediana_ms": 1.536,
+          "p95_ms": 3.984
+        },
+        "cattura_mano": {
+          "n": 5263,
+          "mediana_ms": 92.36,
+          "p95_ms": 311.702
+        },
+        "cattura_giudizio": {
+          "n": 5145,
+          "mediana_ms": 96.746,
+          "p95_ms": 325.472
+        },
+        "cattura_visore": {
+          "n": 5161,
+          "mediana_ms": 102.931,
+          "p95_ms": 288.127
+        }
+      },
+      "dev_std_andata_ms": null,
+      "jitter": {},
+      "filtro_netem": "senza GW",
+      "perdita": {
+        "impostata_pct": {},
+        "prove_contate": [],
+        "app": {},
+        "ping": {}
+      },
+      "video": {
+        "prove": 2,
+        "immagini": 5263,
+        "immagini_s": 29.29,
+        "immagini_webcam_s": 30.01,
+        "fps_impostati": 30.0,
+        "peso_mediano_kib": 35.8,
+        "bitrate_mbit_s": 8.6,
+        "bitrate_offerto_mbit_s": 8.81,
+        "scartate": 129,
+        "risoluzione": "640×480"
+      },
+      "scomposizione": {
+        "grafica": [
+          {
+            "tratto": "t1 → t4  PC → server",
+            "gruppo": "rete_pc",
+            "stima": true,
+            "media_ms": 54.369
+          },
+          {
+            "tratto": "t4 → t5  server",
+            "gruppo": "server",
+            "stima": false,
+            "media_ms": 12.877
+          },
+          {
+            "tratto": "t5 → t11  server → PC",
+            "gruppo": "rete_pc",
+            "stima": true,
+            "media_ms": 54.369
+          },
+          {
+            "tratto": "t11 → mano applicata nel visore",
+            "gruppo": "visore",
+            "stima": true,
+            "media_ms": 5.916
+          }
+        ],
+        "rete_neurale": [
+          {
+            "tratto": "t1 → t4  PC → server",
+            "gruppo": "rete_pc",
+            "stima": true,
+            "media_ms": 54.585
+          },
+          {
+            "tratto": "t4 → t6  server",
+            "gruppo": "server",
+            "stima": false,
+            "media_ms": 17.376
+          },
+          {
+            "tratto": "t6 → t12  server → PC",
+            "gruppo": "rete_pc",
+            "stima": true,
+            "media_ms": 54.585
+          }
+        ]
+      },
+      "jitter_rfc3550": {},
+      "server": {
+        "configurazione": "MediaPipe video, LSTM onnx-cpu",
+        "cartelle": [
+          "SERVER IA GPU\\vid-onnx_20261109_20261109_150456",
+          "SERVER IA GPU\\vid-onnx_20261109_20261109_151314"
+        ],
+        "immagini_s": 29.32,
+        "mediane_ms": {
+          "attesa": 0.071,
+          "decodifica": 1.149,
+          "mediapipe": 9.72,
+          "scena": 0.604,
+          "mano": 11.99,
+          "prima_lstm": 12.289,
+          "lstm": 3.719,
+          "giudizio": 16.42
+        },
+        "medie_ms": {
+          "attesa": 0.722,
+          "decodifica": 1.166,
+          "mediapipe": 9.973,
+          "scena": 0.626,
+          "mano": 12.877,
+          "prima_lstm": 13.155,
+          "lstm": 3.838,
+          "giudizio": 17.376
+        },
+        "p95_ms": {
+          "attesa": 0.203,
+          "decodifica": 1.398,
+          "mediapipe": 11.911,
+          "scena": 0.869,
+          "mano": 15.258,
+          "prima_lstm": 15.408,
+          "lstm": 4.593,
+          "giudizio": 20.287
+        }
+      },
+      "solo_pc": true,
+      "collegamento": "Wi-Fi + Tailscale, video su TCP, senza GW"
+    }
+  ],
+  "riferimento": null,
+  "controlli": [],
+  "orologi": [],
+  "avvisi": [
+    "passo «analisi della giornata (analisi_giornata.py)» non riuscito: ValueError: nessuna cartella <prova>_gateway_<data_ora> del 20261109 in C:\\Users\\user\\Desktop\\PLP-XR\\GATEWAY\\catture"
+  ],
+  "etichette_misure": [
+    [
+      "totale_mano",
+      "t1 → t11  immagine → mano tornata al PC"
+    ],
+    [
+      "totale_giudizio",
+      "t1 → t12  immagine → giudizio"
+    ],
+    [
+      "rete_gateway",
+      "rete + gateway: (t11 − t1) − (t5 − t4)"
+    ],
+    [
+      "giro_pc_gateway",
+      "giro PC ↔ gateway (senza il gateway)"
+    ],
+    [
+      "giro_gateway_server",
+      "giro gateway ↔ server (senza il server)"
+    ],
+    [
+      "gateway_andata",
+      "dentro il gateway, andata FRAME (t2 → t3)"
+    ],
+    [
+      "gateway_ritorno",
+      "dentro il gateway, ritorno MANO (t7 → t9)"
+    ],
+    [
+      "server_mano",
+      "server, MANO pronta (t4 → t5)"
+    ],
+    [
+      "server_giudizio",
+      "server, GIUDIZIO pronto (t4 → t6)"
+    ],
+    [
+      "visore_arrivata",
+      "t1 → MANO arrivata nel visore: latenza percepita (stima)"
+    ],
+    [
+      "visore_applicata",
+      "t1 → mano applicata nel visore (stima)"
+    ],
+    [
+      "visore_giro",
+      "giro PC ↔ visore (ricevuta)"
+    ],
+    [
+      "attesa_prima_t1",
+      "cattura → t1: attesa nel PC prima di partire"
+    ],
+    [
+      "cattura_mano",
+      "cattura → MANO al PC (t11)"
+    ],
+    [
+      "cattura_giudizio",
+      "cattura → GIUDIZIO al PC (t12)"
+    ],
+    [
+      "cattura_visore",
+      "cattura → mano applicata nel visore (stima)"
+    ]
+  ],
+  "etichette_jitter": [
+    [
+      "pc_gateway",
+      "verso il server: PC → gateway (t2 − t1)"
+    ],
+    [
+      "gateway_andata",
+      "gateway, andata FRAME (t3 − t2)"
+    ],
+    [
+      "gateway_server",
+      "verso il server: gateway → server (t4 − t3)"
+    ],
+    [
+      "server_mano",
+      "server, MANO (t5 − t4)"
+    ],
+    [
+      "server_gateway",
+      "verso il paziente: server → gateway (t7 − t5)"
+    ],
+    [
+      "gateway_ritorno_mano",
+      "gateway, ritorno MANO (t9 − t7)"
+    ],
+    [
+      "gateway_pc",
+      "verso il paziente: gateway → PC (t11 − t9)"
+    ],
+    [
+      "totale_mano",
+      "totale MANO (t11 − t1)"
+    ],
+    [
+      "totale_giudizio",
+      "totale GIUDIZIO (t12 − t1)"
+    ]
+  ],
+  "titolo_pdf": "Misure senza GW del 09/11: Wi-Fi eduroam e hotspot, con e senza Tailscale — PLP-XR",
+  "sottotitolo_pdf": "PC paziente su Wi-Fi o hotspot del telefono → (Tailscale) → server IA → visore HoloLens 2",
+  "piede_pdf": "PLP-XR: misure senza GW del 09/11",
+  "grafici": [
+    "schema_punti_misura.png",
+    "grafico_latenza_percepita.png",
+    "grafico_barre_tempi.png",
+    "grafico_barre_impilate.png",
+    "grafico_server.png"
+  ],
+  "nota_grafici": null,
+  "pdf": null,
+  "appendici": [
+    [
+      "appendice_jitter_netem.md",
+      "il jitter di netem"
+    ]
+  ]
+}

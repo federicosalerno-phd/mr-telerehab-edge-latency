@@ -1,0 +1,11 @@
+16:53:51 Serve la password di sudo per tcpdump (la scrivi tu, non viene salvata).
+16:53:52 Catture avviate in /home/gwuser/catture/vid-onnx_p10-r25p05_02_gateway_20261111_165351 (filtro "tcp port 8765 or tcp port 8766 or udp port 1234"; si fermano da sole dopo 120 s)
+16:53:52 Ora avvia il programma del PC paziente. A prova finita premi Ctrl+C qui.
+16:55:52 Durata massima raggiunta (120 s): le catture si sono fermate.
+16:55:52 
+16:55:52 Fermo le catture...
+16:55:52 Lato paziente: 47981 packets captured 0 packets dropped by kernel 
+16:55:52 Lato server:   47887 packets captured 0 packets dropped by kernel 
+16:55:52 Catture salvate in: /home/gwuser/catture/vid-onnx_p10-r25p05_02_gateway_20261111_165351
+16:55:52 Per copiarle sul server, in PowerShell sul server:
+16:55:52   scp -r gwuser@<indirizzo del gateway>:/home/gwuser/catture/vid-onnx_p10-r25p05_02_gateway_20261111_165351 .

@@ -1,0 +1,11 @@
+15:00:08 Serve la password di sudo per tcpdump (la scrivi tu, non viene salvata).
+15:00:09 Catture avviate in /home/gwuser/catture/imm-tf_normale_01_gateway_20261105_150008 (filtro "tcp port 8765 or tcp port 8766 or udp port 8767"; si fermano da sole dopo 130 s)
+15:00:09 Ora avvia il programma del PC paziente. A prova finita premi Ctrl+C qui.
+15:02:20 Durata massima raggiunta (130 s): le catture si sono fermate.
+15:02:20 
+15:02:20 Fermo le catture...
+15:02:20 Lato paziente: 78218 packets captured 0 packets dropped by kernel 
+15:02:20 Lato server:   78218 packets captured 0 packets dropped by kernel 
+15:02:20 Catture salvate in: /home/gwuser/catture/imm-tf_normale_01_gateway_20261105_150008
+15:02:20 Per copiarle sul server, in PowerShell sul server:
+15:02:20   scp -r gwuser@<indirizzo del gateway>:/home/gwuser/catture/imm-tf_normale_01_gateway_20261105_150008 .

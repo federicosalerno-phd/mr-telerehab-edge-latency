@@ -1,0 +1,6 @@
+# Pacchetti del PC paziente: servono Python 3.11 o più recente (consigliato 3.12, come sul server).
+# Stesse versioni dell'ambiente del server (rete6g\venv): misure confrontabili e riproducibili.
+# Niente MediaPipe né TensorFlow: quelli servono solo al SERVER IA.
+numpy==2.4.4
+opencv-python==4.13.0.92
+websockets==16.0

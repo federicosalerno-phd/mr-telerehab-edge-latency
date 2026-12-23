@@ -1,0 +1,5 @@
+numero,blocco,profilo,tipo,ripetizione,nome,rete,rtt_min_ms,rtt_max_ms,soglia_frame,descrizione,opzioni_ponte
+1,1,senza-gw,TCP,01,{rete}_tcp_01,oggi,0,,2650,2 TCP e 2 SRT alternati sulla rete di oggi,
+2,1,senza-gw,SRT,01,{rete}_srt_01,oggi,0,,2650,2 TCP e 2 SRT alternati sulla rete di oggi,
+3,1,senza-gw,TCP,02,{rete}_tcp_02,oggi,0,,2650,2 TCP e 2 SRT alternati sulla rete di oggi,
+4,1,senza-gw,SRT,02,{rete}_srt_02,oggi,0,,2650,2 TCP e 2 SRT alternati sulla rete di oggi,

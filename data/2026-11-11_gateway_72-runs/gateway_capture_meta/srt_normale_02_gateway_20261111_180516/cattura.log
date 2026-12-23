@@ -1,0 +1,11 @@
+18:05:16 Serve la password di sudo per tcpdump (la scrivi tu, non viene salvata).
+18:05:17 Catture avviate in /home/gwuser/catture/srt_normale_02_gateway_20261111_180516 (filtro "tcp port 8765 or tcp port 8766 or udp port 1234"; si fermano da sole dopo 120 s)
+18:05:17 Ora avvia il programma del PC paziente. A prova finita premi Ctrl+C qui.
+18:07:18 Durata massima raggiunta (120 s): le catture si sono fermate.
+18:07:18 
+18:07:18 Fermo le catture...
+18:07:18 Lato paziente: 87900 packets captured 0 packets dropped by kernel 
+18:07:18 Lato server:   87900 packets captured 0 packets dropped by kernel 
+18:07:18 Catture salvate in: /home/gwuser/catture/srt_normale_02_gateway_20261111_180516
+18:07:18 Per copiarle sul server, in PowerShell sul server:
+18:07:18   scp -r gwuser@<indirizzo del gateway>:/home/gwuser/catture/srt_normale_02_gateway_20261111_180516 .

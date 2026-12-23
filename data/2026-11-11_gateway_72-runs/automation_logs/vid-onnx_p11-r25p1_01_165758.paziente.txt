@@ -1,0 +1,83 @@
+2026-11-11 16:58:02,976 [INFO] pc_paziente: Inoltro al visore 169.254.58.146: MANO -> porta 5053, GIUDIZIO -> porta 5054 (ricevute sulla porta 5055)
+2026-11-11 16:58:02,977 [INFO] pc_paziente: Collegato a ws://10.66.2.2:8765/paziente dalla porta TCP 40000 del PC: invio fino a 30 immagini/s (sorgente: webcam)
+2026-11-11 16:58:02,984 [INFO] pc_paziente: PING sulla connessione dell'orologio ws://10.66.2.2:8766/orologio, dalla porta TCP 52671 del PC
+2026-11-11 16:58:03,572 [WARNING] pc_paziente: Il PC non riesce a spedire in tempo: buttata la foto 10 (1 finora)
+2026-11-11 16:58:05,606 [WARNING] pc_paziente: Il PC non riesce a spedire in tempo: buttata la foto 71 (31 finora)
+2026-11-11 16:58:07,205 [WARNING] pc_paziente: Il PC non riesce a spedire in tempo: buttata la foto 119 (61 finora)
+2026-11-11 16:58:08,737 [WARNING] pc_paziente: Il PC non riesce a spedire in tempo: buttata la foto 165 (91 finora)
+2026-11-11 16:58:10,404 [WARNING] pc_paziente: Il PC non riesce a spedire in tempo: buttata la foto 215 (121 finora)
+2026-11-11 16:58:11,870 [WARNING] pc_paziente: Il PC non riesce a spedire in tempo: buttata la foto 259 (151 finora)
+2026-11-11 16:58:13,469 [WARNING] pc_paziente: Il PC non riesce a spedire in tempo: buttata la foto 307 (181 finora)
+2026-11-11 16:58:14,655 [INFO] pc_paziente: frame 150 | invio 13.0 img/s | MANO 145 (t11-t1 mediana 369.1 ms) | GIUDIZI 86 | ricevute 231
+2026-11-11 16:58:15,802 [WARNING] pc_paziente: Il PC non riesce a spedire in tempo: buttata la foto 377 (211 finora)
+2026-11-11 16:58:17,335 [WARNING] pc_paziente: Il PC non riesce a spedire in tempo: buttata la foto 423 (241 finora)
+2026-11-11 16:58:19,535 [WARNING] pc_paziente: Il PC non riesce a spedire in tempo: buttata la foto 489 (271 finora)
+2026-11-11 16:58:21,001 [WARNING] pc_paziente: Il PC non riesce a spedire in tempo: buttata la foto 533 (301 finora)
+2026-11-11 16:58:22,567 [WARNING] pc_paziente: Il PC non riesce a spedire in tempo: buttata la foto 580 (331 finora)
+2026-11-11 16:58:24,234 [WARNING] pc_paziente: Il PC non riesce a spedire in tempo: buttata la foto 630 (361 finora)
+2026-11-11 16:58:26,100 [WARNING] pc_paziente: Il PC non riesce a spedire in tempo: buttata la foto 686 (391 finora)
+2026-11-11 16:58:26,498 [INFO] pc_paziente: frame 300 | invio 12.9 img/s | MANO 296 (t11-t1 mediana 334.0 ms) | GIUDIZI 237 | ricevute 533
+2026-11-11 16:58:27,566 [WARNING] pc_paziente: Il PC non riesce a spedire in tempo: buttata la foto 730 (421 finora)
+2026-11-11 16:58:29,166 [WARNING] pc_paziente: Il PC non riesce a spedire in tempo: buttata la foto 778 (451 finora)
+2026-11-11 16:58:30,631 [WARNING] pc_paziente: Il PC non riesce a spedire in tempo: buttata la foto 822 (481 finora)
+2026-11-11 16:58:32,298 [WARNING] pc_paziente: Il PC non riesce a spedire in tempo: buttata la foto 872 (511 finora)
+2026-11-11 16:58:33,864 [WARNING] pc_paziente: Il PC non riesce a spedire in tempo: buttata la foto 919 (541 finora)
+2026-11-11 16:58:35,364 [WARNING] pc_paziente: Il PC non riesce a spedire in tempo: buttata la foto 964 (571 finora)
+2026-11-11 16:58:36,864 [WARNING] pc_paziente: Il PC non riesce a spedire in tempo: buttata la foto 1009 (601 finora)
+2026-11-11 16:58:38,364 [WARNING] pc_paziente: Il PC non riesce a spedire in tempo: buttata la foto 1054 (631 finora)
+2026-11-11 16:58:40,197 [WARNING] pc_paziente: Il PC non riesce a spedire in tempo: buttata la foto 1109 (661 finora)
+2026-11-11 16:58:40,276 [INFO] pc_paziente: frame 450 | invio 12.1 img/s | MANO 446 (t11-t1 mediana 383.5 ms) | GIUDIZI 387 | ricevute 833
+2026-11-11 16:58:41,695 [WARNING] pc_paziente: Il PC non riesce a spedire in tempo: buttata la foto 1154 (691 finora)
+2026-11-11 16:58:43,296 [WARNING] pc_paziente: Il PC non riesce a spedire in tempo: buttata la foto 1202 (721 finora)
+2026-11-11 16:58:45,096 [WARNING] pc_paziente: Il PC non riesce a spedire in tempo: buttata la foto 1256 (751 finora)
+2026-11-11 16:58:46,728 [WARNING] pc_paziente: Il PC non riesce a spedire in tempo: buttata la foto 1305 (781 finora)
+2026-11-11 16:58:48,362 [WARNING] pc_paziente: Il PC non riesce a spedire in tempo: buttata la foto 1354 (811 finora)
+2026-11-11 16:58:50,160 [WARNING] pc_paziente: Il PC non riesce a spedire in tempo: buttata la foto 1408 (841 finora)
+2026-11-11 16:58:51,592 [WARNING] pc_paziente: Il PC non riesce a spedire in tempo: buttata la foto 1451 (871 finora)
+2026-11-11 16:58:53,127 [WARNING] pc_paziente: Il PC non riesce a spedire in tempo: buttata la foto 1497 (901 finora)
+2026-11-11 16:58:53,427 [INFO] pc_paziente: frame 600 | invio 11.9 img/s | MANO 597 (t11-t1 mediana 369.2 ms) | GIUDIZI 537 | ricevute 1133
+2026-11-11 16:58:54,593 [WARNING] pc_paziente: Il PC non riesce a spedire in tempo: buttata la foto 1541 (931 finora)
+2026-11-11 16:58:56,093 [WARNING] pc_paziente: Il PC non riesce a spedire in tempo: buttata la foto 1586 (961 finora)
+2026-11-11 16:58:57,625 [WARNING] pc_paziente: Il PC non riesce a spedire in tempo: buttata la foto 1632 (991 finora)
+2026-11-11 16:58:59,558 [WARNING] pc_paziente: Il PC non riesce a spedire in tempo: buttata la foto 1690 (1021 finora)
+2026-11-11 16:59:01,158 [WARNING] pc_paziente: Il PC non riesce a spedire in tempo: buttata la foto 1738 (1051 finora)
+2026-11-11 16:59:02,657 [WARNING] pc_paziente: Il PC non riesce a spedire in tempo: buttata la foto 1783 (1081 finora)
+2026-11-11 16:59:04,324 [WARNING] pc_paziente: Il PC non riesce a spedire in tempo: buttata la foto 1833 (1111 finora)
+2026-11-11 16:59:06,024 [WARNING] pc_paziente: Il PC non riesce a spedire in tempo: buttata la foto 1884 (1141 finora)
+2026-11-11 16:59:06,726 [INFO] pc_paziente: frame 750 | invio 11.8 img/s | MANO 746 (t11-t1 mediana 369.6 ms) | GIUDIZI 687 | ricevute 1433
+2026-11-11 16:59:07,456 [WARNING] pc_paziente: Il PC non riesce a spedire in tempo: buttata la foto 1927 (1171 finora)
+2026-11-11 16:59:09,089 [WARNING] pc_paziente: Il PC non riesce a spedire in tempo: buttata la foto 1976 (1201 finora)
+2026-11-11 16:59:10,788 [WARNING] pc_paziente: Il PC non riesce a spedire in tempo: buttata la foto 2027 (1231 finora)
+2026-11-11 16:59:12,588 [WARNING] pc_paziente: Il PC non riesce a spedire in tempo: buttata la foto 2081 (1261 finora)
+2026-11-11 16:59:14,188 [WARNING] pc_paziente: Il PC non riesce a spedire in tempo: buttata la foto 2129 (1291 finora)
+2026-11-11 16:59:16,254 [WARNING] pc_paziente: Il PC non riesce a spedire in tempo: buttata la foto 2191 (1321 finora)
+2026-11-11 16:59:18,053 [WARNING] pc_paziente: Il PC non riesce a spedire in tempo: buttata la foto 2245 (1351 finora)
+2026-11-11 16:59:18,774 [INFO] pc_paziente: frame 900 | invio 11.9 img/s | MANO 897 (t11-t1 mediana 315.1 ms) | GIUDIZI 838 | ricevute 1735
+2026-11-11 16:59:19,718 [WARNING] pc_paziente: Il PC non riesce a spedire in tempo: buttata la foto 2295 (1381 finora)
+2026-11-11 16:59:21,318 [WARNING] pc_paziente: Il PC non riesce a spedire in tempo: buttata la foto 2343 (1411 finora)
+2026-11-11 16:59:22,852 [WARNING] pc_paziente: Il PC non riesce a spedire in tempo: buttata la foto 2389 (1441 finora)
+2026-11-11 16:59:24,451 [WARNING] pc_paziente: Il PC non riesce a spedire in tempo: buttata la foto 2437 (1471 finora)
+2026-11-11 16:59:26,118 [WARNING] pc_paziente: Il PC non riesce a spedire in tempo: buttata la foto 2487 (1501 finora)
+2026-11-11 16:59:27,684 [WARNING] pc_paziente: Il PC non riesce a spedire in tempo: buttata la foto 2534 (1531 finora)
+2026-11-11 16:59:29,350 [WARNING] pc_paziente: Il PC non riesce a spedire in tempo: buttata la foto 2584 (1561 finora)
+2026-11-11 16:59:31,159 [INFO] pc_paziente: frame 1050 | invio 11.9 img/s | MANO 1047 (t11-t1 mediana 311.8 ms) | GIUDIZI 988 | ricevute 2035
+2026-11-11 16:59:31,250 [WARNING] pc_paziente: Il PC non riesce a spedire in tempo: buttata la foto 2641 (1591 finora)
+2026-11-11 16:59:32,682 [WARNING] pc_paziente: Il PC non riesce a spedire in tempo: buttata la foto 2684 (1621 finora)
+2026-11-11 16:59:32,983 [INFO] pc_paziente: Fine della prova: passati 90 s
+2026-11-11 16:59:34,027 [INFO] pc_paziente: Prova finita per: durata, dopo 91.0 s
+2026-11-11 16:59:34,027 [INFO] pc_paziente: Frame inviati 1066 a 11.9 img/s (buttati in coda 1628) | MANO 1066 (mano trovata nel 100%) | GIUDIZI 1007 | ricevute del visore 1066 + 1007
+2026-11-11 16:59:34,027 [INFO] pc_paziente:                                         mediana      p95   (ms)
+2026-11-11 16:59:34,027 [INFO] pc_paziente: compressione JPEG (PC)                     1.82     2.27
+2026-11-11 16:59:34,027 [INFO] pc_paziente: mano: totale (t11 - t1)                  359.36   521.20
+2026-11-11 16:59:34,027 [INFO] pc_paziente: mano: server (t5 - t4)                    12.12    13.23
+2026-11-11 16:59:34,027 [INFO] pc_paziente: mano: rete PC-server andata+ritorno      347.00   509.36
+2026-11-11 16:59:34,027 [INFO] pc_paziente: giudizio: totale (t12 - t1)              369.58   525.59
+2026-11-11 16:59:34,027 [INFO] pc_paziente: giudizio: server (t6 - t4)                16.21    17.95
+2026-11-11 16:59:34,027 [INFO] pc_paziente: inoltro al visore (dentro il PC)           0.05     0.08
+2026-11-11 16:59:34,027 [INFO] pc_paziente: visore: rete andata+ritorno (mano)         2.64     8.09
+2026-11-11 16:59:34,027 [INFO] pc_paziente: stima t1 -> mano nel visore              361.80   522.82
+2026-11-11 16:59:34,027 [INFO] pc_paziente: stima t1 -> mano applicata nel visore    371.29   530.24
+2026-11-11 16:59:34,027 [INFO] pc_paziente: ping: RTT                                  1.70     2.00
+2026-11-11 16:59:34,027 [INFO] pc_paziente: scarto orologi server - PC                0.153 ms  (dal 10% di PING più veloci)
+2026-11-11 16:59:34,027 [INFO] pc_paziente: PING: 91 sulla connessione separata (--porta-orologio 8766), ricadute sulla principale 0
+2026-11-11 16:59:34,027 [INFO] pc_paziente: Misure salvate in C:\PLP\PC PAZIENTE\misure\vid-onnx_p11-r25p1_01_paziente_20261111_165802

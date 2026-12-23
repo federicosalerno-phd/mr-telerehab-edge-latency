@@ -1,0 +1,136 @@
+{
+  "ruolo": "server_ia",
+  "paziente": "('192.0.2.90', 49352)",
+  "tcp_nodelay": true,
+  "config": {
+    "host": "0.0.0.0",
+    "porta": 8765,
+    "modello_lstm": "C:\\Users\\user\\Desktop\\PLP-XR\\SERVER IA\\modelli\\model_real_4p_best.h5",
+    "modello_mano": "C:\\Users\\user\\Desktop\\PLP-XR\\SERVER IA\\modelli\\hand_landmarker.task",
+    "posizione_camera": "frontale",
+    "inverti_normale_palmo": false,
+    "soglia_confidenza": 0.6,
+    "conferme_giudizio": 1,
+    "esercizi": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "durata_esercizio_s": 30.0,
+    "cartella_misure": "C:\\Users\\user\\Desktop\\PLP-XR\\SERVER IA\\misure",
+    "nome_prova": "giornata",
+    "una_sessione": false
+  },
+  "ambiente": {
+    "computer": "server-pc",
+    "sistema": "Windows-11-10.0.26200-SP0",
+    "processore": "Intel64 Family 6 Model 85 Stepping 4, GenuineIntel",
+    "python": "3.12.7",
+    "pacchetti": {
+      "numpy": "2.4.4",
+      "opencv-python": "4.13.0.92",
+      "mediapipe": "0.10.33",
+      "tensorflow": "2.21.0",
+      "tf-keras": "2.21.0",
+      "websockets": "16.0"
+    }
+  },
+  "orologio": {
+    "metodo": "GetSystemTimePreciseAsFileTime",
+    "passo_sistema_ns": 1000800,
+    "python": "3.12.7",
+    "sistema": "Windows-11-10.0.26200-SP0"
+  },
+  "ordine_ossa": [
+    "palmo",
+    "pollice_metacarpo",
+    "pollice_prossimale",
+    "pollice_distale",
+    "indice_metacarpo",
+    "indice_prossimale",
+    "indice_intermedia",
+    "indice_distale",
+    "medio_metacarpo",
+    "medio_prossimale",
+    "medio_intermedia",
+    "medio_distale",
+    "anulare_metacarpo",
+    "anulare_prossimale",
+    "anulare_intermedia",
+    "anulare_distale",
+    "mignolo_metacarpo",
+    "mignolo_prossimale",
+    "mignolo_intermedia",
+    "mignolo_distale"
+  ],
+  "righe_registrate": {
+    "server_frame.csv": 3473,
+    "server_giudizi.csv": 3412
+  },
+  "riepilogo": {
+    "frame_ricevuti": 3473,
+    "frame_elaborati": 3473,
+    "frame_scartati_coda": 0,
+    "frame_non_validi": 0,
+    "messaggi_non_validi": 0,
+    "giudizi_inviati": 3412,
+    "lstm_saltate": 2,
+    "mani_trovate_percento": 89.2,
+    "fps_ingresso": 29.01,
+    "deriva_orologio_ms": -2.952,
+    "durate_us": {
+      "attesa_us": {
+        "n": 3473,
+        "mediana": 69.7,
+        "p95": 144.7,
+        "massimo": 4495.5,
+        "media": 80.069
+      },
+      "decodifica_us": {
+        "n": 3473,
+        "mediana": 954.2,
+        "p95": 1114.16,
+        "massimo": 1659.4,
+        "media": 960.384
+      },
+      "mediapipe_us": {
+        "n": 3473,
+        "mediana": 20930.5,
+        "p95": 21608.02,
+        "massimo": 24753.8,
+        "media": 20266.931
+      },
+      "scena_us": {
+        "n": 3473,
+        "mediana": 580.3,
+        "p95": 640.98,
+        "massimo": 1783.0,
+        "media": 524.798
+      },
+      "server_mano_us": {
+        "n": 3473,
+        "mediana": 22916.8,
+        "p95": 23620.18,
+        "massimo": 27522.3,
+        "media": 22191.228
+      },
+      "lstm_us": {
+        "n": 3412,
+        "mediana": 16892.2,
+        "p95": 17696.795,
+        "massimo": 19063.5,
+        "media": 16897.966
+      },
+      "server_giudizio_us": {
+        "n": 3412,
+        "mediana": 40535.6,
+        "p95": 41704.775,
+        "massimo": 45891.0,
+        "media": 39969.705
+      }
+    }
+  }
+}

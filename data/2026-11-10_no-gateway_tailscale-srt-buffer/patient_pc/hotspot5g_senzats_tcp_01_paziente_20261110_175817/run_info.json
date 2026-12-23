@@ -1,0 +1,279 @@
+{
+  "ruolo": "pc_paziente",
+  "config": {
+    "server": "ws://192.0.2.117:8765/paziente",
+    "sorgente": "webcam",
+    "camera": 0,
+    "backend": "dshow",
+    "larghezza": 640,
+    "altezza": 480,
+    "fps": 30.0,
+    "qualita": 70,
+    "secondi": 90.0,
+    "visore": "169.254.58.146",
+    "porta_mano": 5053,
+    "porta_giudizio": 5054,
+    "porta_locale": 5055,
+    "porta_tcp_locale": 40000,
+    "porta_orologio": 8766,
+    "host_orologio": null,
+    "nome_prova": "hotspot5g_senzats_tcp_01",
+    "cartella_misure": "C:\\PLP\\PC PAZIENTE\\misure",
+    "attesa_connessione_s": 60.0
+  },
+  "ambiente": {
+    "computer": "ZBOOK-PC",
+    "sistema": "Windows-11-10.0.26300-SP0",
+    "processore": "Intel64 Family 6 Model 186 Stepping 2, GenuineIntel",
+    "python": "3.12.10",
+    "pacchetti": {
+      "numpy": "2.4.4",
+      "opencv-python": "4.13.0.92",
+      "mediapipe": null,
+      "tensorflow": null,
+      "tf-keras": null,
+      "websockets": "16.0"
+    }
+  },
+  "orologio": {
+    "metodo": "GetSystemTimePreciseAsFileTime",
+    "passo_sistema_ns": 15954600,
+    "python": "3.12.10",
+    "sistema": "Windows-11-10.0.26300-SP0"
+  },
+  "sorgente": {
+    "tipo": "webcam",
+    "indice": 0,
+    "backend_richiesto": "dshow",
+    "backend": "DSHOW",
+    "formato_webcam": "YUY2",
+    "larghezza_webcam": 640,
+    "altezza_webcam": 480,
+    "fps_dichiarati_webcam": 30.0,
+    "larghezza": 640,
+    "altezza": 480,
+    "fps_massimi": 30.0,
+    "saltate_perche_troppo_veloce": 0
+  },
+  "porta_tcp_pc": 40000,
+  "righe_registrate": {
+    "paziente_frame.csv": 2695,
+    "paziente_messaggi.csv": 5331,
+    "paziente_ricevute.csv": 5331,
+    "paziente_ping.csv": 91
+  },
+  "riepilogo": {
+    "frame_inviati": 2695,
+    "frame_scartati_coda": 0,
+    "fps_invio": 30.01,
+    "mani_ricevute": 2695,
+    "mani_presenti_percento": 99.9,
+    "giudizi_ricevuti": 2636,
+    "frame_senza_mano_di_ritorno": 0,
+    "messaggi_non_validi": 0,
+    "inoltri": {
+      "mano": 2695,
+      "giudizio": 2636,
+      "errori_invio": 0,
+      "errori_ricezione": 0,
+      "pacchetti_estranei": 0
+    },
+    "ricevute": {
+      "mano": 2695,
+      "giudizio": 2636,
+      "non_abbinate": 0,
+      "non_valide": 0,
+      "anomale": 0
+    },
+    "scarto_orologi_ping_veloci_us": 961892.7,
+    "tempi_us": {
+      "intervallo_invio_us": {
+        "n": 2694,
+        "mediana": 33272.8,
+        "p95": 34973.69,
+        "massimo": 40077.2,
+        "media": 33324.239
+      },
+      "compressione_us": {
+        "n": 2695,
+        "mediana": 1135.2,
+        "p95": 1817.79,
+        "massimo": 6466.6,
+        "media": 1208.21
+      },
+      "attesa_invio_us": {
+        "n": 2695,
+        "mediana": 188.1,
+        "p95": 425.42,
+        "massimo": 5017.2,
+        "media": 226.877
+      },
+      "mano_totale_us": {
+        "n": 2695,
+        "mediana": 72695.2,
+        "p95": 88262.68,
+        "massimo": 150478.7,
+        "media": 73956.562
+      },
+      "mano_server_us": {
+        "n": 2695,
+        "mediana": 11184.4,
+        "p95": 12401.54,
+        "massimo": 36068.1,
+        "media": 11447.309
+      },
+      "mano_rete_us": {
+        "n": 2695,
+        "mediana": 61269.0,
+        "p95": 76361.09,
+        "massimo": 138572.9,
+        "media": 62509.253
+      },
+      "giudizio_totale_us": {
+        "n": 2636,
+        "mediana": 76525.95,
+        "p95": 91669.0,
+        "massimo": 155050.2,
+        "media": 77675.978
+      },
+      "giudizio_server_us": {
+        "n": 2636,
+        "mediana": 15228.9,
+        "p95": 16555.775,
+        "massimo": 42775.0,
+        "media": 15495.344
+      },
+      "giudizio_rete_us": {
+        "n": 2636,
+        "mediana": 61093.65,
+        "p95": 75912.025,
+        "massimo": 138659.8,
+        "media": 62180.633
+      },
+      "inoltro_us": {
+        "n": 5331,
+        "mediana": 38.4,
+        "p95": 75.6,
+        "massimo": 866.6,
+        "media": 41.843
+      },
+      "visore_rete_mano_us": {
+        "n": 2695,
+        "mediana": 1805.2,
+        "p95": 4565.83,
+        "massimo": 13868.2,
+        "media": 2223.848
+      },
+      "visore_dentro_mano_us": {
+        "n": 2695,
+        "mediana": 8378.7,
+        "p95": 17801.69,
+        "massimo": 28795.7,
+        "media": 8535.512
+      },
+      "visore_mostrato_mano_us": {
+        "n": 2624,
+        "mediana": 8148.05,
+        "p95": 17769.135,
+        "massimo": 28792.5,
+        "media": 8411.078
+      },
+      "stima_t1_al_visore_mano_us": {
+        "n": 2695,
+        "mediana": 73858.6,
+        "p95": 89434.285,
+        "massimo": 151197.3,
+        "media": 75119.406
+      },
+      "stima_t1_mostrato_mano_us": {
+        "n": 2624,
+        "mediana": 82544.125,
+        "p95": 98468.79,
+        "massimo": 162228.1,
+        "media": 83088.015
+      },
+      "visore_rete_giudizio_us": {
+        "n": 2636,
+        "mediana": 1882.75,
+        "p95": 4699.75,
+        "massimo": 16198.9,
+        "media": 2264.832
+      },
+      "visore_dentro_giudizio_us": {
+        "n": 2636,
+        "mediana": 8168.5,
+        "p95": 17459.625,
+        "massimo": 28968.4,
+        "media": 8363.581
+      },
+      "visore_mostrato_giudizio_us": {
+        "n": 2563,
+        "mediana": 7919.3,
+        "p95": 17414.32,
+        "massimo": 28965.9,
+        "media": 8223.863
+      },
+      "stima_t1_al_visore_giudizio_us": {
+        "n": 2636,
+        "mediana": 77823.7,
+        "p95": 93095.175,
+        "massimo": 155950.15,
+        "media": 78840.956
+      },
+      "stima_t1_mostrato_giudizio_us": {
+        "n": 2563,
+        "mediana": 85188.9,
+        "p95": 101221.395,
+        "massimo": 163303.25,
+        "media": 86642.192
+      },
+      "ping_rtt_us": {
+        "n": 91,
+        "mediana": 46913.8,
+        "p95": 61031.85,
+        "massimo": 76416.2,
+        "media": 46945.61
+      },
+      "ping_scarto_us": {
+        "n": 91,
+        "mediana": 967041.0,
+        "p95": 974046.5,
+        "massimo": 982158.1,
+        "media": 967191.86
+      }
+    },
+    "motivo_fine": "durata",
+    "durata_s": 91.27,
+    "sorgente": {
+      "tipo": "webcam",
+      "indice": 0,
+      "backend_richiesto": "dshow",
+      "backend": "DSHOW",
+      "formato_webcam": "YUY2",
+      "larghezza_webcam": 640,
+      "altezza_webcam": 480,
+      "fps_dichiarati_webcam": 30.0,
+      "larghezza": 640,
+      "altezza": 480,
+      "fps_massimi": 30.0,
+      "saltate_perche_troppo_veloce": 0
+    },
+    "ping": {
+      "connessione": "separata",
+      "porta_orologio": 8766,
+      "url_orologio": "ws://192.0.2.117:8766/orologio",
+      "ricadute": 0,
+      "ping_inviati": 91,
+      "messaggi_non_validi": 0,
+      "tratti": [
+        {
+          "connessione": "separata",
+          "porta_server": 8766,
+          "porta_pc": 58557,
+          "primo_seq": 0,
+          "ultimo_seq": 90
+        }
+      ]
+    }
+  }
+}

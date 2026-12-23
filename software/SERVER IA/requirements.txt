@@ -1,0 +1,7 @@
+# Dipendenze del SERVER IA e di client_prova.py
+# (sono già tutte installate nell'ambiente ..\rete6g\venv)
+websockets>=13.0
+numpy>=1.24
+opencv-python>=4.8
+mediapipe>=0.10
+tf-keras>=2.16

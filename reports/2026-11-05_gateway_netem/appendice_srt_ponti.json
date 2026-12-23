@@ -1,0 +1,182 @@
+[
+  {
+    "prova": "srt_normale_01",
+    "rtt_ms": 2.19,
+    "sonde_ms": [
+      3.76,
+      2.19,
+      2.19
+    ],
+    "buffer_andata_ms": 20,
+    "buffer_ritorno_ms": 20,
+    "video_mandati": 63460.0,
+    "video_mancanti": 0.0,
+    "video_rimandati": 0.0,
+    "ritorno_mandati": 5331.0,
+    "ritorno_mancanti": 0.0,
+    "ritorno_rimandati": 0.0,
+    "manca": []
+  },
+  {
+    "prova": "srt_normale_02",
+    "rtt_ms": 1.96,
+    "sonde_ms": [
+      3.42,
+      1.96,
+      1.89
+    ],
+    "buffer_andata_ms": 20,
+    "buffer_ritorno_ms": 20,
+    "video_mandati": 66474.0,
+    "video_mancanti": 0.0,
+    "video_rimandati": 0.0,
+    "ritorno_mandati": 5329.0,
+    "ritorno_mancanti": 0.0,
+    "ritorno_rimandati": 0.0,
+    "manca": []
+  },
+  {
+    "prova": "srt_perdita001_01",
+    "rtt_ms": 107.3,
+    "sonde_ms": [
+      107.3,
+      99.87,
+      110.75
+    ],
+    "buffer_andata_ms": 268,
+    "buffer_ritorno_ms": 20,
+    "video_mandati": 56510.0,
+    "video_mancanti": 5.0,
+    "video_rimandati": 9.0,
+    "ritorno_mandati": 5331.0,
+    "ritorno_mancanti": 0.0,
+    "ritorno_rimandati": 0.0,
+    "manca": []
+  },
+  {
+    "prova": "srt_perdita01_01",
+    "rtt_ms": 103.89,
+    "sonde_ms": [
+      103.61,
+      104.0,
+      103.89
+    ],
+    "buffer_andata_ms": 260,
+    "buffer_ritorno_ms": 20,
+    "video_mandati": 56565.0,
+    "video_mancanti": 53.0,
+    "video_rimandati": 107.0,
+    "ritorno_mandati": 5335.0,
+    "ritorno_mancanti": 7.0,
+    "ritorno_rimandati": 13.0,
+    "manca": []
+  },
+  {
+    "prova": "srt_perdita1_01",
+    "rtt_ms": 95.46,
+    "sonde_ms": [
+      86.32,
+      111.06,
+      95.46
+    ],
+    "buffer_andata_ms": 239,
+    "buffer_ritorno_ms": 20,
+    "video_mandati": 59329.0,
+    "video_mancanti": 617.0,
+    "video_rimandati": 1437.0,
+    "ritorno_mandati": 5343.0,
+    "ritorno_mancanti": 62.0,
+    "ritorno_rimandati": 129.0,
+    "manca": []
+  },
+  {
+    "prova": "srt_perdita1_02",
+    "rtt_ms": 98.98,
+    "sonde_ms": [
+      98.11,
+      98.98,
+      100.01
+    ],
+    "buffer_andata_ms": 247,
+    "buffer_ritorno_ms": 20,
+    "video_mandati": 59354.0,
+    "video_mancanti": 612.0,
+    "video_rimandati": 1429.0,
+    "ritorno_mandati": 5345.0,
+    "ritorno_mancanti": 62.0,
+    "ritorno_rimandati": 125.0,
+    "manca": []
+  },
+  {
+    "prova": "srt_ritardo10-perdita1_01",
+    "rtt_ms": 23.87,
+    "sonde_ms": [
+      24.7,
+      23.25,
+      23.87
+    ],
+    "buffer_andata_ms": 60,
+    "buffer_ritorno_ms": 20,
+    "video_mandati": 55796.0,
+    "video_mancanti": 540.0,
+    "video_rimandati": 889.0,
+    "ritorno_mandati": 5331.0,
+    "ritorno_mancanti": 40.0,
+    "ritorno_rimandati": 65.0,
+    "manca": []
+  },
+  {
+    "prova": "srt_ritardo50j5_01",
+    "rtt_ms": 105.3,
+    "sonde_ms": [
+      105.3,
+      100.84,
+      107.76
+    ],
+    "buffer_andata_ms": 263,
+    "buffer_ritorno_ms": 20,
+    "video_mandati": 62912.0,
+    "video_mancanti": 0.0,
+    "video_rimandati": 0.0,
+    "ritorno_mandati": 5345.0,
+    "ritorno_mancanti": 0.0,
+    "ritorno_rimandati": 0.0,
+    "manca": []
+  },
+  {
+    "prova": "srt_ritardo50j5_02",
+    "rtt_ms": 104.82,
+    "sonde_ms": [
+      108.84,
+      103.24,
+      104.82
+    ],
+    "buffer_andata_ms": 262,
+    "buffer_ritorno_ms": 20,
+    "video_mandati": 62031.0,
+    "video_mancanti": 0.0,
+    "video_rimandati": 0.0,
+    "ritorno_mandati": 5345.0,
+    "ritorno_mancanti": 0.0,
+    "ritorno_rimandati": 0.0,
+    "manca": []
+  },
+  {
+    "prova": "srt_solo-perdita1_01",
+    "rtt_ms": 3.59,
+    "sonde_ms": [
+      4.75,
+      3.59,
+      2.47
+    ],
+    "buffer_andata_ms": 20,
+    "buffer_ritorno_ms": 20,
+    "video_mandati": 56082.0,
+    "video_mancanti": 534.0,
+    "video_rimandati": 537.0,
+    "ritorno_mandati": 5327.0,
+    "ritorno_mancanti": 51.0,
+    "ritorno_rimandati": 51.0,
+    "manca": []
+  }
+]

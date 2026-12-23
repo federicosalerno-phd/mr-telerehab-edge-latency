@@ -1,0 +1,5 @@
+tcpdump: listening on eno1, link-type EN10MB (Ethernet), snapshot length 262144 bytes
+885093 packets captured
+885093 packets received by filter
+0 packets dropped by kernel
+182 packets dropped by interface

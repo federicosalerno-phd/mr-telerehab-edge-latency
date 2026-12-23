@@ -1,0 +1,6 @@
+2026-11-11 16:47:40,579 [INFO] srt: libsrt 1.4.2 caricata da C:\PLP\PONTE SRT\srt_dll\libsrt.dll (timer di Windows a 1 ms: sì)
+2026-11-11 16:47:40,581 [INFO] ponte_srt: Ponte ZBOOK pronto su 127.0.0.1:8865 -> SRT udp://10.66.2.2:1234, pacchetti da 1316 byte. Ora: python pc_paziente.py --server ws://127.0.0.1:8865/paziente --host-orologio 10.66.2.2 ...
+2026-11-11 16:47:45,266 [INFO] ponte_srt: pc_paziente.py collegato da 127.0.0.1:52647: apro SRT verso 10.66.2.2:1234
+2026-11-11 16:47:45,697 [INFO] ponte_srt: SRT collegato a 10.66.2.2:1234: RTT misurato 53.8 ms (sonde [54.1, 53.8, 53.4]) -> latenza andata 134 ms, ritorno 20 ms
+2026-11-11 16:49:17,245 [INFO] ponte_srt: Prova finita (l'altro ponte ha chiuso SRT). Statistiche SRT in C:\PLP\PONTE SRT\misure\srt_p09-r25p01_02_ponte_zbook_20261111_164745
+2026-11-11 16:49:18,643 [INFO] ponte_srt: Ponte fermato (Ctrl+C)

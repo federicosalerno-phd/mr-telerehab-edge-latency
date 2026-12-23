@@ -1,0 +1,342 @@
+### prima: 2026-11-11T17:16:27,120700406+01:00
+### uname -a
+Linux z420 5.15.0-179-generic #189-Ubuntu SMP Tue May 5 18:20:56 UTC 2026 x86_64 x86_64 x86_64 GNU/Linux
+### ip -br addr
+lo               UNKNOWN        127.0.0.1/8 ::1/128 
+ens1             UP             192.0.2.96/26 10.0.2.1/30 10.66.2.1/30 fe80::b214:b7da:1ed3:8c5f/64 
+eno1             UP             192.0.2.95/26 10.0.1.2/30 10.66.1.2/30 fe80::a0bf:d498:319f:ab5d/64 
+virbr0           DOWN           192.168.122.1/24 
+virbr1           DOWN           192.168.100.1/24 
+### ip route
+default via 192.0.2.126 dev ens1 proto static metric 100 
+default via 192.0.2.126 dev eno1 proto static metric 101 
+10.0.1.0/30 dev eno1 proto kernel scope link src 10.0.1.2 
+10.0.2.0/30 dev ens1 proto kernel scope link src 10.0.2.1 
+10.66.1.0/30 dev eno1 proto kernel scope link src 10.66.1.2 
+10.66.2.0/30 dev ens1 proto kernel scope link src 10.66.2.1 
+192.0.2.64/26 dev ens1 proto kernel scope link src 192.0.2.96 metric 100 
+192.0.2.64/26 dev eno1 proto kernel scope link src 192.0.2.95 metric 101 
+192.0.2.93 dev eno1 scope link src 192.0.2.95 
+169.254.0.0/16 dev virbr0 scope link metric 1000 linkdown 
+192.168.100.0/24 dev virbr1 proto kernel scope link src 192.168.100.1 linkdown 
+192.168.122.0/24 dev virbr0 proto kernel scope link src 192.168.122.1 linkdown 
+### ip neigh (chi il gateway crede di trovare dietro ogni scheda)
+192.0.2.117 dev ens1 lladdr 02:00:00:00:00:01 DELAY
+192.0.2.97 dev ens1 lladdr 02:00:00:00:00:03 STALE
+192.0.2.99 dev ens1 lladdr 02:00:00:00:00:0e STALE
+10.66.1.1 dev eno1 lladdr 02:00:00:00:00:06 REACHABLE
+192.0.2.123 dev ens1 lladdr 02:00:00:00:00:0c STALE
+192.0.2.123 dev eno1 lladdr 02:00:00:00:00:0c STALE
+192.0.2.124 dev ens1 lladdr 02:00:00:00:00:09 REACHABLE
+192.0.2.124 dev eno1 lladdr 02:00:00:00:00:09 STALE
+10.66.2.2 dev ens1 lladdr 02:00:00:00:00:01 STALE
+192.0.2.125 dev ens1 lladdr 02:00:00:00:00:0b STALE
+192.0.2.126 dev ens1 lladdr 02:00:00:00:00:02 REACHABLE
+192.0.2.126 dev eno1 lladdr 02:00:00:00:00:02 DELAY
+192.0.2.86 dev ens1  FAILED
+192.0.2.117 dev eno1 lladdr 02:00:00:00:00:01 STALE
+192.0.2.87 dev ens1 lladdr 02:00:00:00:00:0d STALE
+192.0.2.88 dev ens1 lladdr 02:00:00:00:00:0d STALE
+192.0.2.89 dev ens1 lladdr 02:00:00:00:00:04 STALE
+192.0.2.90 dev ens1 lladdr 02:00:00:00:00:06 DELAY
+192.0.2.97 dev eno1 lladdr 02:00:00:00:00:03 STALE
+192.0.2.90 dev eno1 lladdr 02:00:00:00:00:06 STALE
+192.0.2.91 dev ens1  FAILED
+192.0.2.99 dev eno1 lladdr 02:00:00:00:00:0e STALE
+192.0.2.92 dev ens1 lladdr 02:00:00:00:00:07 STALE
+192.0.2.92 dev eno1 lladdr 02:00:00:00:00:07 STALE
+192.0.2.93 dev ens1 lladdr 02:00:00:00:00:08 STALE
+192.0.2.93 dev eno1  FAILED
+### filtro di tcpdump: tcp port 8765 or tcp port 8766 or udp port 1234
+### tc -s qdisc show
+qdisc noqueue 0: dev lo root refcnt 2 
+ Sent 0 bytes 0 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc prio 1: dev ens1 root refcnt 2 bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1
+ Sent 33808559 bytes 23495 pkt (dropped 487, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc netem 30: dev ens1 parent 1:3 limit 100000 delay 25ms loss gemodel p 1% r 30% 1-h 70% 1-k 0.1% rate 10Gbit
+ Sent 33786000 bytes 23228 pkt (dropped 487, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc prio 1: dev eno1 root refcnt 2 bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1
+ Sent 1132521 bytes 8349 pkt (dropped 170, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc netem 30: dev eno1 parent 1:3 limit 100000 delay 25ms loss gemodel p 1% r 30% 1-h 70% 1-k 0.1% rate 10Gbit
+ Sent 1117881 bytes 8207 pkt (dropped 170, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc noqueue 0: dev virbr0 root refcnt 2 
+ Sent 0 bytes 0 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc noqueue 0: dev virbr1 root refcnt 2 
+ Sent 0 bytes 0 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+### tc qdisc show dev ens1
+qdisc prio 1: root refcnt 2 bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1
+qdisc netem 30: parent 1:3 limit 100000 delay 25ms loss gemodel p 1% r 30% 1-h 70% 1-k 0.1% rate 10Gbit
+### tc filter show dev ens1
+filter parent 1: protocol ip pref 2 u32 chain 0 
+filter parent 1: protocol ip pref 2 u32 chain 0 fh 800: ht divisor 1 
+filter parent 1: protocol ip pref 2 u32 chain 0 fh 800::800 order 2048 key ht 800 bkt 0 flowid 1:3 not_in_hw 
+  match 0a420202/ffffffff at 16
+  match 00060000/00ff0000 at 8
+  match 0000223d/0000ffff at 20
+filter parent 1: protocol ip pref 2 u32 chain 0 fh 800::801 order 2049 key ht 800 bkt 0 flowid 1:3 not_in_hw 
+  match 0a420202/ffffffff at 16
+  match 00110000/00ff0000 at 8
+  match 000004d2/0000ffff at 20
+### tc qdisc show dev eno1
+qdisc prio 1: root refcnt 2 bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1
+qdisc netem 30: parent 1:3 limit 100000 delay 25ms loss gemodel p 1% r 30% 1-h 70% 1-k 0.1% rate 10Gbit
+### tc filter show dev eno1
+filter parent 1: protocol ip pref 2 u32 chain 0 
+filter parent 1: protocol ip pref 2 u32 chain 0 fh 800: ht divisor 1 
+filter parent 1: protocol ip pref 2 u32 chain 0 fh 800::800 order 2048 key ht 800 bkt 0 flowid 1:3 not_in_hw 
+  match 0a420101/ffffffff at 16
+  match 00060000/00ff0000 at 8
+  match 223d0000/ffff0000 at 20
+filter parent 1: protocol ip pref 2 u32 chain 0 fh 800::801 order 2049 key ht 800 bkt 0 flowid 1:3 not_in_hw 
+  match 0a420101/ffffffff at 16
+  match 00110000/00ff0000 at 8
+  match 04d20000/ffff0000 at 20
+### sysctl
+net.ipv4.ip_forward = 1
+net.ipv4.conf.all.send_redirects = 0
+net.ipv4.conf.all.arp_ignore = 1
+net.ipv4.conf.all.arp_announce = 2
+net.ipv4.conf.all.rp_filter = 0
+### timedatectl
+               Local time: Wed 2026-11-11 17:16:27 CET
+           Universal time: Wed 2026-11-11 16:16:27 UTC
+                 RTC time: Wed 2026-11-11 16:16:27
+                Time zone: Europe/Rome (CET, +0100)
+System clock synchronized: yes
+              NTP service: active
+          RTC in local TZ: no
+### chronyc tracking
+Reference ID    : C1CC72E9 (ntp2.inrim.it)
+Stratum         : 2
+Ref time (UTC)  : Wed Nov 11 16:13:12 2026
+System time     : 0.000002102 seconds slow of NTP time
+Last offset     : -0.000000401 seconds
+RMS offset      : 0.000275087 seconds
+Frequency       : 9.612 ppm slow
+Residual freq   : -0.000 ppm
+Skew            : 0.107 ppm
+Root delay      : 0.002127990 seconds
+Root dispersion : 0.000733898 seconds
+Update interval : 1034.7 seconds
+Leap status     : Normal
+### ethtool -k eno1 (pacchetti uniti dalla scheda: GRO, TSO)
+tcp-segmentation-offload: off
+generic-segmentation-offload: off
+generic-receive-offload: off
+large-receive-offload: off [fixed]
+### ethtool -T eno1 (orari presi dalla scheda)
+Time stamping parameters for eno1:
+Capabilities:
+	hardware-transmit
+	software-transmit
+	hardware-receive
+	software-receive
+	software-system-clock
+	hardware-raw-clock
+PTP Hardware Clock: 0
+Hardware Transmit Timestamp Modes:
+	off
+	on
+Hardware Receive Filter Modes:
+	none
+	all
+	ptpv1-l4-sync
+	ptpv1-l4-delay-req
+	ptpv2-l4-sync
+	ptpv2-l4-delay-req
+	ptpv2-l2-sync
+	ptpv2-l2-delay-req
+	ptpv2-event
+	ptpv2-sync
+	ptpv2-delay-req
+### ethtool -k ens1 (pacchetti uniti dalla scheda: GRO, TSO)
+tcp-segmentation-offload: off
+generic-segmentation-offload: off
+generic-receive-offload: off
+large-receive-offload: off [fixed]
+### ethtool -T ens1 (orari presi dalla scheda)
+Time stamping parameters for ens1:
+Capabilities:
+	software-receive
+	software-system-clock
+PTP Hardware Clock: none
+Hardware Transmit Timestamp Modes: none
+Hardware Receive Filter Modes: none
+### dopo: 2026-11-11T17:18:28,601930082+01:00
+### uname -a
+Linux z420 5.15.0-179-generic #189-Ubuntu SMP Tue May 5 18:20:56 UTC 2026 x86_64 x86_64 x86_64 GNU/Linux
+### ip -br addr
+lo               UNKNOWN        127.0.0.1/8 ::1/128 
+ens1             UP             192.0.2.96/26 10.0.2.1/30 10.66.2.1/30 fe80::b214:b7da:1ed3:8c5f/64 
+eno1             UP             192.0.2.95/26 10.0.1.2/30 10.66.1.2/30 fe80::a0bf:d498:319f:ab5d/64 
+virbr0           DOWN           192.168.122.1/24 
+virbr1           DOWN           192.168.100.1/24 
+### ip route
+default via 192.0.2.126 dev ens1 proto static metric 100 
+default via 192.0.2.126 dev eno1 proto static metric 101 
+10.0.1.0/30 dev eno1 proto kernel scope link src 10.0.1.2 
+10.0.2.0/30 dev ens1 proto kernel scope link src 10.0.2.1 
+10.66.1.0/30 dev eno1 proto kernel scope link src 10.66.1.2 
+10.66.2.0/30 dev ens1 proto kernel scope link src 10.66.2.1 
+192.0.2.64/26 dev ens1 proto kernel scope link src 192.0.2.96 metric 100 
+192.0.2.64/26 dev eno1 proto kernel scope link src 192.0.2.95 metric 101 
+192.0.2.93 dev eno1 scope link src 192.0.2.95 
+169.254.0.0/16 dev virbr0 scope link metric 1000 linkdown 
+192.168.100.0/24 dev virbr1 proto kernel scope link src 192.168.100.1 linkdown 
+192.168.122.0/24 dev virbr0 proto kernel scope link src 192.168.122.1 linkdown 
+### ip neigh (chi il gateway crede di trovare dietro ogni scheda)
+192.0.2.117 dev ens1 lladdr 02:00:00:00:00:01 STALE
+192.0.2.97 dev ens1 lladdr 02:00:00:00:00:03 STALE
+192.0.2.99 dev ens1 lladdr 02:00:00:00:00:0e STALE
+10.66.1.1 dev eno1 lladdr 02:00:00:00:00:06 STALE
+192.0.2.123 dev ens1 lladdr 02:00:00:00:00:0c STALE
+192.0.2.123 dev eno1 lladdr 02:00:00:00:00:0c STALE
+192.0.2.124 dev ens1 lladdr 02:00:00:00:00:09 DELAY
+192.0.2.124 dev eno1 lladdr 02:00:00:00:00:09 STALE
+10.66.2.2 dev ens1 lladdr 02:00:00:00:00:01 STALE
+192.0.2.125 dev ens1 lladdr 02:00:00:00:00:0b STALE
+192.0.2.126 dev ens1 lladdr 02:00:00:00:00:02 DELAY
+192.0.2.126 dev eno1 lladdr 02:00:00:00:00:02 STALE
+192.0.2.86 dev ens1  FAILED
+192.0.2.117 dev eno1 lladdr 02:00:00:00:00:01 STALE
+192.0.2.87 dev ens1 lladdr 02:00:00:00:00:0d STALE
+192.0.2.88 dev ens1 lladdr 02:00:00:00:00:0d STALE
+192.0.2.89 dev ens1 lladdr 02:00:00:00:00:04 STALE
+192.0.2.90 dev ens1 lladdr 02:00:00:00:00:06 STALE
+192.0.2.97 dev eno1 lladdr 02:00:00:00:00:03 STALE
+192.0.2.90 dev eno1 lladdr 02:00:00:00:00:06 STALE
+192.0.2.91 dev ens1  FAILED
+192.0.2.99 dev eno1 lladdr 02:00:00:00:00:0e STALE
+192.0.2.92 dev ens1 lladdr 02:00:00:00:00:07 STALE
+192.0.2.92 dev eno1 lladdr 02:00:00:00:00:07 STALE
+192.0.2.93 dev ens1 lladdr 02:00:00:00:00:08 STALE
+192.0.2.93 dev eno1  FAILED
+### filtro di tcpdump: tcp port 8765 or tcp port 8766 or udp port 1234
+### tc -s qdisc show
+qdisc noqueue 0: dev lo root refcnt 2 
+ Sent 0 bytes 0 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc prio 1: dev ens1 root refcnt 2 bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1
+ Sent 124654221 bytes 97016 pkt (dropped 2248, overlimits 0 requeues 1) 
+ backlog 0b 0p requeues 1
+qdisc netem 30: dev ens1 parent 1:3 limit 100000 delay 25ms loss gemodel p 1% r 30% 1-h 70% 1-k 0.1% rate 10Gbit
+ Sent 124616159 bytes 96531 pkt (dropped 2248, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc prio 1: dev eno1 root refcnt 2 bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1
+ Sent 3804484 bytes 21670 pkt (dropped 450, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc netem 30: dev eno1 parent 1:3 limit 100000 delay 25ms loss gemodel p 1% r 30% 1-h 70% 1-k 0.1% rate 10Gbit
+ Sent 3779768 bytes 21418 pkt (dropped 450, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc noqueue 0: dev virbr0 root refcnt 2 
+ Sent 0 bytes 0 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc noqueue 0: dev virbr1 root refcnt 2 
+ Sent 0 bytes 0 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+### tc qdisc show dev ens1
+qdisc prio 1: root refcnt 2 bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1
+qdisc netem 30: parent 1:3 limit 100000 delay 25ms loss gemodel p 1% r 30% 1-h 70% 1-k 0.1% rate 10Gbit
+### tc filter show dev ens1
+filter parent 1: protocol ip pref 2 u32 chain 0 
+filter parent 1: protocol ip pref 2 u32 chain 0 fh 800: ht divisor 1 
+filter parent 1: protocol ip pref 2 u32 chain 0 fh 800::800 order 2048 key ht 800 bkt 0 flowid 1:3 not_in_hw 
+  match 0a420202/ffffffff at 16
+  match 00060000/00ff0000 at 8
+  match 0000223d/0000ffff at 20
+filter parent 1: protocol ip pref 2 u32 chain 0 fh 800::801 order 2049 key ht 800 bkt 0 flowid 1:3 not_in_hw 
+  match 0a420202/ffffffff at 16
+  match 00110000/00ff0000 at 8
+  match 000004d2/0000ffff at 20
+### tc qdisc show dev eno1
+qdisc prio 1: root refcnt 2 bands 3 priomap 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1
+qdisc netem 30: parent 1:3 limit 100000 delay 25ms loss gemodel p 1% r 30% 1-h 70% 1-k 0.1% rate 10Gbit
+### tc filter show dev eno1
+filter parent 1: protocol ip pref 2 u32 chain 0 
+filter parent 1: protocol ip pref 2 u32 chain 0 fh 800: ht divisor 1 
+filter parent 1: protocol ip pref 2 u32 chain 0 fh 800::800 order 2048 key ht 800 bkt 0 flowid 1:3 not_in_hw 
+  match 0a420101/ffffffff at 16
+  match 00060000/00ff0000 at 8
+  match 223d0000/ffff0000 at 20
+filter parent 1: protocol ip pref 2 u32 chain 0 fh 800::801 order 2049 key ht 800 bkt 0 flowid 1:3 not_in_hw 
+  match 0a420101/ffffffff at 16
+  match 00110000/00ff0000 at 8
+  match 04d20000/ffff0000 at 20
+### sysctl
+net.ipv4.ip_forward = 1
+net.ipv4.conf.all.send_redirects = 0
+net.ipv4.conf.all.arp_ignore = 1
+net.ipv4.conf.all.arp_announce = 2
+net.ipv4.conf.all.rp_filter = 0
+### timedatectl
+               Local time: Wed 2026-11-11 17:18:28 CET
+           Universal time: Wed 2026-11-11 16:18:28 UTC
+                 RTC time: Wed 2026-11-11 16:18:28
+                Time zone: Europe/Rome (CET, +0100)
+System clock synchronized: yes
+              NTP service: active
+          RTC in local TZ: no
+### chronyc tracking
+Reference ID    : C1CC72E9 (ntp2.inrim.it)
+Stratum         : 2
+Ref time (UTC)  : Wed Nov 11 16:13:12 2026
+System time     : 0.000002103 seconds slow of NTP time
+Last offset     : -0.000000401 seconds
+RMS offset      : 0.000275087 seconds
+Frequency       : 9.612 ppm slow
+Residual freq   : -0.000 ppm
+Skew            : 0.107 ppm
+Root delay      : 0.002127990 seconds
+Root dispersion : 0.000868461 seconds
+Update interval : 1034.7 seconds
+Leap status     : Normal
+### ethtool -k eno1 (pacchetti uniti dalla scheda: GRO, TSO)
+tcp-segmentation-offload: off
+generic-segmentation-offload: off
+generic-receive-offload: off
+large-receive-offload: off [fixed]
+### ethtool -T eno1 (orari presi dalla scheda)
+Time stamping parameters for eno1:
+Capabilities:
+	hardware-transmit
+	software-transmit
+	hardware-receive
+	software-receive
+	software-system-clock
+	hardware-raw-clock
+PTP Hardware Clock: 0
+Hardware Transmit Timestamp Modes:
+	off
+	on
+Hardware Receive Filter Modes:
+	none
+	all
+	ptpv1-l4-sync
+	ptpv1-l4-delay-req
+	ptpv2-l4-sync
+	ptpv2-l4-delay-req
+	ptpv2-l2-sync
+	ptpv2-l2-delay-req
+	ptpv2-event
+	ptpv2-sync
+	ptpv2-delay-req
+### ethtool -k ens1 (pacchetti uniti dalla scheda: GRO, TSO)
+tcp-segmentation-offload: off
+generic-segmentation-offload: off
+generic-receive-offload: off
+large-receive-offload: off [fixed]
+### ethtool -T ens1 (orari presi dalla scheda)
+Time stamping parameters for ens1:
+Capabilities:
+	software-receive
+	software-system-clock
+PTP Hardware Clock: none
+Hardware Transmit Timestamp Modes: none
+Hardware Receive Filter Modes: none

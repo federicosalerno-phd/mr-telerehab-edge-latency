@@ -1,0 +1,55 @@
+{
+  "ruolo": "ponte_server",
+  "config": {
+    "lato": "server",
+    "server": "10.66.2.2",
+    "ascolta": "10.66.2.2",
+    "porta_srt": 8767,
+    "porta_locale": 8865,
+    "app": [
+      "127.0.0.1",
+      8765
+    ],
+    "latenza_ms": null,
+    "multiplo_rtt": 2.5,
+    "latenza_minima_ms": 20,
+    "latenza_ritorno_ms": 20,
+    "ritorno_come_andata": false,
+    "senza_tsbpd": false,
+    "sonde": 3,
+    "nome_prova": "srt",
+    "cartella_misure": "C:\\Users\\user\\Desktop\\PLP-XR\\PONTE SRT\\misure",
+    "intervallo_s": 1.0
+  },
+  "libsrt": "1.4.2",
+  "timer_1ms": true,
+  "da": "10.66.1.1:49669",
+  "latenze_concordate": {
+    "andata_ms": 60,
+    "ritorno_ms": 20
+  },
+  "inizio": "2026-11-05T17:53:11",
+  "motivo_fine": "il lato TCP ha chiuso",
+  "totali": {
+    "pacchetti_inviati": 5396.0,
+    "pacchetti_ricevuti": 56141.0,
+    "persi_visti_da_chi_invia": 65.0,
+    "persi_visti_da_chi_riceve": 540.0,
+    "ritrasmessi": 65.0,
+    "nak_inviati": 855.0,
+    "nak_ricevuti": 62.0,
+    "buttati_in_invio_troppo_tardi": 0.0,
+    "buttati_in_ricezione_troppo_tardi": 0.0,
+    "rtt_ms": 21.285,
+    "latenza_ricezione_ms": 60.0,
+    "latenza_invio_ms": 20.0,
+    "fec_recuperati": 0.0,
+    "fec_non_recuperabili": 0.0,
+    "fec_pacchetti_extra": 0.0,
+    "buffer_ricezione_ms": 15.0,
+    "buffer_invio_ms": 3.0,
+    "byte_da_tcp": 1706113,
+    "byte_da_srt": 72367080
+  },
+  "durata_s": 91.36
+}
